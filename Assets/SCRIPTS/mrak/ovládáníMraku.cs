@@ -5,11 +5,11 @@ using UnityEngine;
 
 public class ovládáníMraku : MonoBehaviour
 {
-    [SerializeField] float speedX = 1f;
-    [SerializeField] float speedY = 1f;
-    [SerializeField]float speedX2 = 1f;
+    [SerializeField]float speedX = 1f;
+    [SerializeField]float speedY = 1f;
+    [SerializeField]float speedX2 = 1.2f;
     [SerializeField]float speedY2 = 0f;
-    [SerializeField]float speedX3 = -1f;
+    [SerializeField]float speedX3 = -1.2f;
     [SerializeField]float speedY3 = 0f;
     bool dash = false;
     bool cas = false;

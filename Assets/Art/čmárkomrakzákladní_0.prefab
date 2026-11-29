@@ -416,12 +416,12 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 10
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -1386683391063219287, guid: 64bce5db452da9844924b8a78272fa1c, type: 3}
+  m_Sprite: {fileID: -7765112157125232277, guid: a79aa7b9a56fc224ebfa54b265a7f00f, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 10, y: 10}
+  m_Size: {x: 0.13000001, y: 0.06}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -455,9 +455,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::pohyb
   speedX: 10
   speedY: 5
-  speedX2: 50
+  speedX2: 60
   speedY2: 0
-  speedX3: -50
+  speedX3: -60
   speedY3: 0
   canDash: 1
   spriteRenderer: {fileID: 0}
