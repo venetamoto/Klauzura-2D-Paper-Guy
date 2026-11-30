@@ -24,6 +24,9 @@ public class PlayerKresba : MonoBehaviour
     public Sprite[] padSnimky;
     public float padSnimekTime = 0.15f;
     public Sprite jidlo;
+    [Tooltip("Velikonocni vajicko: mavani z okna domku (zapina MavaniVOkne).")]
+    public Sprite[] mavaniSnimky;
+    public bool mava;
     [Tooltip("Animace jidla od autorky - snimky jdou po rade behem jidla (jazyk).")]
     public Sprite[] jidloSnimky;
 
@@ -187,6 +190,14 @@ public class PlayerKresba : MonoBehaviour
             float hop = Mathf.Abs(Mathf.Sin(p * 7f)) * 0.18f;
             t.localPosition = new Vector3(Random.Range(-0.03f, 0.03f), hop, 0f);
             t.localScale = new Vector3(1f + hop * 0.3f, 1f - hop * 0.3f, 1f);
+            return;
+        }
+
+        // mava ruckou z okna
+        if (mava && mavaniSnimky != null && mavaniSnimky.Length > 0)
+        {
+            kresba.sprite = mavaniSnimky[(int)(Time.time / 0.25f) % mavaniSnimky.Length];
+            kresba.flipX = false;
             return;
         }
 

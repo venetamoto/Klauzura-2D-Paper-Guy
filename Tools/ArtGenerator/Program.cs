@@ -89,6 +89,13 @@ if (what == "ztmavit")
     return;
 }
 
+if (what == "mavani")
+{
+    // mavani <stoji.png> <cil1.png> <cil2.png> <pridat px>
+    Mavani.Udelej(args[2], args[3], args[4], int.Parse(args[5]));
+    return;
+}
+
 if (what == "skupina")
 {
     // skupina <ppu> <zdroj> <cil> <cil_Bez> ...  (spolecny orez a meritko)
