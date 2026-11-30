@@ -15992,6 +15992,58 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!1 &1464733437
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1464733439}
+  - component: {fileID: 1464733438}
+  m_Layer: 0
+  m_Name: Mavani_V_Okne
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1464733438
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1464733437}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a1e4fc7aebc2ae4eb1a26a5a10d7ccd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MavaniVOkne
+  player: {fileID: 1075528882}
+  kresba: {fileID: 7198053232030869321}
+  okna:
+  - {x: 26.3, y: 29.4}
+  - {x: 32.6, y: 35.7}
+  yMax: -1.9
+  cekat: 10
+  mavatDlouho: 2
+--- !u!4 &1464733439
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1464733437}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1467997121
 GameObject:
   m_ObjectHideFlags: 0
@@ -22171,6 +22223,17 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 1075528890}
   m_SourcePrefab: {fileID: 100100000, guid: e8b213ae6c7fed84185bbb68f95a8987, type: 3}
+--- !u!114 &7198053232030869321 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1516316970225311282, guid: e8b213ae6c7fed84185bbb68f95a8987, type: 3}
+  m_PrefabInstance: {fileID: 7198053232030869320}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1075528881}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7fa4ca37225908a498ea68323d6f62f9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerKresba
 --- !u!1001 &7370954026002546206
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -22279,3 +22342,4 @@ SceneRoots:
   - {fileID: 983640839}
   - {fileID: 1074742617}
   - {fileID: 2088810061}
+  - {fileID: 1464733439}
