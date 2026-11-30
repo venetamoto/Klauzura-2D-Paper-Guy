@@ -1,0 +1,702 @@
+fileFormatVersion: 2
+guid: d869dc69750ebb74f852cfc4b9aadbac
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6744206119960020091
+    second: Slope_C2_0
+  - first:
+      213: -1692420429670210670
+    second: Slope_C2_1
+  - first:
+      213: -4031847678819145984
+    second: Slope_C2_2
+  - first:
+      213: -6043349291772106363
+    second: Slope_C2_3
+  - first:
+      213: 5957030055412594527
+    second: Slope_C2_4
+  - first:
+      213: 7319696141518186232
+    second: Slope_C2_5
+  - first:
+      213: -6661263686355894706
+    second: Slope_C2_6
+  - first:
+      213: 6354360294455992826
+    second: Slope_C2_7
+  - first:
+      213: -2154859476273957929
+    second: Slope_C2_8
+  - first:
+      213: 5684270762196337958
+    second: Slope_C2_9
+  - first:
+      213: 3460628408821669886
+    second: Slope_C2_10
+  - first:
+      213: -3483120770001937067
+    second: Slope_C2_11
+  - first:
+      213: -1926340858485240846
+    second: Slope_C2_12
+  - first:
+      213: 8243191120173725476
+    second: Slope_C2_13
+  - first:
+      213: 4889055776312054612
+    second: Slope_C2_14
+  - first:
+      213: 3482745613281281185
+    second: Slope_C2_15
+  - first:
+      213: 8405436587974501401
+    second: Slope_C2_16
+  - first:
+      213: 6354928886225881967
+    second: Slope_C2_17
+  - first:
+      213: 1070131626220563224
+    second: Slope_C2_18
+  - first:
+      213: -3770074015531768257
+    second: Slope_C2_19
+  - first:
+      213: -1763054153158114581
+    second: Slope_C2_20
+  - first:
+      213: 6715308968723605289
+    second: Slope_C2_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 1
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 1
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: -0.8
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Slope_C2_0
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 96
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58b74c72444c762a0800000000000000
+      internalID: -6744206119960020091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slope_C2_1
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 40
+        width: 71
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 293a4e606905388e0800000000000000
+      internalID: -1692420429670210670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slope_C2_2
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 98
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0076083d5effb08c0800000000000000
+      internalID: -4031847678819145984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slope_C2_3
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 35
+        width: 54
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 589a05296d5b12ca0800000000000000
+      internalID: -6043349291772106363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slope_C2_4
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 19
+        width: 57
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f577131164f9ba250800000000000000
+      internalID: 5957030055412594527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slope_C2_5
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 37
+        width: 18
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f62dfafbd8c49560800000000000000
+      internalID: 7319696141518186232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slope_C2_6
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 40
+        width: 18
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4e3c8b58ff6e83a0800000000000000
+      internalID: -6661263686355894706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slope_C2_7
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 31
+        width: 53
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af165ed55093f2850800000000000000
+      internalID: 6354360294455992826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slope_C2_8
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 30
+        width: 60
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d37ec729b66812e0800000000000000
+      internalID: -2154859476273957929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slope_C2_9
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 45
+        width: 14
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6250ad3442692ee40800000000000000
+      internalID: 5684270762196337958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slope_C2_10
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 13
+        width: 31
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: effd07fd33f960030800000000000000
+      internalID: 3460628408821669886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slope_C2_11
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 39
+        width: 50
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55ddf323d1879afc0800000000000000
+      internalID: -3483120770001937067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slope_C2_12
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 24
+        width: 72
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fb8aa502334445e0800000000000000
+      internalID: -1926340858485240846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slope_C2_13
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 19
+        width: 53
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 427fb9546a2b56270800000000000000
+      internalID: 8243191120173725476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slope_C2_14
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 32
+        width: 16
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 453d622435a69d340800000000000000
+      internalID: 4889055776312054612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slope_C2_15
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 28
+        width: 55
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a44ea2dea2355030800000000000000
+      internalID: 3482745613281281185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slope_C2_16
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 8
+        width: 45
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 914aa48fa0c16a470800000000000000
+      internalID: 8405436587974501401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slope_C2_17
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 37
+        width: 45
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6bcc54f62e313850800000000000000
+      internalID: 6354928886225881967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slope_C2_18
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 32
+        width: 50
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ba9c35b0fd9de00800000000000000
+      internalID: 1070131626220563224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slope_C2_19
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 32
+        width: 56
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f366c4758a10eabc0800000000000000
+      internalID: -3770074015531768257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slope_C2_20
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 41
+        width: 45
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be2cb39b69f5887e0800000000000000
+      internalID: -1763054153158114581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slope_C2_21
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 27
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 927e3c58de1913d50800000000000000
+      internalID: 6715308968723605289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Slope_C2_0: -6744206119960020091
+      Slope_C2_1: -1692420429670210670
+      Slope_C2_10: 3460628408821669886
+      Slope_C2_11: -3483120770001937067
+      Slope_C2_12: -1926340858485240846
+      Slope_C2_13: 8243191120173725476
+      Slope_C2_14: 4889055776312054612
+      Slope_C2_15: 3482745613281281185
+      Slope_C2_16: 8405436587974501401
+      Slope_C2_17: 6354928886225881967
+      Slope_C2_18: 1070131626220563224
+      Slope_C2_19: -3770074015531768257
+      Slope_C2_2: -4031847678819145984
+      Slope_C2_20: -1763054153158114581
+      Slope_C2_21: 6715308968723605289
+      Slope_C2_3: -6043349291772106363
+      Slope_C2_4: 5957030055412594527
+      Slope_C2_5: 7319696141518186232
+      Slope_C2_6: -6661263686355894706
+      Slope_C2_7: 6354360294455992826
+      Slope_C2_8: -2154859476273957929
+      Slope_C2_9: 5684270762196337958
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

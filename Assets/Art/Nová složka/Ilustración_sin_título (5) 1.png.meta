@@ -1,0 +1,1144 @@
+fileFormatVersion: 2
+guid: 1a403c4c41bf40d4aa4c27a1116561c4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6907259769861738004
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_0"
+  - first:
+      213: 669269293199811457
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_1"
+  - first:
+      213: 4405409247667210602
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_2"
+  - first:
+      213: 2018670413909131498
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_3"
+  - first:
+      213: 6689409019289399765
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_4"
+  - first:
+      213: 625117030500128046
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_5"
+  - first:
+      213: 8032720242085298571
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_6"
+  - first:
+      213: 2756526172219499126
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_7"
+  - first:
+      213: 470310838559320605
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_8"
+  - first:
+      213: -4799605262976397221
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_9"
+  - first:
+      213: -4659068212205368882
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_10"
+  - first:
+      213: -6351868744091566369
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_11"
+  - first:
+      213: 6417177685232455865
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_12"
+  - first:
+      213: 1877634656468103559
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_13"
+  - first:
+      213: 6170008692142042514
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_14"
+  - first:
+      213: 4191008860992255636
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_15"
+  - first:
+      213: 4467090624279103702
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_16"
+  - first:
+      213: 7037829754780114444
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_17"
+  - first:
+      213: -5723761591786750196
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_18"
+  - first:
+      213: 7496956912991958461
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_19"
+  - first:
+      213: 5265161826951787164
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_20"
+  - first:
+      213: -1370449472623936145
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_21"
+  - first:
+      213: 7242610478601902143
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_22"
+  - first:
+      213: 1829865671889388351
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_23"
+  - first:
+      213: 1521840477114027255
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_24"
+  - first:
+      213: 9018071482704709056
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_25"
+  - first:
+      213: -5051259395507496216
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_26"
+  - first:
+      213: -4466714794518437130
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_27"
+  - first:
+      213: -4826955386143184231
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_28"
+  - first:
+      213: -5410569482732847445
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_29"
+  - first:
+      213: -2707122983227231729
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_30"
+  - first:
+      213: -3882852241334617489
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_31"
+  - first:
+      213: -5210282242683113166
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_32"
+  - first:
+      213: 5783948084693184621
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_33"
+  - first:
+      213: -2545678800474832247
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_34"
+  - first:
+      213: -7314825288848638707
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_35"
+  - first:
+      213: 8588339601754237953
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_36"
+  - first:
+      213: 5876851968707040411
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_37"
+  - first:
+      213: -869368747192612134
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_38"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_0"
+      rect:
+        serializedVersion: 2
+        x: 1836
+        y: 1190
+        width: 28
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41e84f91a248bdf50800000000000000
+      internalID: 6907259769861738004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_1"
+      rect:
+        serializedVersion: 2
+        x: 1866
+        y: 1231
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 183604050e8b94900800000000000000
+      internalID: 669269293199811457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_2"
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 1095
+        width: 131
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a69cc61be58232d30800000000000000
+      internalID: 4405409247667210602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_3"
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 1106
+        width: 67
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae005abcb02c30c10800000000000000
+      internalID: 2018670413909131498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_4"
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 1101
+        width: 97
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1f900af0e85dc50800000000000000
+      internalID: 6689409019289399765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_5"
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 1112
+        width: 53
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e25d10290acdca800800000000000000
+      internalID: 625117030500128046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_6"
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 1107
+        width: 93
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8185914084f97f60800000000000000
+      internalID: 8032720242085298571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_7"
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 1211
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 672e53de2f5214620800000000000000
+      internalID: 2756526172219499126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_8"
+      rect:
+        serializedVersion: 2
+        x: 1553
+        y: 1204
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1a28524731e68600800000000000000
+      internalID: 470310838559320605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_9"
+      rect:
+        serializedVersion: 2
+        x: 1634
+        y: 1195
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5052365170646db0800000000000000
+      internalID: -4799605262976397221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_10"
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 1209
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec94f23552aa75fb0800000000000000
+      internalID: -4659068212205368882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_11"
+      rect:
+        serializedVersion: 2
+        x: 1684
+        y: 1204
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdef388e701a9d7a0800000000000000
+      internalID: -6351868744091566369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_12"
+      rect:
+        serializedVersion: 2
+        x: 1687
+        y: 1201
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b018d4ea156e0950800000000000000
+      internalID: 6417177685232455865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_13"
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 1110
+        width: 40
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7817ebc95c2be0a10800000000000000
+      internalID: 1877634656468103559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_14"
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 1162
+        width: 17
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29de234273640a550800000000000000
+      internalID: 6170008692142042514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_15"
+      rect:
+        serializedVersion: 2
+        x: 1790
+        y: 1203
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49635f9aa54792a30800000000000000
+      internalID: 4191008860992255636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_16"
+      rect:
+        serializedVersion: 2
+        x: 1864
+        y: 1177
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d842af414b4efd30800000000000000
+      internalID: 4467090624279103702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_17"
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 1088
+        width: 73
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ed75bbfd46ba160800000000000000
+      internalID: 7037829754780114444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_18"
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 1104
+        width: 63
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0fb686782d1190b0800000000000000
+      internalID: -5723761591786750196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_19"
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 1108
+        width: 75
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db57b4f779a8a0860800000000000000
+      internalID: 7496956912991958461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_20"
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 1110
+        width: 88
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c92786c19cc911940800000000000000
+      internalID: 5265161826951787164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_21"
+      rect:
+        serializedVersion: 2
+        x: 1405
+        y: 1102
+        width: 122
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6df0a1377f2bfce0800000000000000
+      internalID: -1370449472623936145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_22"
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 1110
+        width: 53
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3896977bdbe28460800000000000000
+      internalID: 7242610478601902143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_23"
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 1183
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3306af222df46910800000000000000
+      internalID: 1829865671889388351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_24"
+      rect:
+        serializedVersion: 2
+        x: 1641
+        y: 1101
+        width: 64
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc4133d9d9ae1510800000000000000
+      internalID: 1521840477114027255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_25"
+      rect:
+        serializedVersion: 2
+        x: 1692
+        y: 1098
+        width: 34
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c5c1b5db30a62d70800000000000000
+      internalID: 9018071482704709056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_26"
+      rect:
+        serializedVersion: 2
+        x: 1788
+        y: 1181
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eadb6ea75256e9b0800000000000000
+      internalID: -5051259395507496216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_27"
+      rect:
+        serializedVersion: 2
+        x: 1789
+        y: 1192
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f22fbf5f8a0302c0800000000000000
+      internalID: -4466714794518437130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_28"
+      rect:
+        serializedVersion: 2
+        x: 1812
+        y: 1176
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99ae64e86a5330db0800000000000000
+      internalID: -4826955386143184231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_29"
+      rect:
+        serializedVersion: 2
+        x: 1551
+        y: 1103
+        width: 79
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baeb32dc8bbc9e4b0800000000000000
+      internalID: -5410569482732847445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_30"
+      rect:
+        serializedVersion: 2
+        x: 1778
+        y: 1105
+        width: 37
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f02f17d5dfd5e6ad0800000000000000
+      internalID: -2707122983227231729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_31"
+      rect:
+        serializedVersion: 2
+        x: 1811
+        y: 1175
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6abbef65765d1ac0800000000000000
+      internalID: -3882852241334617489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_32"
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 1162
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 231f851d7eb51b7b0800000000000000
+      internalID: -5210282242683113166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_33"
+      rect:
+        serializedVersion: 2
+        x: 1738
+        y: 1098
+        width: 34
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d60307b6326b44050800000000000000
+      internalID: 5783948084693184621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_34"
+      rect:
+        serializedVersion: 2
+        x: 1832
+        y: 1151
+        width: 31
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98284795e9eebacd0800000000000000
+      internalID: -2545678800474832247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_35"
+      rect:
+        serializedVersion: 2
+        x: 1869
+        y: 1094
+        width: 26
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0df128c7258c7a90800000000000000
+      internalID: -7314825288848638707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_36"
+      rect:
+        serializedVersion: 2
+        x: 1810
+        y: 1100
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10c2bf46d59ef2770800000000000000
+      internalID: 8588339601754237953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_37"
+      rect:
+        serializedVersion: 2
+        x: 1816
+        y: 1117
+        width: 11
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9496588ab5ce8150800000000000000
+      internalID: 5876851968707040411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_38"
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 1099
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ada02c40bb16fe3f0800000000000000
+      internalID: -869368747192612134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_0": 6907259769861738004
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_1": 669269293199811457
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_10": -4659068212205368882
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_11": -6351868744091566369
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_12": 6417177685232455865
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_13": 1877634656468103559
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_14": 6170008692142042514
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_15": 4191008860992255636
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_16": 4467090624279103702
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_17": 7037829754780114444
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_18": -5723761591786750196
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_19": 7496956912991958461
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_2": 4405409247667210602
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_20": 5265161826951787164
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_21": -1370449472623936145
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_22": 7242610478601902143
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_23": 1829865671889388351
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_24": 1521840477114027255
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_25": 9018071482704709056
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_26": -5051259395507496216
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_27": -4466714794518437130
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_28": -4826955386143184231
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_29": -5410569482732847445
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_3": 2018670413909131498
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_30": -2707122983227231729
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_31": -3882852241334617489
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_32": -5210282242683113166
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_33": 5783948084693184621
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_34": -2545678800474832247
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_35": -7314825288848638707
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_36": 8588339601754237953
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_37": 5876851968707040411
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_38": -869368747192612134
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_4": 6689409019289399765
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_5": 625117030500128046
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_6": 8032720242085298571
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_7": 2756526172219499126
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_8": 470310838559320605
+      "Ilustracio\u0301n_sin_ti\u0301tulo (5) 1_9": -4799605262976397221
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

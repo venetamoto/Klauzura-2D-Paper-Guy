@@ -74,6 +74,66 @@ if (what == "svatozar")
     return;
 }
 
+if (what == "grafit")
+{
+    // grafit <png...>   (na miste, jednou)
+    for (int i = 2; i < args.Length; i++) Grafit.Udelej(args[i]);
+    return;
+}
+
+if (what == "ztmavit")
+{
+    // ztmavit <k> <png...>   (na miste, jednou)
+    float k = float.Parse(args[2], System.Globalization.CultureInfo.InvariantCulture);
+    for (int i = 3; i < args.Length; i++) Ztmavit.Udelej(args[i], k);
+    return;
+}
+
+if (what == "mavani")
+{
+    // mavani <stoji.png> <cil1.png> <cil2.png> <pridat px>
+    Mavani.Udelej(args[2], args[3], args[4], int.Parse(args[5]));
+    return;
+}
+
+if (what == "skupina")
+{
+    // skupina <ppu> <zdroj> <cil> <cil_Bez> ...  (spolecny orez a meritko)
+    float ppu = float.Parse(args[2], System.Globalization.CultureInfo.InvariantCulture);
+    var z = new System.Collections.Generic.List<string>(); var c = new System.Collections.Generic.List<string>(); var cb = new System.Collections.Generic.List<string>();
+    for (int i = 3; i + 2 < args.Length; i += 3) { z.Add(args[i]); c.Add(args[i + 1]); cb.Add(args[i + 2]); }
+    Presne.Skupina(ppu, z.ToArray(), c.ToArray(), cb.ToArray());
+    return;
+}
+
+if (what == "presnecele")
+{
+    // presnecele <f> <zdroj> <cil> ...
+    float f = float.Parse(args[2], System.Globalization.CultureInfo.InvariantCulture);
+    for (int i = 3; i + 1 < args.Length; i += 2) Presne.Cele(args[i], args[i + 1], f);
+    return;
+}
+
+if (what == "presne")
+{
+    // presne <ppu> <zdroj> <cil.png> <cil_Bez.png> ...
+    float ppu = float.Parse(args[2], System.Globalization.CultureInfo.InvariantCulture);
+    for (int i = 3; i + 2 < args.Length; i += 3) Presne.Udelej(args[i], args[i + 1], args[i + 2], ppu);
+    return;
+}
+
+if (what == "citat")
+{
+    // citat <slozka> Jmeno=text ...   (+ Tajny_Tuzka.png)
+    for (int i = 3; i < args.Length; i++)
+    {
+        int k = args[i].IndexOf('=');
+        Citat.Napis(Path.Combine(args[2], args[i].Substring(0, k) + ".png"), args[i].Substring(k + 1), i * 13);
+    }
+    Citat.Tuzka(Path.Combine(args[2], "Tajny_Tuzka.png"));
+    return;
+}
+
 if (what == "zaostrit")
 {
     // zaostrit <zdroj.jpg> <cil.jpg> <meritko> <sila>

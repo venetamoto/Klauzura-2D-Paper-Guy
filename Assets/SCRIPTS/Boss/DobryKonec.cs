@@ -19,10 +19,16 @@ public class DobryKonec : MonoBehaviour
     [Header("Kresby s chocholkou (vrati se)")]
     public Sprite stoji;
     public Sprite stojiMrk;
+    public Sprite[] stojiSnimky;
     public Sprite chuze1;
     public Sprite chuze2;
+    public Sprite chuze3;
+    public Sprite chuze4;
     public Sprite skok;
+    public Sprite[] skokSnimky;
+    public Sprite[] skokNahoruSnimky;
     public Sprite pad;
+    public Sprite[] padSnimky;
 
     [Header("Stena a napis")]
     public Sprite bila;
@@ -103,9 +109,13 @@ public class DobryKonec : MonoBehaviour
                 hotovo = true;
                 kresba.stoji = stoji;
                 kresba.stojiMrk = stojiMrk;
-                kresba.chuze = new Sprite[] { chuze1, chuze2 };
+                if (stojiSnimky != null && stojiSnimky.Length > 0) kresba.stojiSnimky = stojiSnimky;
+                kresba.chuze = chuze3 != null ? new Sprite[] { chuze1, chuze2, chuze3, chuze4 } : new Sprite[] { chuze1, chuze2 };
                 kresba.skok = skok;
+                if (skokSnimky != null && skokSnimky.Length > 0) kresba.skokSnimky = skokSnimky;
+                if (skokNahoruSnimky != null && skokNahoruSnimky.Length > 0) kresba.skokNahoruSnimky = skokNahoruSnimky;
                 kresba.pad = pad;
+                if (padSnimky != null && padSnimky.Length > 0) kresba.padSnimky = padSnimky;
                 Debug.Log("Chocholka je zpatky");
             }
             yield return null;

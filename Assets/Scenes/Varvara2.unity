@@ -2169,16 +2169,64 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1516316970225311282, guid: e8b213ae6c7fed84185bbb68f95a8987, type: 3}
       propertyPath: chuze.Array.size
-      value: 2
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 1516316970225311282, guid: e8b213ae6c7fed84185bbb68f95a8987, type: 3}
       propertyPath: 'chuze.Array.data[1]'
       value: 
       objectReference: {fileID: 21300000, guid: fa288cc03ed9413aa877fdc6b1e07728, type: 3}
     - target: {fileID: 1516316970225311282, guid: e8b213ae6c7fed84185bbb68f95a8987, type: 3}
+      propertyPath: 'chuze.Array.data[2]'
+      value: 
+      objectReference: {fileID: 21300000, guid: 8315922828b4ea845b94632dd3ffafd6, type: 3}
+    - target: {fileID: 1516316970225311282, guid: e8b213ae6c7fed84185bbb68f95a8987, type: 3}
+      propertyPath: 'chuze.Array.data[3]'
+      value: 
+      objectReference: {fileID: 21300000, guid: a4cfb815f1b9d2f4bb9e18294411edc3, type: 3}
+    - target: {fileID: 1516316970225311282, guid: e8b213ae6c7fed84185bbb68f95a8987, type: 3}
+      propertyPath: padSnimky.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1516316970225311282, guid: e8b213ae6c7fed84185bbb68f95a8987, type: 3}
+      propertyPath: skokSnimky.Array.size
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1516316970225311282, guid: e8b213ae6c7fed84185bbb68f95a8987, type: 3}
       propertyPath: jidloSnimky.Array.size
       value: 9
       objectReference: {fileID: 0}
+    - target: {fileID: 1516316970225311282, guid: e8b213ae6c7fed84185bbb68f95a8987, type: 3}
+      propertyPath: 'padSnimky.Array.data[0]'
+      value: 
+      objectReference: {fileID: 21300000, guid: 4d7d70fbf0915b44f98b5e21cf86a466, type: 3}
+    - target: {fileID: 1516316970225311282, guid: e8b213ae6c7fed84185bbb68f95a8987, type: 3}
+      propertyPath: 'padSnimky.Array.data[1]'
+      value: 
+      objectReference: {fileID: 21300000, guid: 8f21d2075b25b9445996cc7edc719e5c, type: 3}
+    - target: {fileID: 1516316970225311282, guid: e8b213ae6c7fed84185bbb68f95a8987, type: 3}
+      propertyPath: 'padSnimky.Array.data[2]'
+      value: 
+      objectReference: {fileID: 21300000, guid: a29ac25f83cdcf44bb3314323e688616, type: 3}
+    - target: {fileID: 1516316970225311282, guid: e8b213ae6c7fed84185bbb68f95a8987, type: 3}
+      propertyPath: 'skokSnimky.Array.data[0]'
+      value: 
+      objectReference: {fileID: 21300000, guid: 9a8f1e324bfbe1e42a7e20e114904961, type: 3}
+    - target: {fileID: 1516316970225311282, guid: e8b213ae6c7fed84185bbb68f95a8987, type: 3}
+      propertyPath: 'skokSnimky.Array.data[1]'
+      value: 
+      objectReference: {fileID: 21300000, guid: 13926a997a48daa4e89fcbaf79f2a3e5, type: 3}
+    - target: {fileID: 1516316970225311282, guid: e8b213ae6c7fed84185bbb68f95a8987, type: 3}
+      propertyPath: 'skokSnimky.Array.data[2]'
+      value: 
+      objectReference: {fileID: 21300000, guid: 975a6822d7f304f4c940518dd40d5124, type: 3}
+    - target: {fileID: 1516316970225311282, guid: e8b213ae6c7fed84185bbb68f95a8987, type: 3}
+      propertyPath: 'skokSnimky.Array.data[3]'
+      value: 
+      objectReference: {fileID: 21300000, guid: 4bba5ed4e7c3874428a5af5ca4cee8c2, type: 3}
+    - target: {fileID: 1516316970225311282, guid: e8b213ae6c7fed84185bbb68f95a8987, type: 3}
+      propertyPath: 'skokSnimky.Array.data[4]'
+      value: 
+      objectReference: {fileID: 21300000, guid: e484f12721ba2f844ab44c9aef9b430d, type: 3}
     - target: {fileID: 1516316970225311282, guid: e8b213ae6c7fed84185bbb68f95a8987, type: 3}
       propertyPath: 'jidloSnimky.Array.data[0]'
       value: 
@@ -2215,6 +2263,22 @@ PrefabInstance:
       propertyPath: 'jidloSnimky.Array.data[8]'
       value: 
       objectReference: {fileID: 21300000, guid: 5ef31965b16c48e4956d32bc03d52d7c, type: 3}
+    - target: {fileID: 1516316970225311282, guid: e8b213ae6c7fed84185bbb68f95a8987, type: 3}
+      propertyPath: skokNahoruSnimky.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1516316970225311282, guid: e8b213ae6c7fed84185bbb68f95a8987, type: 3}
+      propertyPath: 'skokNahoruSnimky.Array.data[0]'
+      value: 
+      objectReference: {fileID: 21300000, guid: fd5f6f8b0da05064fa7a35b8daa3e3f9, type: 3}
+    - target: {fileID: 1516316970225311282, guid: e8b213ae6c7fed84185bbb68f95a8987, type: 3}
+      propertyPath: 'skokNahoruSnimky.Array.data[1]'
+      value: 
+      objectReference: {fileID: 21300000, guid: 6666d6ef416111b438f844b119b84ab9, type: 3}
+    - target: {fileID: 1516316970225311282, guid: e8b213ae6c7fed84185bbb68f95a8987, type: 3}
+      propertyPath: 'skokNahoruSnimky.Array.data[2]'
+      value: 
+      objectReference: {fileID: 21300000, guid: 0730b4f8960a3454c9113c30df94ce3b, type: 3}
     - target: {fileID: 5450966328039453157, guid: e8b213ae6c7fed84185bbb68f95a8987, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1
@@ -3277,10 +3341,30 @@ MonoBehaviour:
   lekZnak: {fileID: 334214735}
   stoji: {fileID: 21300000, guid: 628fb2ec742d4b0e9fef5499d1404a35, type: 3}
   stojiMrk: {fileID: 21300000, guid: bc1cd67104794568bacc4257ef23308e, type: 3}
+  stojiSnimky:
+  - {fileID: 21300000, guid: 5b87e9cbddfd2ec4db92853cffd57aed, type: 3}
+  - {fileID: 21300000, guid: 9947babd6bcac1a48a8fa0b1b4888cde, type: 3}
+  - {fileID: 21300000, guid: 75e03aa1443b7554c97b5673f06be6f5, type: 3}
   chuze1: {fileID: 21300000, guid: b9d0f01947f8481f902302eb5223a04e, type: 3}
   chuze2: {fileID: 21300000, guid: a54aed1ef07e450e9a4a8b9fb3692c81, type: 3}
+  chuze3: {fileID: 21300000, guid: a093bbcdcab7a484cbb15fc1ce0f408c, type: 3}
+  chuze4: {fileID: 21300000, guid: 1d9c8779851cb704382dc861c6a20e26, type: 3}
   skok: {fileID: 21300000, guid: b4283f5d17824eda87786d091728c811, type: 3}
+  skokSnimky:
+  - {fileID: 21300000, guid: 563c756cbe21f9a4080ab08113efac9c, type: 3}
+  - {fileID: 21300000, guid: 9a9702f16afd03e4bbc8c783a77284fd, type: 3}
+  - {fileID: 21300000, guid: 9bd0a1f801740c0438ffd25658e41718, type: 3}
+  - {fileID: 21300000, guid: 3cb1b0cac59482943a37687beb369a43, type: 3}
+  - {fileID: 21300000, guid: 341bb1a0e51abe34088f569dd9fb68e0, type: 3}
+  skokNahoruSnimky:
+  - {fileID: 21300000, guid: 58dba38f34a773242a10a61e85f1bf04, type: 3}
+  - {fileID: 21300000, guid: 2ed87135b1639b549a07e592b50f7e64, type: 3}
+  - {fileID: 21300000, guid: b45ab413737ee8349ad954cb0f122081, type: 3}
   pad: {fileID: 21300000, guid: 429550829b6f4126b4274f3080541500, type: 3}
+  padSnimky:
+  - {fileID: 21300000, guid: 7461b8ca647b12842975a1b89b409379, type: 3}
+  - {fileID: 21300000, guid: 049c8c7a6d67c8b47a429bb28dda52b7, type: 3}
+  - {fileID: 21300000, guid: 423bb316c5c29bb4fa32ab1ff61c2ba3, type: 3}
   ticho: 0.8
   flyTime: 1.1
   eraseTime: 1.4
