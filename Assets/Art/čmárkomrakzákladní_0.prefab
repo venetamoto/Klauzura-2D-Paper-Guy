@@ -343,6 +343,7 @@ GameObject:
   - component: {fileID: -1890651310198482789}
   - component: {fileID: 4873185633315914368}
   - component: {fileID: 3265186239363612286}
+  - component: {fileID: -6176526046864998725}
   m_Layer: 0
   m_Name: "\u010Dm\xE1rkomrakz\xE1kladn\xED_0"
   m_TagString: Player
@@ -547,3 +548,25 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: -0.14671999, y: -0.42585906}
   m_Radius: 3.1617832
+--- !u!95 &-6176526046864998725
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8154505352052876079}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 33b19948e34e9c64ea822175c8239217, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
