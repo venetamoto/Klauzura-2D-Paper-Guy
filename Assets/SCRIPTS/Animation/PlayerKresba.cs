@@ -8,10 +8,21 @@ public class PlayerKresba : MonoBehaviour
     [Header("Kresby od autorky")]
     public Sprite stoji;
     public Sprite stojiMrk;
+    [Tooltip("Animace stani od autorky - snimky se stridaji dokola (cary se chveji).")]
+    public Sprite[] stojiSnimky;
+    public float stojiSnimekTime = 0.15f;
     public Sprite[] chuze;
     public Sprite bok;
     public Sprite skok;
+    [Tooltip("Animace skoku od autorky - snimky jdou po rade, kdyz leti nahoru.")]
+    public Sprite[] skokSnimky;
+    [Tooltip("Skok na miste nahoru (bez pohybu do strany) - snimky od autorky.")]
+    public Sprite[] skokNahoruSnimky;
+    public float skokSnimekTime = 0.1f;
     public Sprite pad;
+    [Tooltip("Animace padu od autorky - snimky dokola, kdyz pada dolu.")]
+    public Sprite[] padSnimky;
+    public float padSnimekTime = 0.15f;
     public Sprite jidlo;
     [Tooltip("Animace jidla od autorky - snimky jdou po rade behem jidla (jazyk).")]
     public Sprite[] jidloSnimky;
@@ -37,6 +48,7 @@ public class PlayerKresba : MonoBehaviour
     PlayerInputReader input;
     float eatClock;
     bool wasEating;
+    float airClock;
     void LateUpdate()
     {
         if (player == null || kresba == null) return;
@@ -126,10 +138,20 @@ public class PlayerKresba : MonoBehaviour
         // ve vzduchu: nahoru skok, dolu padak
         if (!player.IsGrounded)
         {
+            airClock += dt;
             if (player.Velocity.y > -2f)
             {
-                kresba.sprite = skok;
+                // skok na miste = nahoru, s pohybem = do strany
+                Sprite[] s = Mathf.Abs(player.Velocity.x) < 0.5f && skokNahoruSnimky != null && skokNahoruSnimky.Length > 0 ? skokNahoruSnimky : skokSnimky;
+                if (s != null && s.Length > 0)
+                    kresba.sprite = s[Mathf.Min(s.Length - 1, (int)(airClock / skokSnimekTime))];
+                else
+                    kresba.sprite = skok;
             }
+            else if (padSnimky != null && padSnimky.Length > 0)
+            {
+                kresba.sprite = padSnimky[(int)(Time.time / padSnimekTime) % padSnimky.Length];
+                kresba.flipX = false;            }
             else
             {
                 kresba.sprite = pad;
@@ -138,6 +160,7 @@ public class PlayerKresba : MonoBehaviour
             }
             return;
         }
+        airClock = 0f;
 
         // chuze jen kdyz hrac opravdu macka smer (na sikmych kresbach postava trochu klouze, i kdyz stoji)
         if (input == null) input = player.GetComponent<PlayerInputReader>();
@@ -145,9 +168,12 @@ public class PlayerKresba : MonoBehaviour
         {
             stepClock += dt * stepRate * (utika ? 1.8f : 1f);
             kresba.sprite = chuze != null && chuze.Length > 0 ? chuze[(int)stepClock % chuze.Length] : bok;
-            // poskakovani v kroku, kdyz je kresba chuze jen jedna
-            t.localPosition = new Vector3(0f, Mathf.Abs(Mathf.Sin(stepClock * 0.8f)) * 0.1f, 0f);
-            t.localRotation = Quaternion.Euler(0f, 0f, Mathf.Sin(stepClock * 0.8f) * 4f);
+            // poskakovani v kroku, jen kdyz je kresba chuze jen jedna (vic snimku = presne jak je autorka nakreslila)
+            if (chuze == null || chuze.Length < 2)
+            {
+                t.localPosition = new Vector3(0f, Mathf.Abs(Mathf.Sin(stepClock * 0.8f)) * 0.1f, 0f);
+                t.localRotation = Quaternion.Euler(0f, 0f, Mathf.Sin(stepClock * 0.8f) * 4f);
+            }
             return;
         }
 
@@ -161,6 +187,14 @@ public class PlayerKresba : MonoBehaviour
             float hop = Mathf.Abs(Mathf.Sin(p * 7f)) * 0.18f;
             t.localPosition = new Vector3(Random.Range(-0.03f, 0.03f), hop, 0f);
             t.localScale = new Vector3(1f + hop * 0.3f, 1f - hop * 0.3f, 1f);
+            return;
+        }
+
+        // stoji: snimky autorky dokola, jak je nakreslila
+        if (stojiSnimky != null && stojiSnimky.Length > 0)
+        {
+            kresba.sprite = stojiSnimky[(int)(Time.time / stojiSnimekTime) % stojiSnimky.Length];
+            kresba.flipX = false;
             return;
         }
 

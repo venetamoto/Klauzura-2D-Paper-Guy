@@ -18,14 +18,18 @@ public class FadingPlatform : MonoBehaviour
     // papir se trese a bledne, pak zmizi
     IEnumerator Drolit()
     {
-        SpriteRenderer sr = GetComponent<SpriteRenderer>();
+        SpriteRenderer[] srs = GetComponentsInChildren<SpriteRenderer>();
+        Color[] c = new Color[srs.Length];
+        for (int i = 0; i < srs.Length; i++) c[i] = srs[i].color;
+        NapisNaPlosine[] napisy = GetComponentsInChildren<NapisNaPlosine>();
+        foreach (NapisNaPlosine n in napisy) n.enabled = false;
         Vector3 pos = transform.position;
-        Color c = sr != null ? sr.color : Color.white;
         for (float t = 0f; t < destroyDelay; t += Time.deltaTime)
         {
             float k = t / destroyDelay;
             transform.position = pos + new Vector3(Random.Range(-0.04f, 0.04f), Random.Range(-0.04f, 0.04f), 0f);
-            if (sr != null) sr.color = new Color(c.r, c.g, c.b, c.a * (1f - k * 0.7f));
+            for (int i = 0; i < srs.Length; i++)
+                if (srs[i] != null) srs[i].color = new Color(c[i].r, c[i].g, c[i].b, c[i].a * (1f - k * 0.7f));
             yield return null;
         }
         Destroy(gameObject);
