@@ -5,6 +5,15 @@ TextureImporter:
   - first:
       213: -3372808161626711587
     second: "Ilustracio\u0301n_sin_ti\u0301tulo (3) 1_0"
+  - first:
+      213: -9153830636256075215
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (3) 1_1"
+  - first:
+      213: 3533893821001004221
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (3) 1_2"
+  - first:
+      213: 3542570387895092218
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (3) 1_3"
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -96,19 +105,6 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: WebGL
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
@@ -116,10 +112,10 @@ TextureImporter:
       name: "Ilustracio\u0301n_sin_ti\u0301tulo (3) 1_0"
       rect:
         serializedVersion: 2
-        x: 6
-        y: 0
-        width: 279
-        height: 321
+        x: 21
+        y: 69
+        width: 422
+        height: 172
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,6 +126,72 @@ TextureImporter:
       bones: []
       spriteID: dd993bec8d06131d0800000000000000
       internalID: -3372808161626711587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (3) 1_1"
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 226
+        width: 74
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1326edf098f07f080800000000000000
+      internalID: -9153830636256075215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (3) 1_2"
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 81
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db476b2f4b9ea0130800000000000000
+      internalID: 3533893821001004221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (3) 1_3"
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 50
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af30e4a9ffcb92130800000000000000
+      internalID: 3542570387895092218
       vertices: []
       indices: 
       edges: []
@@ -149,6 +211,9 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       "Ilustracio\u0301n_sin_ti\u0301tulo (3) 1_0": -3372808161626711587
+      "Ilustracio\u0301n_sin_ti\u0301tulo (3) 1_1": -9153830636256075215
+      "Ilustracio\u0301n_sin_ti\u0301tulo (3) 1_2": 3533893821001004221
+      "Ilustracio\u0301n_sin_ti\u0301tulo (3) 1_3": 3542570387895092218
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

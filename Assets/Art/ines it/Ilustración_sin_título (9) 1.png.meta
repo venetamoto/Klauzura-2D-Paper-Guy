@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 67d7fb5a6f1f33a4a931f20c17b31f3b
+guid: 8f5a9f28ef39f714687b573bcdc7812c
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -2367194002124611475
-    second: "Ilustracio\u0301n_sin_ti\u0301tulo (1)_0"
+      213: 1821000974975232340
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (9) 1_0"
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -96,30 +96,17 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: WebGL
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: "Ilustracio\u0301n_sin_ti\u0301tulo (1)_0"
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (9) 1_0"
       rect:
         serializedVersion: 2
-        x: 1
-        y: 3
-        width: 263
-        height: 199
+        x: 43
+        y: 58
+        width: 490
+        height: 423
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d606de4d899062fd0800000000000000
-      internalID: -2367194002124611475
+      spriteID: 459e9091dbe754910800000000000000
+      internalID: 1821000974975232340
       vertices: []
       indices: 
       edges: []
@@ -148,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      "Ilustracio\u0301n_sin_ti\u0301tulo (1)_0": -2367194002124611475
+      "Ilustracio\u0301n_sin_ti\u0301tulo (9) 1_0": 1821000974975232340
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
