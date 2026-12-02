@@ -173,13 +173,24 @@ MonoBehaviour:
   kresba: {fileID: 941862910994487671}
   stoji: {fileID: 21300000, guid: 8b3f2fee35f4c0d4f9012b67fc5fe10e, type: 3}
   stojiMrk: {fileID: 21300000, guid: 19ab0d81c0848914dbfe366dd8a5e3bc, type: 3}
+  stojiSnimky: []
+  stojiSnimekTime: 0.15
   chuze:
   - {fileID: 21300000, guid: 068de2f13c55ebe43bf92f403c50e93e, type: 3}
   - {fileID: 21300000, guid: fa288cc03ed9413aa877fdc6b1e07728, type: 3}
   bok: {fileID: 21300000, guid: 7c46d31b9fade514eb9dfb8ef138501a, type: 3}
   skok: {fileID: 21300000, guid: db02c877a355b8b4bbf632e86db4de5e, type: 3}
+  skokSnimky: []
+  skokNahoruSnimky: []
+  skokSnimekTime: 0.1
   pad: {fileID: 21300000, guid: 9d57778cf8d6c644b9e7c6ad65077fcf, type: 3}
+  padSnimky: []
+  padSnimekTime: 0.15
   jidlo: {fileID: 21300000, guid: 7c46d31b9fade514eb9dfb8ef138501a, type: 3}
+  mavaniSnimky:
+  - {fileID: 21300000, guid: a9a5537874c847f44a21a36cec44658a, type: 3}
+  - {fileID: 21300000, guid: 14c363fcc754639448539c4fd8c549c9, type: 3}
+  mava: 0
   jidloSnimky:
   - {fileID: 21300000, guid: f1884eec97694de7b7fb1c7afb748a06, type: 3}
   - {fileID: 21300000, guid: 151bc70ab8cf4c2a94ff36c486e555ca, type: 3}
