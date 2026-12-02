@@ -90,7 +90,7 @@ public class destrukčníSkript : MonoBehaviour
     }
     public IEnumerator Výbuch()
     {
-        yield return new WaitForSeconds(1.9f);
+        yield return new WaitForSeconds(5f);
         bum = true;
     }
     public IEnumerator Ústřich()

@@ -44,6 +44,27 @@ TextureImporter:
   - first:
       213: 2863367213266353126
     second: "Ilustracio\u0301n_sin_ti\u0301tulo (2)_13"
+  - first:
+      213: -152832768722022574
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (2)_14"
+  - first:
+      213: -479359789988304326
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (2)_15"
+  - first:
+      213: 6282252198455918319
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (2)_16"
+  - first:
+      213: -7820670955548589439
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (2)_17"
+  - first:
+      213: -3485033637215791601
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (2)_18"
+  - first:
+      213: 8770006212447536221
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (2)_19"
+  - first:
+      213: 3338641913168336784
+    second: "Ilustracio\u0301n_sin_ti\u0301tulo (2)_20"
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -155,10 +176,10 @@ TextureImporter:
       name: "Ilustracio\u0301n_sin_ti\u0301tulo (2)_0"
       rect:
         serializedVersion: 2
-        x: 468
-        y: 1090
-        width: 71
-        height: 112
+        x: 1150
+        y: 1101
+        width: 97
+        height: 127
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -177,10 +198,10 @@ TextureImporter:
       name: "Ilustracio\u0301n_sin_ti\u0301tulo (2)_1"
       rect:
         serializedVersion: 2
-        x: 527
-        y: 1100
-        width: 83
-        height: 105
+        x: 1270
+        y: 1211
+        width: 9
+        height: 11
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -199,10 +220,10 @@ TextureImporter:
       name: "Ilustracio\u0301n_sin_ti\u0301tulo (2)_2"
       rect:
         serializedVersion: 2
-        x: 595
-        y: 1099
-        width: 51
-        height: 101
+        x: 1684
+        y: 1200
+        width: 29
+        height: 25
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -221,10 +242,10 @@ TextureImporter:
       name: "Ilustracio\u0301n_sin_ti\u0301tulo (2)_3"
       rect:
         serializedVersion: 2
-        x: 649
-        y: 1101
-        width: 65
-        height: 98
+        x: 1851
+        y: 1220
+        width: 29
+        height: 32
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -243,10 +264,10 @@ TextureImporter:
       name: "Ilustracio\u0301n_sin_ti\u0301tulo (2)_4"
       rect:
         serializedVersion: 2
-        x: 693
-        y: 1181
-        width: 34
-        height: 21
+        x: 1868
+        y: 1094
+        width: 47
+        height: 127
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -265,10 +286,10 @@ TextureImporter:
       name: "Ilustracio\u0301n_sin_ti\u0301tulo (2)_5"
       rect:
         serializedVersion: 2
-        x: 732
-        y: 1102
-        width: 58
-        height: 105
+        x: 895
+        y: 1095
+        width: 131
+        height: 123
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -287,10 +308,10 @@ TextureImporter:
       name: "Ilustracio\u0301n_sin_ti\u0301tulo (2)_6"
       rect:
         serializedVersion: 2
-        x: 802
-        y: 1102
-        width: 82
-        height: 97
+        x: 991
+        y: 1106
+        width: 67
+        height: 106
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -309,10 +330,10 @@ TextureImporter:
       name: "Ilustracio\u0301n_sin_ti\u0301tulo (2)_7"
       rect:
         serializedVersion: 2
-        x: 864
-        y: 1101
-        width: 46
-        height: 92
+        x: 1030
+        y: 1104
+        width: 63
+        height: 106
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -331,10 +352,10 @@ TextureImporter:
       name: "Ilustracio\u0301n_sin_ti\u0301tulo (2)_8"
       rect:
         serializedVersion: 2
-        x: 907
-        y: 1107
-        width: 56
-        height: 94
+        x: 1092
+        y: 1108
+        width: 75
+        height: 99
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -353,10 +374,10 @@ TextureImporter:
       name: "Ilustracio\u0301n_sin_ti\u0301tulo (2)_9"
       rect:
         serializedVersion: 2
-        x: 944
-        y: 1108
-        width: 62
-        height: 82
+        x: 1222
+        y: 1112
+        width: 53
+        height: 100
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -375,10 +396,10 @@ TextureImporter:
       name: "Ilustracio\u0301n_sin_ti\u0301tulo (2)_10"
       rect:
         serializedVersion: 2
-        x: 1039
-        y: 1102
-        width: 57
-        height: 87
+        x: 1257
+        y: 1107
+        width: 93
+        height: 106
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -397,10 +418,10 @@ TextureImporter:
       name: "Ilustracio\u0301n_sin_ti\u0301tulo (2)_11"
       rect:
         serializedVersion: 2
-        x: 1073
+        x: 1309
         y: 1110
-        width: 78
-        height: 99
+        width: 88
+        height: 97
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -419,10 +440,10 @@ TextureImporter:
       name: "Ilustracio\u0301n_sin_ti\u0301tulo (2)_12"
       rect:
         serializedVersion: 2
-        x: 1130
-        y: 1107
-        width: 71
-        height: 95
+        x: 1405
+        y: 1102
+        width: 122
+        height: 102
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -441,10 +462,10 @@ TextureImporter:
       name: "Ilustracio\u0301n_sin_ti\u0301tulo (2)_13"
       rect:
         serializedVersion: 2
-        x: 1202
-        y: 1101
-        width: 60
-        height: 97
+        x: 1499
+        y: 1110
+        width: 53
+        height: 93
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -455,6 +476,160 @@ TextureImporter:
       bones: []
       spriteID: 6ebbd384f49bcb720800000000000000
       internalID: 2863367213266353126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (2)_14"
+      rect:
+        serializedVersion: 2
+        x: 1551
+        y: 1103
+        width: 112
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25fc846186701edf0800000000000000
+      internalID: -152832768722022574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (2)_15"
+      rect:
+        serializedVersion: 2
+        x: 1641
+        y: 1101
+        width: 66
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3a242e8fc8f859f0800000000000000
+      internalID: -479359789988304326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (2)_16"
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 1098
+        width: 41
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feeb166f61b0f2750800000000000000
+      internalID: 6282252198455918319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (2)_17"
+      rect:
+        serializedVersion: 2
+        x: 1733
+        y: 1098
+        width: 46
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182cf4d9335677390800000000000000
+      internalID: -7820670955548589439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (2)_18"
+      rect:
+        serializedVersion: 2
+        x: 1778
+        y: 1104
+        width: 55
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0617771f5ca2afc0800000000000000
+      internalID: -3485033637215791601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (2)_19"
+      rect:
+        serializedVersion: 2
+        x: 1809
+        y: 1097
+        width: 69
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5487ea4f2255b970800000000000000
+      internalID: 8770006212447536221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ilustracio\u0301n_sin_ti\u0301tulo (2)_20"
+      rect:
+        serializedVersion: 2
+        x: 1911
+        y: 1088
+        width: 52
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09711a2912d355e20800000000000000
+      internalID: 3338641913168336784
       vertices: []
       indices: 
       edges: []
@@ -479,7 +654,14 @@ TextureImporter:
       "Ilustracio\u0301n_sin_ti\u0301tulo (2)_11": -589067280620732728
       "Ilustracio\u0301n_sin_ti\u0301tulo (2)_12": 3906424716306173422
       "Ilustracio\u0301n_sin_ti\u0301tulo (2)_13": 2863367213266353126
+      "Ilustracio\u0301n_sin_ti\u0301tulo (2)_14": -152832768722022574
+      "Ilustracio\u0301n_sin_ti\u0301tulo (2)_15": -479359789988304326
+      "Ilustracio\u0301n_sin_ti\u0301tulo (2)_16": 6282252198455918319
+      "Ilustracio\u0301n_sin_ti\u0301tulo (2)_17": -7820670955548589439
+      "Ilustracio\u0301n_sin_ti\u0301tulo (2)_18": -3485033637215791601
+      "Ilustracio\u0301n_sin_ti\u0301tulo (2)_19": 8770006212447536221
       "Ilustracio\u0301n_sin_ti\u0301tulo (2)_2": -221743526161234695
+      "Ilustracio\u0301n_sin_ti\u0301tulo (2)_20": 3338641913168336784
       "Ilustracio\u0301n_sin_ti\u0301tulo (2)_3": -3112803537178728404
       "Ilustracio\u0301n_sin_ti\u0301tulo (2)_4": 1780414500912846593
       "Ilustracio\u0301n_sin_ti\u0301tulo (2)_5": -8239844295444363174

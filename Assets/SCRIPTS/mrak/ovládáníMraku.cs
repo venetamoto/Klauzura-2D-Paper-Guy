@@ -6,17 +6,27 @@ using UnityEngine;
 public class ovládáníMraku : MonoBehaviour
 {
     [SerializeField]float speedX = 1f;
-    [SerializeField]float speedY = 1f;
     [SerializeField]float speedX2 = 1.2f;
-    [SerializeField]float speedY2 = 0f;
     [SerializeField]float speedX3 = -1.2f;
+    [SerializeField]float speedX4 = 0f;
+    [SerializeField]float speedX5 = 0f;
+    [SerializeField]float speedY = 1f;
+    [SerializeField]float speedY2 = 0f;
     [SerializeField]float speedY3 = 0f;
+    [SerializeField]float speedY4 = 1.2f;
+    [SerializeField]float speedY5 = -1.2f;
     bool dash = false;
     bool cas = false;
     bool coolDown = false;
     bool dash2 = false;
     bool cas2 = false;
     bool coolDown2 = false;
+    bool dash3 = false;
+    bool cas3 = false;
+    bool coolDown3 = false;
+    bool dash4 = false;
+    bool cas4 = false;
+    bool coolDown4 = false;
     public static bool POCKEJ = false;
     public bool canDash = true;
     public SpriteRenderer spriteRenderer;
@@ -28,6 +38,15 @@ public class ovládáníMraku : MonoBehaviour
         coolDown = false;
         cas = false;
         dash = false;
+        coolDown2 = false;
+        cas2 = false;
+        dash2 = false;
+        coolDown3 = false;
+        cas3 = false;
+        dash3 = false;
+        coolDown4 = false;
+        cas4 = false;
+        dash4 = false;
         POCKEJ = false;
         spriteRenderer = GetComponent<SpriteRenderer>();
         gravitace = GetComponent<Rigidbody2D>();
@@ -94,6 +113,54 @@ public class ovládáníMraku : MonoBehaviour
                 StartCoroutine(CoolDown());
             }
         }
+
+    //dash nahoru
+        if (POCKEJ == false)
+        {
+            if (coolDown3 == true)
+            {
+                if (Input.GetKeyUp(KeyCode.W) || cas3 == true)
+                {
+                    if (Input.GetKeyDown(KeyCode.W))
+                    {
+                        dash3 = true;
+                    }
+                }
+            }
+            if (Input.GetKeyUp(KeyCode.W))
+            {
+                StartCoroutine(Počkej3());
+            }
+            if (dash3 == true)
+            {
+                transform.position = new Vector3(transform.position.x+Time.deltaTime*speedX4, transform.position.y+Time.deltaTime*speedY4, 0);
+                StartCoroutine(CoolDown());
+            }
+        }
+
+    //dash dolů
+        if (POCKEJ == false)
+        {
+            if (coolDown4 == true)
+            {
+                if (Input.GetKeyUp(KeyCode.S) || cas4 == true)
+                {
+                    if (Input.GetKeyDown(KeyCode.S))
+                    {
+                        dash4 = true;
+                    }
+                }
+            }
+            if (Input.GetKeyUp(KeyCode.S))
+            {
+                StartCoroutine(Počkej4());
+            }
+            if (dash4 == true)
+            {
+                transform.position = new Vector3(transform.position.x+Time.deltaTime*speedX5, transform.position.y+Time.deltaTime*speedY5, 0);
+                StartCoroutine(CoolDown());
+            }
+        }
     }
     public IEnumerator Počkej()
     {
@@ -112,6 +179,24 @@ public class ovládáníMraku : MonoBehaviour
         coolDown2 = false;
         cas2 = false;
         dash2 = false;
+    }
+    public IEnumerator Počkej3()
+    {
+        cas3 = true;
+        coolDown3 = true;
+        yield return new WaitForSeconds(0.2f);
+        coolDown3 = false;
+        cas3 = false;
+        dash3 = false;
+    }
+    public IEnumerator Počkej4()
+    {
+        cas4 = true;
+        coolDown4 = true;
+        yield return new WaitForSeconds(0.2f);
+        coolDown4 = false;
+        cas4 = false;
+        dash4 = false;
     }
     public IEnumerator CoolDown()
     {
