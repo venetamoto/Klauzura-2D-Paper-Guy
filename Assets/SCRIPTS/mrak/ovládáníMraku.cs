@@ -15,6 +15,10 @@ public class ovládáníMraku : MonoBehaviour
     [SerializeField]float speedY3 = 0f;
     [SerializeField]float speedY4 = 1.2f;
     [SerializeField]float speedY5 = -1.2f;
+
+    [SerializeField] float speedDrop;
+
+    
     bool dash = false;
     bool cas = false;
     bool coolDown = false;
@@ -32,6 +36,9 @@ public class ovládáníMraku : MonoBehaviour
     public SpriteRenderer spriteRenderer;
     public proměnaNaMrak promena;
     private Rigidbody2D gravitace;
+
+    [SerializeField] Vector3 delta;
+
 
     void Start()
     {
@@ -51,9 +58,27 @@ public class ovládáníMraku : MonoBehaviour
         spriteRenderer = GetComponent<SpriteRenderer>();
         gravitace = GetComponent<Rigidbody2D>();
     }
+
+
     void Update()
     {
-        transform.position = transform.position + new Vector3(Input.GetAxis("Horizontal")*speedX*Time.deltaTime,Input.GetAxis("Vertical")*speedY*Time.deltaTime,0);
+        float h = Input.GetAxis("Horizontal");
+        float v = Input.GetAxis("Vertical");
+
+        if (Mathf.Approximately(h, 0f) && Mathf.Approximately(v, 0f))
+        {
+            float step = speedDrop * Time.deltaTime;
+            float x = Mathf.MoveTowards(delta.x, 0f, step);
+            float y = Mathf.MoveTowards(delta.y, 0f, step);
+            delta = new Vector3(x, y, 0f);
+        }
+        else
+        {
+            delta = new Vector3(h * speedX * Time.deltaTime, v * speedY * Time.deltaTime, 0f);
+        }
+
+        transform.position += delta;
+
         if (Input.GetKeyDown(KeyCode.D))
         {
             spriteRenderer.flipX = false;

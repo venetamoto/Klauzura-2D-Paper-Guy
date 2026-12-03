@@ -20,7 +20,6 @@ public class dashUI : MonoBehaviour
             Reset();
             transform.localScale = new Vector3(transform.localScale.x + 0.007f, 0.3f, 0f);
         }
-        if (spustSlider == false) transform.localScale = new Vector3(5.312984f, 0.3f, 0f);
     }
     
     public void Reset()
