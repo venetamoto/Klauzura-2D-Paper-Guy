@@ -1,7 +1,5 @@
 using System.Collections;
 using Unity.VisualScripting;
-using UnityEditor.Callbacks;
-using UnityEditor.Tilemaps;
 using UnityEngine;
 
 public class ovládáníMraku : MonoBehaviour
