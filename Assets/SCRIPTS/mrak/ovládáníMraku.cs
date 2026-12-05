@@ -1,6 +1,7 @@
 using System.Collections;
 using Unity.VisualScripting;
 using UnityEditor.Callbacks;
+using UnityEditor.Tilemaps;
 using UnityEngine;
 
 public class ovládáníMraku : MonoBehaviour
@@ -62,31 +63,10 @@ public class ovládáníMraku : MonoBehaviour
 
     void Update()
     {
-        float h = Input.GetAxis("Horizontal");
-        float v = Input.GetAxis("Vertical");
+        transform.position = transform.position + new Vector3(Input.GetAxis("Horizontal")*speedX*Time.deltaTime, Input.GetAxis("Vertical")*speedY*Time.deltaTime, 0);
 
-        if (Mathf.Approximately(h, 0f) && Mathf.Approximately(v, 0f))
-        {
-            float step = speedDrop * Time.deltaTime;
-            float x = Mathf.MoveTowards(delta.x, 0f, step);
-            float y = Mathf.MoveTowards(delta.y, 0f, step);
-            delta = new Vector3(x, y, 0f);
-        }
-        else
-        {
-            delta = new Vector3(h * speedX * Time.deltaTime, v * speedY * Time.deltaTime, 0f);
-        }
-
-        transform.position += delta;
-
-        if (Input.GetKeyDown(KeyCode.D))
-        {
-            spriteRenderer.flipX = false;
-        }
-        if (Input.GetKeyDown(KeyCode.A))
-        {
-            spriteRenderer.flipX = true;
-        }
+        if (Input.GetKeyDown(KeyCode.D)) spriteRenderer.flipX = false;
+        if (Input.GetKeyDown(KeyCode.A)) spriteRenderer.flipX = true;
 
     //dash pro pravou stranu
     if (canDash == false) return;
@@ -225,10 +205,10 @@ public class ovládáníMraku : MonoBehaviour
     }
     public IEnumerator CoolDown()
     {
-        yield return new WaitForSeconds(0.2f);
+        yield return new WaitForSeconds(0.3f);
         POCKEJ = true;
         dashUI.spustSlider = true;
-        yield return new WaitForSeconds(2.0f);
+        yield return new WaitForSeconds(1f);
         dashUI.zmensise = true;
         dashUI.spustSlider = false;
         POCKEJ = false;
