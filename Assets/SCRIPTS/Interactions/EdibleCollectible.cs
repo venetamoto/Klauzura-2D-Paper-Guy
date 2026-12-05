@@ -74,7 +74,7 @@ public class EdibleCollectible : MonoBehaviour
 
         // poradi levelu: Ines -> Filip -> Varvara; kdyz je snedeno vsechno, jde se na dalsi
         string scena = SceneManager.GetActiveScene().name;
-        string dalsi = scena == "Ines" ? "Filip" : scena == "Filip" ? "Varvara" : null;
+        string dalsi = scena == "Ines" ? "2. level Filip" : scena == "3. level Filip" ? "4. level Filip" : null;
         if (dalsi != null && bod >= celkem)
         {
             Debug.Log("Snedeno vsech " + celkem + ", jde se na " + dalsi);
