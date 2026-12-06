@@ -66,6 +66,8 @@ public class ovládáníMraku : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.D)) spriteRenderer.flipX = false;
         if (Input.GetKeyDown(KeyCode.A)) spriteRenderer.flipX = true;
 
+    if (let.vzlet == true) transform.position = transform.position + new Vector3(let.doleva, let.dolu, 0);
+
     //dash pro pravou stranu
     if (canDash == false) return;
         
