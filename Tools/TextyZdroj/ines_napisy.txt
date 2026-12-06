@@ -1,0 +1,47 @@
+# napisy na urovnich Varvary prepsane ve stylu Ines (cesta|text), ^2 = horni index, ~6~ = cervene preskrtnuti, | = novy radek, _ = podtrzeni
+Assets/Art/Texty/Text_1.png|QUADRATIC FUNCTIONS
+Assets/Art/Texty/Text_2.png|• x − horizontal distance (m)
+Assets/Art/Texty/Text_3.png|• f(x) − height (m)
+Assets/Art/Texty/Text_4.png|f(x) = −0.5x^2 +
+Assets/Art/Texty/Text_5.png|18_
+Assets/Art/Texty/Text_6.png|−0,5x^2 + 18 = 8
+Assets/Art/Texty/Text_7.png|• function type: Quadratic function
+Assets/Art/Texty/Text_8.png|• Axis of symmetry: x = 0
+Assets/Art/Texty/Text_9.png|• Maximum height: 18 metres
+Assets/Art/Texty/Text_10.png|• Vertex: (0, 18)
+Assets/Art/Texty/Text_11.png|x = √20 ≈ 4.47
+Assets/Art/Texty/Text_12.png|x^2 = 20
+Assets/Art/Texty/Text_18.png|The ball lands after ~6~ metres
+Assets/Art/Texty/Text_19.png|9
+Assets/Art/Texty/Text_Ctyrka.png|4
+Assets/Art/Texty/Text_Spodni.png|−0,5x^2 + 18 = 0 ⇒ x^2 = 3~6~ ⇒ x = ±6
+Assets/Art/Texty/Text_Ball.png|The ball follows a downward parabola|from 18m to the ground at 6m
+Assets/Art/Texty/Text_P1.png|a = −0.5
+Assets/Art/Texty/Text_P2.png|f(1) = −0.5(1)^2 + 18 = 17.5
+Assets/Art/Texty/Text_P3.png|−0.5x^2 + 18 = 0 ⇒ x^2 = 36
+Assets/Art/Texty/Text_P4.png|f(4) = −0.5(4)^2 + 18 = 10
+Assets/Art/Texty/Text_P5.png|f(0) = 18
+Assets/Art/Texty/Text_P6.png|V = (0, 18)
+Assets/Art/Texty/Text_P7.png|x = ±√36 = ±6 ⇒ x = 6
+Assets/Art/Texty/Text_P8.png|The ball reaches its max height at x = 0
+Assets/Art/Texty/Text_P9.png|The parabola opens downwards because a is negative.
+Assets/Art/Citat/Start_Platform_A.png|Every notebook has a last page...
+Assets/Art/Citat/Step_B1.png|but
+Assets/Art/Citat/Step_B2.png|the
+Assets/Art/Citat/Step_B3.png|story
+Assets/Art/Citat/Step_B4.png|is
+Assets/Art/Citat/Step_B5.png|still
+Assets/Art/Citat/Tajna_Plosina.png|a pencil?
+Assets/Art/Citat/Step_B6.png|yours.
+Assets/Art/Citat/Slope_C.png|Don't look back,
+Assets/Art/Citat/Schod_S1.png|one
+Assets/Art/Citat/Schod_S2.png|step
+Assets/Art/Citat/Schod_S3.png|at a
+Assets/Art/Citat/Schod_S4.png|time
+Assets/Art/Citat/Nahore_H1.png|almost there...
+Assets/Art/Citat/Ustrizek_P1.png|keep
+Assets/Art/Citat/Ustrizek_P2.png|your
+Assets/Art/Citat/Ustrizek_P3.png|lines
+Assets/Art/Citat/Ustrizek_P4.png|alive
+Assets/Art/Citat/Slope_C2.png|jump with all you have!
+Assets/Art/Citat/Final_Island_D.png|the last page

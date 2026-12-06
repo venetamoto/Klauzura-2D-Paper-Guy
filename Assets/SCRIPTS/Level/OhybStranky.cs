@@ -11,6 +11,8 @@ public class OhybStranky : MonoBehaviour
     [Tooltip("Guma smazala rozek - stranka uz se neotoci.")]
     public bool zamceno;
     public bool naRubu;
+    [Tooltip("Kolikrat uz hrac stranku otocil (cte to navod).")]
+    public int otoceni;
     public float casOtoceni = 0.3f;
     [Tooltip("Jak moc prosvita druha strana.")]
     public float prosvita = 0.22f;
@@ -27,6 +29,7 @@ public class OhybStranky : MonoBehaviour
         if (!Pauza.pauznuto && odemceno && !zamceno && t >= 1f && Klic.StisklF())
         {
             naRubu = !naRubu;
+            otoceni++;
             t = 0f;
             Debug.Log(naRubu ? "Stranka otocena na rub" : "Stranka otocena na lic");
         }

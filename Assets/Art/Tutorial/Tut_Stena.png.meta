@@ -1,0 +1,702 @@
+fileFormatVersion: 2
+guid: b968c46af1f75524e8a75ca561e6ea93
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8310219361023483980
+    second: Tut_Stena_0
+  - first:
+      213: -6412959294478625941
+    second: Tut_Stena_1
+  - first:
+      213: -3337117852293337298
+    second: Tut_Stena_2
+  - first:
+      213: -8638971475169140127
+    second: Tut_Stena_3
+  - first:
+      213: 939104647014680138
+    second: Tut_Stena_4
+  - first:
+      213: 7910282068648099541
+    second: Tut_Stena_5
+  - first:
+      213: -5896021346384203664
+    second: Tut_Stena_6
+  - first:
+      213: -8178111701982075679
+    second: Tut_Stena_7
+  - first:
+      213: -1612236411117743591
+    second: Tut_Stena_8
+  - first:
+      213: -486705201532592859
+    second: Tut_Stena_9
+  - first:
+      213: -713840510669384845
+    second: Tut_Stena_10
+  - first:
+      213: -8982187696489745306
+    second: Tut_Stena_11
+  - first:
+      213: -1286091170883822293
+    second: Tut_Stena_12
+  - first:
+      213: -4072436517799745619
+    second: Tut_Stena_13
+  - first:
+      213: -2644682223104196824
+    second: Tut_Stena_14
+  - first:
+      213: 5226740930276543484
+    second: Tut_Stena_15
+  - first:
+      213: 4262947677230769298
+    second: Tut_Stena_16
+  - first:
+      213: -1169627428030108981
+    second: Tut_Stena_17
+  - first:
+      213: -2297844849757915806
+    second: Tut_Stena_18
+  - first:
+      213: 1626367610570291264
+    second: Tut_Stena_19
+  - first:
+      213: -2582821511588096114
+    second: Tut_Stena_20
+  - first:
+      213: 2711043625995900975
+    second: Tut_Stena_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 1
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 1
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: -0.8
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tut_Stena_0
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 16
+        width: 56
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf1f94458b2cac80800000000000000
+      internalID: -8310219361023483980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Stena_1
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 22
+        width: 55
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b63df8dbf779007a0800000000000000
+      internalID: -6412959294478625941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Stena_2
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 10
+        width: 60
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2fe0708efc20b1d0800000000000000
+      internalID: -3337117852293337298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Stena_3
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 22
+        width: 42
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 162afcde6353c1880800000000000000
+      internalID: -8638971475169140127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Stena_4
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 37
+        width: 39
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a468a3c63be580d00800000000000000
+      internalID: 939104647014680138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Stena_5
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 52
+        width: 42
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5de79e681a7f6cd60800000000000000
+      internalID: 7910282068648099541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Stena_6
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 33
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07036ace2df1d2ea0800000000000000
+      internalID: -5896021346384203664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Stena_7
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 7
+        width: 50
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e4a4ed8cb2818e80800000000000000
+      internalID: -8178111701982075679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Stena_8
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 23
+        width: 41
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 912506da68f20a9e0800000000000000
+      internalID: -1612236411117743591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Stena_9
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 23
+        width: 66
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52d9058a230ee39f0800000000000000
+      internalID: -486705201532592859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Stena_10
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 18
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 373944f66dde716f0800000000000000
+      internalID: -713840510669384845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Stena_11
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 21
+        width: 65
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66438d431ebd85380800000000000000
+      internalID: -8982187696489745306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Stena_12
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 30
+        width: 62
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2d14b2e4e2e62ee0800000000000000
+      internalID: -1286091170883822293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Stena_13
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 15
+        width: 58
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da7a732509ccb77c0800000000000000
+      internalID: -4072436517799745619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Stena_14
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 24
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82f751cb7833c4bd0800000000000000
+      internalID: -2644682223104196824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Stena_15
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 12
+        width: 59
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfbc0220f2d198840800000000000000
+      internalID: 5226740930276543484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Stena_16
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 34
+        width: 41
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 294aa6d8358092b30800000000000000
+      internalID: 4262947677230769298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Stena_17
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 42
+        width: 22
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bca26b81d06a4cfe0800000000000000
+      internalID: -1169627428030108981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Stena_18
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 6
+        width: 39
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 265f73d984a6c10e0800000000000000
+      internalID: -2297844849757915806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Stena_19
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 10
+        width: 54
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0483e3699b4029610800000000000000
+      internalID: 1626367610570291264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Stena_20
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 4
+        width: 44
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e87dd830589f72cd0800000000000000
+      internalID: -2582821511588096114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Stena_21
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 21
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f28921a60df8f9520800000000000000
+      internalID: 2711043625995900975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Tut_Stena_0: -8310219361023483980
+      Tut_Stena_1: -6412959294478625941
+      Tut_Stena_10: -713840510669384845
+      Tut_Stena_11: -8982187696489745306
+      Tut_Stena_12: -1286091170883822293
+      Tut_Stena_13: -4072436517799745619
+      Tut_Stena_14: -2644682223104196824
+      Tut_Stena_15: 5226740930276543484
+      Tut_Stena_16: 4262947677230769298
+      Tut_Stena_17: -1169627428030108981
+      Tut_Stena_18: -2297844849757915806
+      Tut_Stena_19: 1626367610570291264
+      Tut_Stena_2: -3337117852293337298
+      Tut_Stena_20: -2582821511588096114
+      Tut_Stena_21: 2711043625995900975
+      Tut_Stena_3: -8638971475169140127
+      Tut_Stena_4: 939104647014680138
+      Tut_Stena_5: 7910282068648099541
+      Tut_Stena_6: -5896021346384203664
+      Tut_Stena_7: -8178111701982075679
+      Tut_Stena_8: -1612236411117743591
+      Tut_Stena_9: -486705201532592859
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

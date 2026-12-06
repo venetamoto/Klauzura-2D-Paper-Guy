@@ -1,0 +1,1326 @@
+fileFormatVersion: 2
+guid: 7f3ecc636901f7047acd0c31c55a4e7c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6332883450618628994
+    second: Tut_Guma_0
+  - first:
+      213: 4203226498674211904
+    second: Tut_Guma_1
+  - first:
+      213: -8948224932290336286
+    second: Tut_Guma_2
+  - first:
+      213: -8042466056458376529
+    second: Tut_Guma_3
+  - first:
+      213: -2222892244382606837
+    second: Tut_Guma_4
+  - first:
+      213: 338711134422831315
+    second: Tut_Guma_5
+  - first:
+      213: 1110070069244640839
+    second: Tut_Guma_6
+  - first:
+      213: -4501320303630751472
+    second: Tut_Guma_7
+  - first:
+      213: -6607847989249820670
+    second: Tut_Guma_8
+  - first:
+      213: -1887527244663343821
+    second: Tut_Guma_9
+  - first:
+      213: 3815029388740963906
+    second: Tut_Guma_10
+  - first:
+      213: 4901170645808115086
+    second: Tut_Guma_11
+  - first:
+      213: 7580257343819185289
+    second: Tut_Guma_12
+  - first:
+      213: -6309446093312895850
+    second: Tut_Guma_13
+  - first:
+      213: -4999976826731798407
+    second: Tut_Guma_14
+  - first:
+      213: 4448741466201841259
+    second: Tut_Guma_15
+  - first:
+      213: -5062624788494759738
+    second: Tut_Guma_16
+  - first:
+      213: 2813037799940588562
+    second: Tut_Guma_17
+  - first:
+      213: 930452350148088016
+    second: Tut_Guma_18
+  - first:
+      213: 5035603542047340911
+    second: Tut_Guma_19
+  - first:
+      213: -1941608073278094751
+    second: Tut_Guma_20
+  - first:
+      213: -9201883849114305784
+    second: Tut_Guma_21
+  - first:
+      213: -4160305033832086918
+    second: Tut_Guma_22
+  - first:
+      213: 8628505136887675613
+    second: Tut_Guma_23
+  - first:
+      213: 3736875709726839658
+    second: Tut_Guma_24
+  - first:
+      213: 6133987223191533756
+    second: Tut_Guma_25
+  - first:
+      213: -8148430717020978353
+    second: Tut_Guma_26
+  - first:
+      213: 1524473205993443633
+    second: Tut_Guma_27
+  - first:
+      213: -8213918608541782133
+    second: Tut_Guma_28
+  - first:
+      213: 5105562538912695923
+    second: Tut_Guma_29
+  - first:
+      213: -3670689778390157753
+    second: Tut_Guma_30
+  - first:
+      213: 7565883537834607466
+    second: Tut_Guma_31
+  - first:
+      213: -9092695580838623592
+    second: Tut_Guma_32
+  - first:
+      213: 8623883073767590055
+    second: Tut_Guma_33
+  - first:
+      213: 914438606377474194
+    second: Tut_Guma_34
+  - first:
+      213: -3096698036556067151
+    second: Tut_Guma_35
+  - first:
+      213: 7291428113091100742
+    second: Tut_Guma_36
+  - first:
+      213: 6835620600405790174
+    second: Tut_Guma_37
+  - first:
+      213: -5345918290165930819
+    second: Tut_Guma_38
+  - first:
+      213: -2719382716205056389
+    second: Tut_Guma_39
+  - first:
+      213: 2173436447087286425
+    second: Tut_Guma_40
+  - first:
+      213: -7056037272597320452
+    second: Tut_Guma_41
+  - first:
+      213: 2685193950647803069
+    second: Tut_Guma_42
+  - first:
+      213: -6553679480839874342
+    second: Tut_Guma_43
+  - first:
+      213: -1167493405603140189
+    second: Tut_Guma_44
+  - first:
+      213: 5003073660617906430
+    second: Tut_Guma_45
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 1
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 1
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: -0.8
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tut_Guma_0
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 77
+        width: 25
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28bc21ef1fbe2e750800000000000000
+      internalID: 6332883450618628994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_1
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 69
+        width: 28
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04c3cfb1b3cd45a30800000000000000
+      internalID: 4203226498674211904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_2
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 79
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e96a8475d481d380800000000000000
+      internalID: -8948224932290336286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_3
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 73
+        width: 61
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faa69a28bbb636090800000000000000
+      internalID: -8042466056458376529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_4
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 78
+        width: 21
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0a9a97f743b621e0800000000000000
+      internalID: -2222892244382606837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_5
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 77
+        width: 43
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d01eb07bf753b400800000000000000
+      internalID: 338711134422831315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_6
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 74
+        width: 42
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74ebe19b8d2c76f00800000000000000
+      internalID: 1110070069244640839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_7
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 76
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 019e5d968091881c0800000000000000
+      internalID: -4501320303630751472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_8
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 81
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2083cfe73453c44a0800000000000000
+      internalID: -6607847989249820670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_9
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 77
+        width: 23
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33538f5b8f72ec5e0800000000000000
+      internalID: -1887527244663343821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_10
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 77
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24ea4932405b1f430800000000000000
+      internalID: 3815029388740963906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_11
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 74
+        width: 27
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8de6fe1cb4740440800000000000000
+      internalID: 4901170645808115086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_12
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 77
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98c736c64eb723960800000000000000
+      internalID: 7580257343819185289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_13
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 74
+        width: 63
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 694db9ef4385078a0800000000000000
+      internalID: -6309446093312895850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_14
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 79
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 970677d21938c9ab0800000000000000
+      internalID: -4999976826731798407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_15
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 76
+        width: 51
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6ed2860bca1dbd30800000000000000
+      internalID: 4448741466201841259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_16
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 15
+        width: 22
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c8ceaae391fdb9b0800000000000000
+      internalID: -5062624788494759738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_17
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 14
+        width: 24
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 214843599fae90720800000000000000
+      internalID: 2813037799940588562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_18
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 17
+        width: 25
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d011039b71a9ec00800000000000000
+      internalID: 930452350148088016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_19
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 10
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f693e61edbe02e540800000000000000
+      internalID: 5035603542047340911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_20
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 16
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1628a339eb50e05e0800000000000000
+      internalID: -1941608073278094751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_21
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 8
+        width: 27
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80b332594675c4080800000000000000
+      internalID: -9201883849114305784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_22
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 16
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a724b2d2d90a346c0800000000000000
+      internalID: -4160305033832086918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_23
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 6
+        width: 50
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddab2dac4bb9eb770800000000000000
+      internalID: 8628505136887675613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_24
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 14
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a63dd00c8ac0cd330800000000000000
+      internalID: 3736875709726839658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_25
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 13
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb8bd1751ec402550800000000000000
+      internalID: 6133987223191533756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_26
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 18
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4345136f65faee80800000000000000
+      internalID: -8148430717020978353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_27
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 16
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13117d8cd44082510800000000000000
+      internalID: 1524473205993443633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_28
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 16
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8f65e37b8c420e80800000000000000
+      internalID: -8213918608541782133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_29
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 11
+        width: 23
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 376ce66241a9ad640800000000000000
+      internalID: 5105562538912695923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_30
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 15
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 746b56e38171f0dc0800000000000000
+      internalID: -3670689778390157753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_31
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 14
+        width: 22
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a638b9cedfa6ff860800000000000000
+      internalID: 7565883537834607466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_32
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 17
+        width: 22
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 896895d5b8140d180800000000000000
+      internalID: -9092695580838623592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_33
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 9
+        width: 21
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a8cb6cd6ff2ea770800000000000000
+      internalID: 8623883073767590055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_34
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 15
+        width: 47
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 298580e411db0bc00800000000000000
+      internalID: 914438606377474194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_35
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 14
+        width: 23
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1be0d62fa815605d0800000000000000
+      internalID: -3096698036556067151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_36
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 11
+        width: 28
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 640871abc3b503560800000000000000
+      internalID: 7291428113091100742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_37
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 16
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edd878a28b00dde50800000000000000
+      internalID: 6835620600405790174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_38
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 37
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db4656493ab7fc5b0800000000000000
+      internalID: -5345918290165930819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_39
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 12
+        width: 21
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7eb248d3dfc24ad0800000000000000
+      internalID: -2719382716205056389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_40
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 5
+        width: 27
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 998568aeee8992e10800000000000000
+      internalID: 2173436447087286425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_41
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 14
+        width: 25
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfcabec2c7be31e90800000000000000
+      internalID: -7056037272597320452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_42
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 15
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbcd36ddba9b34520800000000000000
+      internalID: 2685193950647803069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_43
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 11
+        width: 24
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad8d5cc2c37ac05a0800000000000000
+      internalID: -6553679480839874342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_44
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 19
+        width: 10
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ade969eeea3ccfe0800000000000000
+      internalID: -1167493405603140189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Guma_45
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 11
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef85e36acfc7e6540800000000000000
+      internalID: 5003073660617906430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Tut_Guma_0: 6332883450618628994
+      Tut_Guma_1: 4203226498674211904
+      Tut_Guma_10: 3815029388740963906
+      Tut_Guma_11: 4901170645808115086
+      Tut_Guma_12: 7580257343819185289
+      Tut_Guma_13: -6309446093312895850
+      Tut_Guma_14: -4999976826731798407
+      Tut_Guma_15: 4448741466201841259
+      Tut_Guma_16: -5062624788494759738
+      Tut_Guma_17: 2813037799940588562
+      Tut_Guma_18: 930452350148088016
+      Tut_Guma_19: 5035603542047340911
+      Tut_Guma_2: -8948224932290336286
+      Tut_Guma_20: -1941608073278094751
+      Tut_Guma_21: -9201883849114305784
+      Tut_Guma_22: -4160305033832086918
+      Tut_Guma_23: 8628505136887675613
+      Tut_Guma_24: 3736875709726839658
+      Tut_Guma_25: 6133987223191533756
+      Tut_Guma_26: -8148430717020978353
+      Tut_Guma_27: 1524473205993443633
+      Tut_Guma_28: -8213918608541782133
+      Tut_Guma_29: 5105562538912695923
+      Tut_Guma_3: -8042466056458376529
+      Tut_Guma_30: -3670689778390157753
+      Tut_Guma_31: 7565883537834607466
+      Tut_Guma_32: -9092695580838623592
+      Tut_Guma_33: 8623883073767590055
+      Tut_Guma_34: 914438606377474194
+      Tut_Guma_35: -3096698036556067151
+      Tut_Guma_36: 7291428113091100742
+      Tut_Guma_37: 6835620600405790174
+      Tut_Guma_38: -5345918290165930819
+      Tut_Guma_39: -2719382716205056389
+      Tut_Guma_4: -2222892244382606837
+      Tut_Guma_40: 2173436447087286425
+      Tut_Guma_41: -7056037272597320452
+      Tut_Guma_42: 2685193950647803069
+      Tut_Guma_43: -6553679480839874342
+      Tut_Guma_44: -1167493405603140189
+      Tut_Guma_45: 5003073660617906430
+      Tut_Guma_5: 338711134422831315
+      Tut_Guma_6: 1110070069244640839
+      Tut_Guma_7: -4501320303630751472
+      Tut_Guma_8: -6607847989249820670
+      Tut_Guma_9: -1887527244663343821
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

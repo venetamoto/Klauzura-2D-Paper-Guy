@@ -1,0 +1,702 @@
+fileFormatVersion: 2
+guid: 0b7cbb999b74c6544a8da47e42c8bf70
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8456205933519324040
+    second: Tut_Konec_0
+  - first:
+      213: 7403634912608518806
+    second: Tut_Konec_1
+  - first:
+      213: 7307894067931002471
+    second: Tut_Konec_2
+  - first:
+      213: -1691881812158813456
+    second: Tut_Konec_3
+  - first:
+      213: -1790895344278829479
+    second: Tut_Konec_4
+  - first:
+      213: 6633907629799905124
+    second: Tut_Konec_5
+  - first:
+      213: -1748415399332993711
+    second: Tut_Konec_6
+  - first:
+      213: -1337771537541876086
+    second: Tut_Konec_7
+  - first:
+      213: -6729911243885302004
+    second: Tut_Konec_8
+  - first:
+      213: -1163678835251045216
+    second: Tut_Konec_9
+  - first:
+      213: -8665535939351487005
+    second: Tut_Konec_10
+  - first:
+      213: -3839022810050544790
+    second: Tut_Konec_11
+  - first:
+      213: -2153758456196486067
+    second: Tut_Konec_12
+  - first:
+      213: -5416048319898227904
+    second: Tut_Konec_13
+  - first:
+      213: 3188067604169232053
+    second: Tut_Konec_14
+  - first:
+      213: 5498535888686003425
+    second: Tut_Konec_15
+  - first:
+      213: -2067014229143183510
+    second: Tut_Konec_16
+  - first:
+      213: -5457236170237984621
+    second: Tut_Konec_17
+  - first:
+      213: 4294861461917383946
+    second: Tut_Konec_18
+  - first:
+      213: -7675123103964078981
+    second: Tut_Konec_19
+  - first:
+      213: 2223543909242923176
+    second: Tut_Konec_20
+  - first:
+      213: -4075254844656534417
+    second: Tut_Konec_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 1
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 1
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: -0.8
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tut_Konec_0
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 14
+        width: 55
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87cb701a18585aa80800000000000000
+      internalID: -8456205933519324040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Konec_1
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 32
+        width: 51
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69206b41abefeb660800000000000000
+      internalID: 7403634912608518806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Konec_2
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 11
+        width: 55
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76636379feada6560800000000000000
+      internalID: 7307894067931002471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Konec_3
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 37
+        width: 36
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fa6450b47a3588e0800000000000000
+      internalID: -1691881812158813456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Konec_4
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 31
+        width: 37
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9560c564c267527e0800000000000000
+      internalID: -1790895344278829479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Konec_5
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 30
+        width: 38
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4671af267df501c50800000000000000
+      internalID: 6633907629799905124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Konec_6
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 19
+        width: 46
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1552fe235716cb7e0800000000000000
+      internalID: -1748415399332993711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Konec_7
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 23
+        width: 37
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a86303adfd74f6de0800000000000000
+      internalID: -1337771537541876086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Konec_8
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 15
+        width: 63
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f2f4a516d8a92a0800000000000000
+      internalID: -6729911243885302004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Konec_9
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 29
+        width: 45
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ac9838c348c9dfe0800000000000000
+      internalID: -1163678835251045216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Konec_10
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 22
+        width: 55
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3edd292a9f4ddb780800000000000000
+      internalID: -8665535939351487005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Konec_11
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 8
+        width: 64
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6bb052281d09bac0800000000000000
+      internalID: -3839022810050544790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Konec_12
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 24
+        width: 52
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4c2a6e58105c12e0800000000000000
+      internalID: -2153758456196486067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Konec_13
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 26
+        width: 46
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04b6d1e9fb456d4b0800000000000000
+      internalID: -5416048319898227904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Konec_14
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 10
+        width: 57
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be007a489a4e3c20800000000000000
+      internalID: 3188067604169232053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Konec_15
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 4
+        width: 59
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e4bddd1249be4c40800000000000000
+      internalID: 5498535888686003425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Konec_16
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 22
+        width: 52
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f1e36928d7053e0800000000000000
+      internalID: -2067014229143183510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Konec_17
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 48
+        width: 23
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3904d89ed900444b0800000000000000
+      internalID: -5457236170237984621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Konec_18
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 16
+        width: 38
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0db9159eb96a9b30800000000000000
+      internalID: 4294861461917383946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Konec_19
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 18
+        width: 46
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7cd3d4933c7c7590800000000000000
+      internalID: -7675123103964078981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Konec_20
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 7
+        width: 40
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a868e4976d9bde10800000000000000
+      internalID: 2223543909242923176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Konec_21
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 28
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6cbe077f49c177c0800000000000000
+      internalID: -4075254844656534417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Tut_Konec_0: -8456205933519324040
+      Tut_Konec_1: 7403634912608518806
+      Tut_Konec_10: -8665535939351487005
+      Tut_Konec_11: -3839022810050544790
+      Tut_Konec_12: -2153758456196486067
+      Tut_Konec_13: -5416048319898227904
+      Tut_Konec_14: 3188067604169232053
+      Tut_Konec_15: 5498535888686003425
+      Tut_Konec_16: -2067014229143183510
+      Tut_Konec_17: -5457236170237984621
+      Tut_Konec_18: 4294861461917383946
+      Tut_Konec_19: -7675123103964078981
+      Tut_Konec_2: 7307894067931002471
+      Tut_Konec_20: 2223543909242923176
+      Tut_Konec_21: -4075254844656534417
+      Tut_Konec_3: -1691881812158813456
+      Tut_Konec_4: -1790895344278829479
+      Tut_Konec_5: 6633907629799905124
+      Tut_Konec_6: -1748415399332993711
+      Tut_Konec_7: -1337771537541876086
+      Tut_Konec_8: -6729911243885302004
+      Tut_Konec_9: -1163678835251045216
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

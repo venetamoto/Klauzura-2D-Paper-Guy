@@ -1,0 +1,1170 @@
+fileFormatVersion: 2
+guid: 1e721e7a0eac71c418a9409c82618ff8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7719404902404938964
+    second: Tut_Bledy_0
+  - first:
+      213: 8005969865011149604
+    second: Tut_Bledy_1
+  - first:
+      213: 3818304183018114518
+    second: Tut_Bledy_2
+  - first:
+      213: -6749646541854783566
+    second: Tut_Bledy_3
+  - first:
+      213: -4721532443852453933
+    second: Tut_Bledy_4
+  - first:
+      213: -807698857563463902
+    second: Tut_Bledy_5
+  - first:
+      213: 1224531683690337573
+    second: Tut_Bledy_6
+  - first:
+      213: -2582705100236973790
+    second: Tut_Bledy_7
+  - first:
+      213: 8352674072134834384
+    second: Tut_Bledy_8
+  - first:
+      213: -2802035630867249795
+    second: Tut_Bledy_9
+  - first:
+      213: -4997401437362088985
+    second: Tut_Bledy_10
+  - first:
+      213: 5338344309904282281
+    second: Tut_Bledy_11
+  - first:
+      213: 285022266656534120
+    second: Tut_Bledy_12
+  - first:
+      213: 5001217466882080996
+    second: Tut_Bledy_13
+  - first:
+      213: 2931899170671772347
+    second: Tut_Bledy_14
+  - first:
+      213: 3988162016018036079
+    second: Tut_Bledy_15
+  - first:
+      213: 3742194277682536960
+    second: Tut_Bledy_16
+  - first:
+      213: -8733461579983731221
+    second: Tut_Bledy_17
+  - first:
+      213: -3058924502528044447
+    second: Tut_Bledy_18
+  - first:
+      213: 4070150734694405356
+    second: Tut_Bledy_19
+  - first:
+      213: 728178151406154387
+    second: Tut_Bledy_20
+  - first:
+      213: 630969333849774513
+    second: Tut_Bledy_21
+  - first:
+      213: -6672317577827723366
+    second: Tut_Bledy_22
+  - first:
+      213: 8178766583073398581
+    second: Tut_Bledy_23
+  - first:
+      213: 3341283915465096277
+    second: Tut_Bledy_24
+  - first:
+      213: -84008124062234985
+    second: Tut_Bledy_25
+  - first:
+      213: 1287791314198201976
+    second: Tut_Bledy_26
+  - first:
+      213: -5607640339068882380
+    second: Tut_Bledy_27
+  - first:
+      213: 7664768784638633266
+    second: Tut_Bledy_28
+  - first:
+      213: 4366402006693738232
+    second: Tut_Bledy_29
+  - first:
+      213: -7027084427889562080
+    second: Tut_Bledy_30
+  - first:
+      213: 8239298586510317668
+    second: Tut_Bledy_31
+  - first:
+      213: -6985203715825604898
+    second: Tut_Bledy_32
+  - first:
+      213: 180511569290053666
+    second: Tut_Bledy_33
+  - first:
+      213: -3935104464612951858
+    second: Tut_Bledy_34
+  - first:
+      213: 5348627426828109934
+    second: Tut_Bledy_35
+  - first:
+      213: 2318623746958485608
+    second: Tut_Bledy_36
+  - first:
+      213: -4750238544376059863
+    second: Tut_Bledy_37
+  - first:
+      213: 2761398921445155419
+    second: Tut_Bledy_38
+  - first:
+      213: -8594567000756357412
+    second: Tut_Bledy_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 1
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 1
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: -0.8
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tut_Bledy_0
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 79
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c23aeb2f32a2fd490800000000000000
+      internalID: -7719404902404938964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_1
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 72
+        width: 24
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42bb87ebc2bea1f60800000000000000
+      internalID: 8005969865011149604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_2
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 77
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ddce299c675df430800000000000000
+      internalID: 3818304183018114518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_3
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 80
+        width: 22
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b74d493b307452a0800000000000000
+      internalID: -6749646541854783566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_4
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 78
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d741b0124fb97eb0800000000000000
+      internalID: -4721532443852453933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 72
+        width: 26
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22fd07d1b2a7ac4f0800000000000000
+      internalID: -807698857563463902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_6
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 78
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 525d29614196ef010800000000000000
+      internalID: 1224531683690337573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_7
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 79
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22919c42563682cd0800000000000000
+      internalID: -2582705100236973790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_8
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 70
+        width: 26
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d8563270d8aae370800000000000000
+      internalID: 8352674072134834384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_9
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 76
+        width: 20
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d758b26807b2d19d0800000000000000
+      internalID: -2802035630867249795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_10
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 72
+        width: 42
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e3910ebed9a5aab0800000000000000
+      internalID: -4997401437362088985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_11
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 78
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a29298bddb951a40800000000000000
+      internalID: 5338344309904282281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_12
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 79
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86ea32dcd3a94f300800000000000000
+      internalID: 285022266656534120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_13
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 76
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e04cfdd9c4e76540800000000000000
+      internalID: 5001217466882080996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_14
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 79
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb2472903c230b820800000000000000
+      internalID: 2931899170671772347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_15
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 71
+        width: 28
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f65f57f293cc85730800000000000000
+      internalID: 3988162016018036079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_16
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 73
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00264c95ed1fee330800000000000000
+      internalID: 3742194277682536960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_17
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 78
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be54c8107f28cc680800000000000000
+      internalID: -8733461579983731221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_18
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 83
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 162d3103f548c85d0800000000000000
+      internalID: -3058924502528044447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_19
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 75
+        width: 25
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce451c357841c7830800000000000000
+      internalID: 4070150734694405356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_20
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 74
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 392b3cfab220b1a00800000000000000
+      internalID: 728178151406154387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_21
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 75
+        width: 21
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b9d7402447a1c800800000000000000
+      internalID: 630969333849774513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_22
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 78
+        width: 27
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a97dbf0b38a2763a0800000000000000
+      internalID: -6672317577827723366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_23
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 75
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53fdce4dfd0d08170800000000000000
+      internalID: 8178766583073398581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_24
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 79
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55cf50ba400ae5e20800000000000000
+      internalID: 3341283915465096277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_25
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 77
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79606076e0b85def0800000000000000
+      internalID: -84008124062234985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_26
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 15
+        width: 20
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8760e9390672fd110800000000000000
+      internalID: 1287791314198201976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_27
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 20
+        width: 16
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 432f5a972d8ad22b0800000000000000
+      internalID: -5607640339068882380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_28
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 17
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23563e5999abe5a60800000000000000
+      internalID: 7664768784638633266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_29
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 13
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f6788bad73989c30800000000000000
+      internalID: 4366402006693738232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_30
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 10
+        width: 24
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ea6f4a1f7ca7e90800000000000000
+      internalID: -7027084427889562080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_31
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 5
+        width: 27
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4685357296ed75270800000000000000
+      internalID: 8239298586510317668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_32
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 14
+        width: 23
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed6e97aca329f0f90800000000000000
+      internalID: -6985203715825604898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_33
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 16
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 228c16dd05e418200800000000000000
+      internalID: 180511569290053666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_34
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 18
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec8f0b8a653b369c0800000000000000
+      internalID: -3935104464612951858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_35
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 12
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6840047e442a3a40800000000000000
+      internalID: 5348627426828109934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_36
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 21
+        width: 11
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 868ee3563086d2020800000000000000
+      internalID: 2318623746958485608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_37
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 10
+        width: 17
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 928a8143633c31eb0800000000000000
+      internalID: -4750238544376059863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_38
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 13
+        width: 21
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b52a2e340b5725620800000000000000
+      internalID: 2761398921445155419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tut_Bledy_39
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 10
+        width: 17
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd67f9949d6f9b880800000000000000
+      internalID: -8594567000756357412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Tut_Bledy_0: -7719404902404938964
+      Tut_Bledy_1: 8005969865011149604
+      Tut_Bledy_10: -4997401437362088985
+      Tut_Bledy_11: 5338344309904282281
+      Tut_Bledy_12: 285022266656534120
+      Tut_Bledy_13: 5001217466882080996
+      Tut_Bledy_14: 2931899170671772347
+      Tut_Bledy_15: 3988162016018036079
+      Tut_Bledy_16: 3742194277682536960
+      Tut_Bledy_17: -8733461579983731221
+      Tut_Bledy_18: -3058924502528044447
+      Tut_Bledy_19: 4070150734694405356
+      Tut_Bledy_2: 3818304183018114518
+      Tut_Bledy_20: 728178151406154387
+      Tut_Bledy_21: 630969333849774513
+      Tut_Bledy_22: -6672317577827723366
+      Tut_Bledy_23: 8178766583073398581
+      Tut_Bledy_24: 3341283915465096277
+      Tut_Bledy_25: -84008124062234985
+      Tut_Bledy_26: 1287791314198201976
+      Tut_Bledy_27: -5607640339068882380
+      Tut_Bledy_28: 7664768784638633266
+      Tut_Bledy_29: 4366402006693738232
+      Tut_Bledy_3: -6749646541854783566
+      Tut_Bledy_30: -7027084427889562080
+      Tut_Bledy_31: 8239298586510317668
+      Tut_Bledy_32: -6985203715825604898
+      Tut_Bledy_33: 180511569290053666
+      Tut_Bledy_34: -3935104464612951858
+      Tut_Bledy_35: 5348627426828109934
+      Tut_Bledy_36: 2318623746958485608
+      Tut_Bledy_37: -4750238544376059863
+      Tut_Bledy_38: 2761398921445155419
+      Tut_Bledy_39: -8594567000756357412
+      Tut_Bledy_4: -4721532443852453933
+      Tut_Bledy_5: -807698857563463902
+      Tut_Bledy_6: 1224531683690337573
+      Tut_Bledy_7: -2582705100236973790
+      Tut_Bledy_8: 8352674072134834384
+      Tut_Bledy_9: -2802035630867249795
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

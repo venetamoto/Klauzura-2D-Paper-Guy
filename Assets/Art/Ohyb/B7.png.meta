@@ -14,14 +14,11 @@ TextureImporter:
   - first:
       213: -2998329244100455254
     second: B7_3
-  - first:
-      213: -6941272505530106844
-    second: B7_4
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
-    mipMapMode: 0
-    enableMipMap: 0
+    mipMapMode: 1
+    enableMipMap: 1
     sRGBTexture: 1
     linearTexture: 0
     fadeOut: 0
@@ -40,7 +37,7 @@ TextureImporter:
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
   vTOnly: 0
-  ignoreMipmapLimit: 0
+  ignoreMipmapLimit: 1
   grayScaleToAlpha: 0
   generateCubemap: 6
   cubemapConvolution: 0
@@ -51,14 +48,14 @@ TextureImporter:
     serializedVersion: 2
     filterMode: 1
     aniso: 1
-    mipBias: 0
+    mipBias: -0.8
     wrapU: 1
     wrapV: 1
     wrapW: 1
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -87,7 +84,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -128,10 +125,10 @@ TextureImporter:
       name: B7_0
       rect:
         serializedVersion: 2
-        x: 9
-        y: 27
-        width: 56
-        height: 69
+        x: 16
+        y: 5
+        width: 61
+        height: 119
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -150,10 +147,10 @@ TextureImporter:
       name: B7_1
       rect:
         serializedVersion: 2
-        x: 64
-        y: 26
-        width: 51
-        height: 66
+        x: 76
+        y: 13
+        width: 147
+        height: 96
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -172,10 +169,10 @@ TextureImporter:
       name: B7_2
       rect:
         serializedVersion: 2
-        x: 120
-        y: 23
-        width: 45
-        height: 69
+        x: 229
+        y: 29
+        width: 39
+        height: 83
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -194,10 +191,10 @@ TextureImporter:
       name: B7_3
       rect:
         serializedVersion: 2
-        x: 162
-        y: 8
-        width: 60
-        height: 100
+        x: 250
+        y: 17
+        width: 21
+        height: 33
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -212,33 +209,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: B7_4
-      rect:
-        serializedVersion: 2
-        x: 222
-        y: 13
-        width: 50
-        height: 80
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 42c31b2ce65abaf90800000000000000
-      internalID: -6941272505530106844
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -252,7 +227,6 @@ TextureImporter:
       B7_1: 5455876415443036286
       B7_2: 776505320658762581
       B7_3: -2998329244100455254
-      B7_4: -6941272505530106844
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

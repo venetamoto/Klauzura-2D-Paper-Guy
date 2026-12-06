@@ -14,11 +14,44 @@ TextureImporter:
   - first:
       213: -3253526501685702220
     second: S9_Konec_3
+  - first:
+      213: 3654011923461142633
+    second: S9_Konec_4
+  - first:
+      213: 3178537830252669282
+    second: S9_Konec_5
+  - first:
+      213: 6688032293050438157
+    second: S9_Konec_6
+  - first:
+      213: 1098203876576873261
+    second: S9_Konec_7
+  - first:
+      213: -3268361384600195347
+    second: S9_Konec_8
+  - first:
+      213: -6493437482430726455
+    second: S9_Konec_9
+  - first:
+      213: -1368670470351218971
+    second: S9_Konec_10
+  - first:
+      213: -1645644980276493191
+    second: S9_Konec_11
+  - first:
+      213: -8192193937547311885
+    second: S9_Konec_12
+  - first:
+      213: 8549655058706461711
+    second: S9_Konec_13
+  - first:
+      213: -4673471681849025988
+    second: S9_Konec_14
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
-    mipMapMode: 0
-    enableMipMap: 0
+    mipMapMode: 1
+    enableMipMap: 1
     sRGBTexture: 1
     linearTexture: 0
     fadeOut: 0
@@ -37,7 +70,7 @@ TextureImporter:
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
   vTOnly: 0
-  ignoreMipmapLimit: 0
+  ignoreMipmapLimit: 1
   grayScaleToAlpha: 0
   generateCubemap: 6
   cubemapConvolution: 0
@@ -48,14 +81,14 @@ TextureImporter:
     serializedVersion: 2
     filterMode: 1
     aniso: 1
-    mipBias: 0
+    mipBias: -0.8
     wrapU: 1
     wrapV: 1
     wrapW: 1
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -84,7 +117,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -125,10 +158,10 @@ TextureImporter:
       name: S9_Konec_0
       rect:
         serializedVersion: 2
-        x: 9
-        y: 17
-        width: 37
-        height: 74
+        x: 69
+        y: 24
+        width: 59
+        height: 86
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -147,10 +180,10 @@ TextureImporter:
       name: S9_Konec_1
       rect:
         serializedVersion: 2
-        x: 47
-        y: 12
-        width: 50
-        height: 71
+        x: 121
+        y: 14
+        width: 106
+        height: 97
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -169,10 +202,10 @@ TextureImporter:
       name: S9_Konec_2
       rect:
         serializedVersion: 2
-        x: 97
-        y: 22
-        width: 35
-        height: 66
+        x: 224
+        y: 17
+        width: 55
+        height: 81
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -191,10 +224,10 @@ TextureImporter:
       name: S9_Konec_3
       rect:
         serializedVersion: 2
-        x: 139
-        y: 8
-        width: 45
-        height: 74
+        x: 321
+        y: 23
+        width: 61
+        height: 88
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -209,11 +242,253 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: S9_Konec_4
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 26
+        width: 60
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96871fe0c78a5b230800000000000000
+      internalID: 3654011923461142633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: S9_Konec_5
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 26
+        width: 61
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 269e955e05f6c1c20800000000000000
+      internalID: 3178537830252669282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: S9_Konec_6
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 4
+        width: 65
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d02dc919fe9a0dc50800000000000000
+      internalID: 6688032293050438157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: S9_Konec_7
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 17
+        width: 57
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2b42527b9a9d3f00800000000000000
+      internalID: 1098203876576873261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: S9_Konec_8
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 20
+        width: 53
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dee2d4123a274a2d0800000000000000
+      internalID: -3268361384600195347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: S9_Konec_9
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 17
+        width: 57
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ce7280730da2e5a0800000000000000
+      internalID: -6493437482430726455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: S9_Konec_10
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 15
+        width: 101
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e616207571810de0800000000000000
+      internalID: -1368670470351218971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: S9_Konec_11
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 22
+        width: 47
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97407340c9e7929e0800000000000000
+      internalID: -1645644980276493191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: S9_Konec_12
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 7
+        width: 57
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f44265940b7f4e80800000000000000
+      internalID: -8192193937547311885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: S9_Konec_13
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 8
+        width: 61
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f04f1565af976a670800000000000000
+      internalID: 8549655058706461711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: S9_Konec_14
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 26
+        width: 52
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3a9a87344e742fb0800000000000000
+      internalID: -4673471681849025988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -225,8 +500,19 @@ TextureImporter:
     nameFileIdTable:
       S9_Konec_0: 2789942120705590593
       S9_Konec_1: -5565994933460413976
+      S9_Konec_10: -1368670470351218971
+      S9_Konec_11: -1645644980276493191
+      S9_Konec_12: -8192193937547311885
+      S9_Konec_13: 8549655058706461711
+      S9_Konec_14: -4673471681849025988
       S9_Konec_2: -2202749859540848259
       S9_Konec_3: -3253526501685702220
+      S9_Konec_4: 3654011923461142633
+      S9_Konec_5: 3178537830252669282
+      S9_Konec_6: 6688032293050438157
+      S9_Konec_7: 1098203876576873261
+      S9_Konec_8: -3268361384600195347
+      S9_Konec_9: -6493437482430726455
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

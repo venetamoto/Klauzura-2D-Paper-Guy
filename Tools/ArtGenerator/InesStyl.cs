@@ -11,6 +11,7 @@ using System.IO;
 static class InesStyl
 {
     public static string Font = "Ink Free";
+    public static Color Barva = Color.FromArgb(255, 22, 22, 26);
 
     public static void Napis(string cil, int sirka, int vyska, string text, int seed)
     {
@@ -57,6 +58,8 @@ static class InesStyl
         using (var m = new Matrix(0.62f, 0f, -0.2f, 1f, 0f, 0f)) all.Transform(m);
         var bounds = all.GetBounds();
 
+        // sirka 0 = podle textu (vyska dana)
+        if (sirka <= 0) sirka = (int)Math.Ceiling(bounds.Width * (vyska * 0.88f / bounds.Height) / 0.88f) + 2;
         using var bmp = new Bitmap(sirka, vyska, PixelFormat.Format32bppArgb);
         using (var g = Graphics.FromImage(bmp))
         {
@@ -69,10 +72,10 @@ static class InesStyl
             float oy = (vyska - bounds.Height * (1 + extra) * s) / 2f - bounds.Y * s;
             g.TranslateTransform(ox, oy);
             g.ScaleTransform(s, s);
-            using (var b = new SolidBrush(Color.FromArgb(255, 22, 22, 26))) g.FillPath(b, all);
-            using (var p = new Pen(Color.FromArgb(160, 22, 22, 26), 2.5f) { LineJoin = LineJoin.Round }) g.DrawPath(p, all);
+            using (var b = new SolidBrush(Barva)) g.FillPath(b, all);
+            using (var p = new Pen(Color.FromArgb(160, Barva.R, Barva.G, Barva.B), 2.5f) { LineJoin = LineJoin.Round }) g.DrawPath(p, all);
 
-            using (var pen = new Pen(Color.FromArgb(255, 205, 40, 45), 9f) { StartCap = LineCap.Round, EndCap = LineCap.Round })
+            using (var pen = new Pen(Barva.G > Barva.R + 20 ? Barva : Color.FromArgb(255, 205, 40, 45), 9f) { StartCap = LineCap.Round, EndCap = LineCap.Round })
                 foreach (var r in preskrt)
                 {
                     // preskrtnuti jde pres uz zuzene pismeno
@@ -111,6 +114,10 @@ static class InesStyl
     // slova (3+ pismena) velkymi pismeny jako u Ines, matematika (x, f, a, m) zustane
     static string Velka(string s)
     {
+        // bez cisel a rovnitek = obycejna veta -> cela velkymi
+        bool matika = false;
+        foreach (char c in s) if (char.IsDigit(c) || c == '=') matika = true;
+        if (!matika) return s.ToUpperInvariant();
         var sb = new System.Text.StringBuilder();
         int i = 0;
         while (i < s.Length)
@@ -120,7 +127,7 @@ static class InesStyl
                 int j = i;
                 while (j < s.Length && char.IsLetter(s[j])) j++;
                 string w = s.Substring(i, j - i);
-                sb.Append(w.Length >= 3 ? w.ToUpperInvariant() : w);
+                sb.Append(w.Length >= 2 && w != "m" ? w.ToUpperInvariant() : w);
                 i = j;
             }
             else sb.Append(s[i++]);

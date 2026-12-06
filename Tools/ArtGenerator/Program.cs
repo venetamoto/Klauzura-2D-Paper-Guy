@@ -89,10 +89,61 @@ if (what == "ztmavit")
     return;
 }
 
+if (what == "inesplosina")
+{
+    // inesplosina <cil.png> <sirka px> <vyska px> [zelena] [oci]
+    var zbytek = args.Skip(5).ToList();
+    InesPlosina.Kresli(args[2], int.Parse(args[3]), int.Parse(args[4]), args[2].GetHashCode(), zbytek.Contains("zelena"), zbytek.Contains("oci"));
+    return;
+}
+
+if (what == "inesdum")
+{
+    // inesdum <alfa cmaranice> <png...>
+    for (int i = 3; i < args.Length; i++) InesStetec.Dum(args[i], float.Parse(args[2], System.Globalization.CultureInfo.InvariantCulture));
+    return;
+}
+
+if (what == "inesstetec")
+{
+    // inesstetec <zdroj> <cil> [zelena]
+    InesStetec.Prekresli(args[2], args[3], args.Length > 4 && args[4] == "zelena");
+    return;
+}
+
+if (what == "inessrafy")
+{
+    for (int i = 2; i < args.Length; i++) InesSrafy.Srafuj(args[i]);
+    return;
+}
+
+if (what == "ineskresba" || what == "modranacernou")
+{
+    for (int i = 2; i < args.Length; i++)
+        if (what == "ineskresba") InesKresba.Kresba(args[i]); else InesKresba.ModraNaCernou(args[i]);
+    return;
+}
+
+if (what == "inesseznam")
+{
+    // inesseznam <seznam.txt>  radky "cesta.png|text" - prepise obrazek stejneho rozmeru napisem ve stylu Ines
+    foreach (string radek in File.ReadAllLines(args[2]))
+    {
+        if (radek.Trim().Length == 0 || radek.StartsWith("#")) continue;
+        int k = radek.IndexOf('|');
+        string cesta = radek.Substring(0, k), text = radek.Substring(k + 1);
+        int w, h;
+        using (var img = System.Drawing.Image.FromFile(cesta)) { w = img.Width; h = img.Height; }
+        InesStyl.Napis(cesta, w, h, text, Path.GetFileName(cesta).GetHashCode());
+    }
+    return;
+}
+
 if (what == "ines")
 {
     // ines <cil.png> <sirka> <vyska> "<text>" [font]
-    if (args.Length > 6) InesStyl.Font = args[6];
+    if (args.Length > 6 && args[6] == "zelena") InesStyl.Barva = System.Drawing.Color.FromArgb(255, 70, 112, 48);
+    else if (args.Length > 6) InesStyl.Font = args[6];
     InesStyl.Napis(args[2], int.Parse(args[3]), int.Parse(args[4]), args[5], args[2].GetHashCode());
     return;
 }

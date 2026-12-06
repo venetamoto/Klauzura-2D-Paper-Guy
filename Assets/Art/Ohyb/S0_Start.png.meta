@@ -56,11 +56,17 @@ TextureImporter:
   - first:
       213: -7815018663969735487
     second: S0_Start_17
+  - first:
+      213: -6003391728344860199
+    second: S0_Start_18
+  - first:
+      213: -6716604230164196585
+    second: S0_Start_19
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
-    mipMapMode: 0
-    enableMipMap: 0
+    mipMapMode: 1
+    enableMipMap: 1
     sRGBTexture: 1
     linearTexture: 0
     fadeOut: 0
@@ -79,7 +85,7 @@ TextureImporter:
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
   vTOnly: 0
-  ignoreMipmapLimit: 0
+  ignoreMipmapLimit: 1
   grayScaleToAlpha: 0
   generateCubemap: 6
   cubemapConvolution: 0
@@ -90,14 +96,14 @@ TextureImporter:
     serializedVersion: 2
     filterMode: 1
     aniso: 1
-    mipBias: 0
+    mipBias: -0.8
     wrapU: 1
     wrapV: 1
     wrapW: 1
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -126,7 +132,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -167,10 +173,10 @@ TextureImporter:
       name: S0_Start_0
       rect:
         serializedVersion: 2
-        x: 25
-        y: 85
-        width: 25
-        height: 22
+        x: 75
+        y: 29
+        width: 50
+        height: 83
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -189,10 +195,10 @@ TextureImporter:
       name: S0_Start_1
       rect:
         serializedVersion: 2
-        x: 209
-        y: 88
-        width: 24
-        height: 21
+        x: 121
+        y: 29
+        width: 45
+        height: 83
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -211,10 +217,10 @@ TextureImporter:
       name: S0_Start_2
       rect:
         serializedVersion: 2
-        x: 239
-        y: 17
-        width: 44
-        height: 78
+        x: 159
+        y: 22
+        width: 97
+        height: 91
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -233,10 +239,10 @@ TextureImporter:
       name: S0_Start_3
       rect:
         serializedVersion: 2
-        x: 421
-        y: 19
-        width: 46
-        height: 74
+        x: 258
+        y: 16
+        width: 41
+        height: 88
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -255,10 +261,10 @@ TextureImporter:
       name: S0_Start_4
       rect:
         serializedVersion: 2
-        x: 568
-        y: 20
-        width: 41
-        height: 73
+        x: 328
+        y: 25
+        width: 48
+        height: 81
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -277,10 +283,10 @@ TextureImporter:
       name: S0_Start_5
       rect:
         serializedVersion: 2
-        x: 745
-        y: 92
-        width: 17
-        height: 21
+        x: 361
+        y: 4
+        width: 57
+        height: 97
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -299,10 +305,10 @@ TextureImporter:
       name: S0_Start_6
       rect:
         serializedVersion: 2
-        x: 831
+        x: 418
         y: 8
-        width: 83
-        height: 92
+        width: 59
+        height: 104
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -321,10 +327,10 @@ TextureImporter:
       name: S0_Start_7
       rect:
         serializedVersion: 2
-        x: 10
-        y: 17
-        width: 40
-        height: 68
+        x: 480
+        y: 24
+        width: 52
+        height: 85
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -343,10 +349,10 @@ TextureImporter:
       name: S0_Start_8
       rect:
         serializedVersion: 2
-        x: 50
-        y: 25
-        width: 35
-        height: 65
+        x: 549
+        y: 9
+        width: 63
+        height: 115
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -365,10 +371,10 @@ TextureImporter:
       name: S0_Start_9
       rect:
         serializedVersion: 2
-        x: 90
-        y: 24
-        width: 52
-        height: 65
+        x: 599
+        y: 13
+        width: 56
+        height: 92
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -387,10 +393,10 @@ TextureImporter:
       name: S0_Start_10
       rect:
         serializedVersion: 2
-        x: 147
-        y: 14
-        width: 47
-        height: 74
+        x: 661
+        y: 24
+        width: 48
+        height: 95
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -409,10 +415,10 @@ TextureImporter:
       name: S0_Start_11
       rect:
         serializedVersion: 2
-        x: 196
-        y: 19
-        width: 45
-        height: 70
+        x: 741
+        y: 29
+        width: 59
+        height: 87
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -431,10 +437,10 @@ TextureImporter:
       name: S0_Start_12
       rect:
         serializedVersion: 2
-        x: 325
-        y: 13
+        x: 796
+        y: 32
         width: 54
-        height: 76
+        height: 75
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -453,10 +459,10 @@ TextureImporter:
       name: S0_Start_13
       rect:
         serializedVersion: 2
-        x: 365
-        y: 14
-        width: 50
-        height: 74
+        x: 846
+        y: 25
+        width: 58
+        height: 84
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -475,10 +481,10 @@ TextureImporter:
       name: S0_Start_14
       rect:
         serializedVersion: 2
-        x: 464
-        y: 25
-        width: 52
-        height: 64
+        x: 938
+        y: 24
+        width: 46
+        height: 88
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -497,10 +503,10 @@ TextureImporter:
       name: S0_Start_15
       rect:
         serializedVersion: 2
-        x: 615
-        y: 14
-        width: 100
-        height: 77
+        x: 971
+        y: 15
+        width: 65
+        height: 88
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -519,10 +525,10 @@ TextureImporter:
       name: S0_Start_16
       rect:
         serializedVersion: 2
-        x: 719
-        y: 11
-        width: 49
-        height: 79
+        x: 1038
+        y: 18
+        width: 52
+        height: 88
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -541,10 +547,10 @@ TextureImporter:
       name: S0_Start_17
       rect:
         serializedVersion: 2
-        x: 774
-        y: 15
-        width: 43
-        height: 65
+        x: 1085
+        y: 16
+        width: 55
+        height: 86
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -559,11 +565,55 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: S0_Start_18
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 19
+        width: 48
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d97c78c70bafaca0800000000000000
+      internalID: -6003391728344860199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: S0_Start_19
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 26
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7135d2ce904d9c2a0800000000000000
+      internalID: -6716604230164196585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -583,6 +633,8 @@ TextureImporter:
       S0_Start_15: -8504549575901510041
       S0_Start_16: 7881958111993895546
       S0_Start_17: -7815018663969735487
+      S0_Start_18: -6003391728344860199
+      S0_Start_19: -6716604230164196585
       S0_Start_2: 143507552441875060
       S0_Start_3: -7085911462265904015
       S0_Start_4: 6154584434310772232
