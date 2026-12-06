@@ -1,6 +1,5 @@
 using System.Collections;
 using Unity.VisualScripting;
-using UnityEditor.Callbacks;
 using UnityEngine;
 
 public class ovládáníMraku : MonoBehaviour
@@ -15,6 +14,10 @@ public class ovládáníMraku : MonoBehaviour
     [SerializeField]float speedY3 = 0f;
     [SerializeField]float speedY4 = 1.2f;
     [SerializeField]float speedY5 = -1.2f;
+
+    [SerializeField] float speedDrop;
+
+    
     bool dash = false;
     bool cas = false;
     bool coolDown = false;
@@ -32,6 +35,7 @@ public class ovládáníMraku : MonoBehaviour
     public SpriteRenderer spriteRenderer;
     public proměnaNaMrak promena;
     private Rigidbody2D gravitace;
+
 
     void Start()
     {
@@ -51,17 +55,16 @@ public class ovládáníMraku : MonoBehaviour
         spriteRenderer = GetComponent<SpriteRenderer>();
         gravitace = GetComponent<Rigidbody2D>();
     }
+
+
     void Update()
     {
-        transform.position = transform.position + new Vector3(Input.GetAxis("Horizontal")*speedX*Time.deltaTime,Input.GetAxis("Vertical")*speedY*Time.deltaTime,0);
-        if (Input.GetKeyDown(KeyCode.D))
-        {
-            spriteRenderer.flipX = false;
-        }
-        if (Input.GetKeyDown(KeyCode.A))
-        {
-            spriteRenderer.flipX = true;
-        }
+        transform.position = transform.position + new Vector3(Input.GetAxis("Horizontal")*speedX*Time.deltaTime, Input.GetAxis("Vertical")*speedY*Time.deltaTime, 0);
+
+        if (Input.GetKeyDown(KeyCode.D)) spriteRenderer.flipX = false;
+        if (Input.GetKeyDown(KeyCode.A)) spriteRenderer.flipX = true;
+
+    if (let.vzlet == true) transform.position = transform.position + new Vector3(let.doleva, let.dolu, 0);
 
     //dash pro pravou stranu
     if (canDash == false) return;
@@ -200,19 +203,33 @@ public class ovládáníMraku : MonoBehaviour
     }
     public IEnumerator CoolDown()
     {
-        yield return new WaitForSeconds(0.2f);
+        yield return new WaitForSeconds(0.3f);
         POCKEJ = true;
         dashUI.spustSlider = true;
-        yield return new WaitForSeconds(2.0f);
+        yield return new WaitForSeconds(0.5f);
         dashUI.zmensise = true;
         dashUI.spustSlider = false;
         POCKEJ = false;
+    }
+
+    public IEnumerator Zranění()
+    {
+        yield return new WaitForSeconds(2f);
+        speedX = 20f;
+        speedY = 20f;
     }
     private void OnCollisionEnter2D(Collision2D collision)
     {
         if(collision.gameObject.tag == "omítka")
         {
             canDash = false;
+        }
+
+        if(collision.gameObject.tag == "Respawn")
+        {
+            speedX = 5f;
+            speedY = 5f;
+            StartCoroutine(Zranění());
         }
     }
     private void OnCollisionExit2D(Collision2D collision)

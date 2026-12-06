@@ -18,9 +18,8 @@ public class dashUI : MonoBehaviour
         if (spustSlider == true)
         {
             Reset();
-            transform.localScale = new Vector3(transform.localScale.x + 0.007f, 0.3f, 0f);
+            transform.localScale = new Vector3(transform.localScale.x + 0.01f, 0.3f, 0f);
         }
-        if (spustSlider == false) transform.localScale = new Vector3(5.312984f, 0.3f, 0f);
     }
     
     public void Reset()
@@ -36,7 +35,7 @@ public class dashUI : MonoBehaviour
     {
         ovládáníMraku.POCKEJ = true;
         spustSlider = true;
-        yield return new WaitForSeconds(2.0f);
+        yield return new WaitForSeconds(0.8f);
         zmensise = true;
         spustSlider = false;
         ovládáníMraku.POCKEJ = false;

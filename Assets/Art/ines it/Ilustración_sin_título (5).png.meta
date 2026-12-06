@@ -5,9 +5,6 @@ TextureImporter:
   - first:
       213: 1801907759479057135
     second: "Ilustracio\u0301n_sin_ti\u0301tulo (5)_0"
-  - first:
-      213: -4291054395410496885
-    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5)_1"
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -99,19 +96,6 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: WebGL
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
@@ -119,10 +103,10 @@ TextureImporter:
       name: "Ilustracio\u0301n_sin_ti\u0301tulo (5)_0"
       rect:
         serializedVersion: 2
-        x: 10
-        y: 29
-        width: 255
-        height: 206
+        x: 7
+        y: 9
+        width: 165
+        height: 155
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -133,28 +117,6 @@ TextureImporter:
       bones: []
       spriteID: feae4c17f89a10910800000000000000
       internalID: 1801907759479057135
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5)_1"
-      rect:
-        serializedVersion: 2
-        x: 210
-        y: 15
-        width: 44
-        height: 41
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b82cda923cc1374c0800000000000000
-      internalID: -4291054395410496885
       vertices: []
       indices: 
       edges: []
@@ -174,7 +136,6 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       "Ilustracio\u0301n_sin_ti\u0301tulo (5)_0": 1801907759479057135
-      "Ilustracio\u0301n_sin_ti\u0301tulo (5)_1": -4291054395410496885
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
