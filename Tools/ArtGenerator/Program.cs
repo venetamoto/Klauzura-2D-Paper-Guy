@@ -89,6 +89,14 @@ if (what == "ztmavit")
     return;
 }
 
+if (what == "ines")
+{
+    // ines <cil.png> <sirka> <vyska> "<text>" [font]
+    if (args.Length > 6) InesStyl.Font = args[6];
+    InesStyl.Napis(args[2], int.Parse(args[3]), int.Parse(args[4]), args[5], args[2].GetHashCode());
+    return;
+}
+
 if (what == "mavani")
 {
     // mavani <stoji.png> <cil1.png> <cil2.png> <pridat px>

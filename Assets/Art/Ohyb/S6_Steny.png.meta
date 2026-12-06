@@ -1,0 +1,624 @@
+fileFormatVersion: 2
+guid: 895f1e982b824554aa41a9aad99e40ac
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2122349558614617200
+    second: S6_Steny_0
+  - first:
+      213: -3884885290757272173
+    second: S6_Steny_1
+  - first:
+      213: -2388708289006349528
+    second: S6_Steny_2
+  - first:
+      213: -1960298368192956171
+    second: S6_Steny_3
+  - first:
+      213: 4007564959476414392
+    second: S6_Steny_4
+  - first:
+      213: -3051476823201428105
+    second: S6_Steny_5
+  - first:
+      213: 6453884371585649958
+    second: S6_Steny_6
+  - first:
+      213: 8393185655051254789
+    second: S6_Steny_7
+  - first:
+      213: 6430410998579068550
+    second: S6_Steny_8
+  - first:
+      213: -5167930879994127127
+    second: S6_Steny_9
+  - first:
+      213: 8571551123918489562
+    second: S6_Steny_10
+  - first:
+      213: 6117623205581404753
+    second: S6_Steny_11
+  - first:
+      213: -4186812882836654799
+    second: S6_Steny_12
+  - first:
+      213: 8807375496381055005
+    second: S6_Steny_13
+  - first:
+      213: -7899173452474345399
+    second: S6_Steny_14
+  - first:
+      213: 2132285539781939129
+    second: S6_Steny_15
+  - first:
+      213: -1672649192584975987
+    second: S6_Steny_16
+  - first:
+      213: -9099360048346135044
+    second: S6_Steny_17
+  - first:
+      213: -7385178774283331426
+    second: S6_Steny_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: S6_Steny_0
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 22
+        width: 45
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07c6e6acda9147d10800000000000000
+      internalID: 2122349558614617200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: S6_Steny_1
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 18
+        width: 47
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39dc54b396d161ac0800000000000000
+      internalID: -3884885290757272173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: S6_Steny_2
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 91
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 823deb1977a99ded0800000000000000
+      internalID: -2388708289006349528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: S6_Steny_3
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 27
+        width: 38
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f8b41e250f9bc4e0800000000000000
+      internalID: -1960298368192956171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: S6_Steny_4
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 18
+        width: 100
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b7f4eff81bbd9730800000000000000
+      internalID: 4007564959476414392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: S6_Steny_5
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 22
+        width: 39
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77dcdb82ff9f6a5d0800000000000000
+      internalID: -3051476823201428105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: S6_Steny_6
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 11
+        width: 58
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62dcecd44adc09950800000000000000
+      internalID: 6453884371585649958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: S6_Steny_7
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 25
+        width: 51
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50cfb3f52e59a7470800000000000000
+      internalID: 8393185655051254789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: S6_Steny_8
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 15
+        width: 61
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ef112cbb86d3950800000000000000
+      internalID: 6430410998579068550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: S6_Steny_9
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 92
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ec9d2ade32d748b0800000000000000
+      internalID: -5167930879994127127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: S6_Steny_10
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 18
+        width: 52
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad7034b455444f670800000000000000
+      internalID: 8571551123918489562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: S6_Steny_11
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 7
+        width: 52
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15abd5694e926e450800000000000000
+      internalID: 6117623205581404753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: S6_Steny_12
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 23
+        width: 44
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 135fd71add375e5c0800000000000000
+      internalID: -4186812882836654799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: S6_Steny_13
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 14
+        width: 60
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d10c549b9551a3a70800000000000000
+      internalID: 8807375496381055005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: S6_Steny_14
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 19
+        width: 49
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 948121ab89f706290800000000000000
+      internalID: -7899173452474345399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: S6_Steny_15
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 20
+        width: 51
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bf876ea666679d10800000000000000
+      internalID: 2132285539781939129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: S6_Steny_16
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 24
+        width: 45
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d89e022eb6e89c8e0800000000000000
+      internalID: -1672649192584975987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: S6_Steny_17
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 22
+        width: 56
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf582fa1f3498b180800000000000000
+      internalID: -9099360048346135044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: S6_Steny_18
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 13
+        width: 53
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e98561c7803928990800000000000000
+      internalID: -7385178774283331426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      S6_Steny_0: 2122349558614617200
+      S6_Steny_1: -3884885290757272173
+      S6_Steny_10: 8571551123918489562
+      S6_Steny_11: 6117623205581404753
+      S6_Steny_12: -4186812882836654799
+      S6_Steny_13: 8807375496381055005
+      S6_Steny_14: -7899173452474345399
+      S6_Steny_15: 2132285539781939129
+      S6_Steny_16: -1672649192584975987
+      S6_Steny_17: -9099360048346135044
+      S6_Steny_18: -7385178774283331426
+      S6_Steny_2: -2388708289006349528
+      S6_Steny_3: -1960298368192956171
+      S6_Steny_4: 4007564959476414392
+      S6_Steny_5: -3051476823201428105
+      S6_Steny_6: 6453884371585649958
+      S6_Steny_7: 8393185655051254789
+      S6_Steny_8: 6430410998579068550
+      S6_Steny_9: -5167930879994127127
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -72,20 +72,20 @@ public class EdibleCollectible : MonoBehaviour
         bod += 1;
         bod2 = bod;
 
-        // poradi levelu: Ines -> Filip -> Varvara; kdyz je snedeno vsechno, jde se na dalsi
-        string scena = SceneManager.GetActiveScene().name;
-        string dalsi = scena == "Ines" ? "Filip" : scena == "Filip" ? "Varvara" : null;
-        if (dalsi != null && bod >= celkem)
+        // poradi levelu: Ines -> levely Filipa -> Varvara; kdyz je snedeno vsechno, jde se na dalsi scenu v buildu
+        Scene scena = SceneManager.GetActiveScene();
+        bool nasLevel = scena.name == "Ines" || scena.name.Contains("Filip");
+        if (nasLevel && bod >= celkem && scena.buildIndex >= 0 && scena.buildIndex + 1 < SceneManager.sceneCountInBuildSettings)
         {
-            Debug.Log("Snedeno vsech " + celkem + ", jde se na " + dalsi);
-            player.StartCoroutine(Dalsi(dalsi));
+            Debug.Log("Snedeno vsech " + celkem + ", jde se na dalsi level (build " + (scena.buildIndex + 1) + ")");
+            player.StartCoroutine(Dalsi(scena.buildIndex + 1));
         }
         gameObject.SetActive(false);
     }
 
-    static IEnumerator Dalsi(string scena)
+    static IEnumerator Dalsi(int index)
     {
         yield return new WaitForSeconds(0.6f);
-        SceneManager.LoadScene(scena);
+        SceneManager.LoadScene(index);
     }
 }
