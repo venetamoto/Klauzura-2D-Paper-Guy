@@ -36,8 +36,6 @@ public class ovládáníMraku : MonoBehaviour
     public proměnaNaMrak promena;
     private Rigidbody2D gravitace;
 
-    [SerializeField] Vector3 delta;
-
 
     void Start()
     {
@@ -213,11 +211,25 @@ public class ovládáníMraku : MonoBehaviour
         dashUI.spustSlider = false;
         POCKEJ = false;
     }
+
+    public IEnumerator Zranění()
+    {
+        yield return new WaitForSeconds(2f);
+        speedX = 20f;
+        speedY = 20f;
+    }
     private void OnCollisionEnter2D(Collision2D collision)
     {
         if(collision.gameObject.tag == "omítka")
         {
             canDash = false;
+        }
+
+        if(collision.gameObject.tag == "Respawn")
+        {
+            speedX = 5f;
+            speedY = 5f;
+            StartCoroutine(Zranění());
         }
     }
     private void OnCollisionExit2D(Collision2D collision)
