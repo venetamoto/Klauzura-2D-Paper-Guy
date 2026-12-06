@@ -26810,7 +26810,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1491429614}
   - component: {fileID: 1491429616}
-  - component: {fileID: 1491429615}
+  - component: {fileID: 1491429617}
   m_Layer: 0
   m_Name: "prav\xEDtko"
   m_TagString: "om\xEDtka"
@@ -26833,52 +26833,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1830912779}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: -111.598}
---- !u!61 &1491429615
-BoxCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1491429613}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 11.5, y: 2.58}
-    newSize: {x: 1, y: 1}
-    adaptiveTilingThreshold: 0.5
-    drawMode: 0
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
-  m_EdgeRadius: 0
 --- !u!212 &1491429616
 SpriteRenderer:
   serializedVersion: 3
@@ -26939,6 +26893,70 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!68 &1491429617
+EdgeCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1491429613}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_EdgeRadius: 0
+  m_Points:
+  - {x: -5.7402534, y: -0.13116693}
+  - {x: -4.6716104, y: 1.2401246}
+  - {x: 4.568537, y: 1.3213949}
+  - {x: 5.2927628, y: 0.45825493}
+  - {x: 5.760058, y: 0.34106052}
+  - {x: 5.6987176, y: 0.025051277}
+  - {x: 5.4004345, y: -0.21677187}
+  - {x: 5.090786, y: -0.10266021}
+  - {x: 4.762391, y: 0.26118276}
+  - {x: 4.9656115, y: -0.39493752}
+  - {x: 4.7451563, y: -1.0640252}
+  - {x: 4.3637695, y: -1.278788}
+  - {x: 4.249341, y: -0.3805193}
+  - {x: -3.216883, y: -0.35109073}
+  - {x: -3.8520355, y: -1.2447584}
+  - {x: -4.1183987, y: -1.2688856}
+  - {x: -4.122428, y: -0.68792325}
+  - {x: -4.4397573, y: -0.9885283}
+  - {x: -4.770993, y: -0.8236531}
+  - {x: -4.859786, y: -0.27896193}
+  - {x: -5.311215, y: -0.43311217}
+  - {x: -5.6940174, y: -0.401426}
+  - {x: -5.745392, y: -0.08699584}
+  m_AdjacentStartPoint: {x: 0, y: 0}
+  m_AdjacentEndPoint: {x: 0, y: 0}
+  m_UseAdjacentStartPoint: 0
+  m_UseAdjacentEndPoint: 0
 --- !u!1 &1492549464
 GameObject:
   m_ObjectHideFlags: 0
