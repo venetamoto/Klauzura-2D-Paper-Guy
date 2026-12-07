@@ -17,9 +17,11 @@ public class EdibleCollectible : MonoBehaviour
 
     // kolik jidla je v levelu celkem
     static int celkem;
+    static bool odchod;
 
     void Start()
     {
+        odchod = false;
         // kazdy level pocita snedene jidlo od nuly (jinak se bod pricita z minuleho levelu i z minuleho Play)
         bod = 0;
         bod2 = 0;
@@ -75,12 +77,19 @@ public class EdibleCollectible : MonoBehaviour
         // poradi levelu: ines 2 -> Ines -> levely Filipa -> Varvara; kdyz je snedeno vsechno, jde se na dalsi scenu v buildu
         Scene scena = SceneManager.GetActiveScene();
         bool nasLevel = scena.name.ToLower().StartsWith("ines") || scena.name.Contains("Filip");
-        if (nasLevel && bod >= celkem && scena.buildIndex >= 0 && scena.buildIndex + 1 < SceneManager.sceneCountInBuildSettings)
+        gameObject.SetActive(false);
+
+        // dal se jde, jen kdyz v levelu nezbylo zadne nesnedene jidlo (na obou strankach)
+        int zbyva = 0;
+        foreach (EdibleCollectible e in FindObjectsByType<EdibleCollectible>())
+            if (!e.eaten) zbyva++;
+        if (nasLevel) Debug.Log("Snedeno " + bod + " z " + celkem + ", zbyva " + zbyva);
+        if (nasLevel && zbyva == 0 && !odchod && scena.buildIndex >= 0 && scena.buildIndex + 1 < SceneManager.sceneCountInBuildSettings)
         {
-            Debug.Log("Snedeno vsech " + celkem + ", jde se na dalsi level (build " + (scena.buildIndex + 1) + ")");
+            odchod = true;
+            Debug.Log("Snedeno vsechno, jde se na dalsi level (build " + (scena.buildIndex + 1) + ")");
             player.StartCoroutine(Dalsi(scena.buildIndex + 1));
         }
-        gameObject.SetActive(false);
     }
 
     static IEnumerator Dalsi(int index)
