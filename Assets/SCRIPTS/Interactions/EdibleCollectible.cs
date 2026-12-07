@@ -72,9 +72,9 @@ public class EdibleCollectible : MonoBehaviour
         bod += 1;
         bod2 = bod;
 
-        // poradi levelu: Ines -> levely Filipa -> Varvara; kdyz je snedeno vsechno, jde se na dalsi scenu v buildu
+        // poradi levelu: ines 2 -> Ines -> levely Filipa -> Varvara; kdyz je snedeno vsechno, jde se na dalsi scenu v buildu
         Scene scena = SceneManager.GetActiveScene();
-        bool nasLevel = scena.name == "Ines" || scena.name.Contains("Filip");
+        bool nasLevel = scena.name.ToLower().StartsWith("ines") || scena.name.Contains("Filip");
         if (nasLevel && bod >= celkem && scena.buildIndex >= 0 && scena.buildIndex + 1 < SceneManager.sceneCountInBuildSettings)
         {
             Debug.Log("Snedeno vsech " + celkem + ", jde se na dalsi level (build " + (scena.buildIndex + 1) + ")");

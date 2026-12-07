@@ -18281,7 +18281,7 @@ SpriteRenderer:
   m_SortingOrder: 5
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: a14a33396071d9a4db329fbdced72af5, type: 3}
-  m_Color: {r: 1, g: 0.028301716, b: 0.028301716, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -23451,15 +23451,15 @@ PrefabInstance:
       objectReference: {fileID: 21300000, guid: dc46446f367c3cb43a96acfa8d1a8aae, type: 3}
     - target: {fileID: 6115752055215713597, guid: 2c7692f6d886cb746830ec886515088a, type: 3}
       propertyPath: m_Color.b
-      value: 0.381132
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6115752055215713597, guid: 2c7692f6d886cb746830ec886515088a, type: 3}
       propertyPath: m_Color.g
-      value: 0.381132
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6115752055215713597, guid: 2c7692f6d886cb746830ec886515088a, type: 3}
       propertyPath: m_Color.r
-      value: 0.381132
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6942510623774723655, guid: 2c7692f6d886cb746830ec886515088a, type: 3}
       propertyPath: m_Name

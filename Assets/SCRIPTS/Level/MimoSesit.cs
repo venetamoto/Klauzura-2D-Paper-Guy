@@ -25,12 +25,19 @@ public class MimoSesit : MonoBehaviour
         if (p.x > b.min.x - okraj && p.x < b.max.x + okraj && p.y > b.min.y - okraj) return;
 
         // hrac odesel ze sesitu -> rozpadne se a level jede znovu
-        pryc = true;
         Debug.Log("Hrac odesel ze sesitu, level znovu od zacatku");
-        StartCoroutine(Rozpadnout(b));
+        Rozpadni();
     }
 
-    IEnumerator Rozpadnout(Bounds b)
+    // i smrtici zony (Smrt) v levelech Ines volaji tohle
+    public void Rozpadni()
+    {
+        if (pryc) return;
+        pryc = true;
+        StartCoroutine(Rozpadnout());
+    }
+
+    IEnumerator Rozpadnout()
     {
         int order = 0;
         foreach (SpriteRenderer sr in GetComponentsInChildren<SpriteRenderer>())
@@ -45,7 +52,12 @@ public class MimoSesit : MonoBehaviour
         {
             // rozpad u kraje listu, aby byl videt
             Vector3 p = transform.position;
-            Vector3 kde = new Vector3(Mathf.Clamp(p.x, b.min.x + 0.6f, b.max.x - 0.6f), Mathf.Max(p.y - 0.5f, b.min.y + 0.3f), 0f);
+            Vector3 kde = new Vector3(p.x, p.y - 0.5f, 0f);
+            if (sesit != null)
+            {
+                Bounds b = sesit.bounds;
+                kde = new Vector3(Mathf.Clamp(p.x, b.min.x + 0.6f, b.max.x - 0.6f), Mathf.Max(p.y - 0.5f, b.min.y + 0.3f), 0f);
+            }
             SpriteRenderer r = new GameObject("Rozpad").AddComponent<SpriteRenderer>();
             r.transform.position = kde;
             r.sortingOrder = order;

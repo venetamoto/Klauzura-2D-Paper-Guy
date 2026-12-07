@@ -25,6 +25,13 @@ public class Smrt : MonoBehaviour
     {
         if (collision.gameObject.tag == "Player")
         {
+            // v levelech Ines se hrdina rozpadne (kresby Varvary), jinak puvodni smrt
+            MimoSesit ms = collision.gameObject.GetComponent<MimoSesit>();
+            if (ms != null && SceneManager.GetActiveScene().name.ToLower().StartsWith("ines"))
+            {
+                ms.Rozpadni();
+                return;
+            }
             padni = true;
             GameObject SMAZTO = GameObject.Find("čmárkomrakzákladní_0(Clone)");
             Destroy(SMAZTO);
