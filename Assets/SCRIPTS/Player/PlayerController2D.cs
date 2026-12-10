@@ -4,6 +4,8 @@ using UnityEngine;
 [RequireComponent(typeof(Rigidbody2D), typeof(PlayerInputReader))]
 public class PlayerController2D : MonoBehaviour
 {
+
+    public string nextSceneName ;
     [Header("Pohyb")]
     public float walkSpeed = 7f;
     public float acceleration = 60f;

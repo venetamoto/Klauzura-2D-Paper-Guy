@@ -17,11 +17,9 @@ public class EdibleCollectible : MonoBehaviour
 
     // kolik jidla je v levelu celkem
     static int celkem;
-    static bool odchod;
 
     void Start()
     {
-        odchod = false;
         // kazdy level pocita snedene jidlo od nuly (jinak se bod pricita z minuleho levelu i z minuleho Play)
         bod = 0;
         bod2 = 0;
@@ -74,27 +72,27 @@ public class EdibleCollectible : MonoBehaviour
         bod += 1;
         bod2 = bod;
 
-        // poradi levelu: ines 2 -> Ines -> levely Filipa -> Varvara; kdyz je snedeno vsechno, jde se na dalsi scenu v buildu
-        Scene scena = SceneManager.GetActiveScene();
-        bool nasLevel = scena.name.ToLower().StartsWith("ines") || scena.name.Contains("Filip");
-        gameObject.SetActive(false);
+        // poradi levelu: Ines -> Filip -> Varvara; kdyz je snedeno vsechno, jde se na dalsi
+        string dalsi = "";
+        string scena = SceneManager.GetActiveScene().name;
+        
+        dalsi = player.nextSceneName;
+        
 
-        // dal se jde, jen kdyz v levelu nezbylo zadne nesnedene jidlo (na obou strankach)
-        int zbyva = 0;
-        foreach (EdibleCollectible e in FindObjectsByType<EdibleCollectible>())
-            if (!e.eaten) zbyva++;
-        if (nasLevel) Debug.Log("Snedeno " + bod + " z " + celkem + ", zbyva " + zbyva);
-        if (nasLevel && zbyva == 0 && !odchod && scena.buildIndex >= 0 && scena.buildIndex + 1 < SceneManager.sceneCountInBuildSettings)
+        //string dalsi = scena == "Ines" ? "Filip" : scena == "Filip" ? "Varvara" : null;
+        
+
+        if (dalsi != null && bod >= celkem && dalsi != "")
         {
-            odchod = true;
-            Debug.Log("Snedeno vsechno, jde se na dalsi level (build " + (scena.buildIndex + 1) + ")");
-            player.StartCoroutine(Dalsi(scena.buildIndex + 1));
+            Debug.Log("Snedeno vsech " + celkem + ", jde se na " + dalsi);
+            player.StartCoroutine(Dalsi(dalsi));
         }
+        gameObject.SetActive(false);
     }
 
-    static IEnumerator Dalsi(int index)
+    static IEnumerator Dalsi(string scena)
     {
         yield return new WaitForSeconds(0.6f);
-        SceneManager.LoadScene(index);
+        SceneManager.LoadScene(scena);
     }
 }

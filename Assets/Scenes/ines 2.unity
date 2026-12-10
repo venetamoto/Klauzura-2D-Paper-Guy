@@ -2038,6 +2038,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4073673922953650558, guid: fd3071877af5f1a46ae6fd8366fa8261, type: 3}
+      propertyPath: nextSceneName
+      value: Ines
+      objectReference: {fileID: 0}
     - target: {fileID: 4513461941094322360, guid: fd3071877af5f1a46ae6fd8366fa8261, type: 3}
       propertyPath: m_LocalScale.y
       value: 0.9663347
