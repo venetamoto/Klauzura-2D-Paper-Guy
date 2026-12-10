@@ -11,6 +11,7 @@ public class proměnaNaMrak : MonoBehaviour
     public static bool znicMrak = false;
     public static bool znicZed = false;
     public static bool znicZed2 = false;
+    private bool neverMore = false;
     void Start()
     {
         znicCmarku = false;
@@ -19,6 +20,7 @@ public class proměnaNaMrak : MonoBehaviour
         znicZed2 = false;
         mrakTransformace = false;
         cmarkaTransformace = false;
+        neverMore = false;
     }
 
     void Update()
@@ -52,6 +54,18 @@ public class proměnaNaMrak : MonoBehaviour
         {
             cmarkaTransformace = true;
             znicCmarku = true;
+        }
+    }
+
+    void OnTriggerEnter2D(Collider2D other)
+    {
+        if (other.gameObject.name == "vrtule" && neverMore == false)
+        {
+            Debug.Log("kolize");
+            neverMore = true;
+            cmarkaTransformace = true;
+            mrakTransformace = false;
+            other.enabled = false;
         }
     }
 }

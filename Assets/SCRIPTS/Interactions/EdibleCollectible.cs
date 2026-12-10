@@ -49,7 +49,8 @@ public class EdibleCollectible : MonoBehaviour
             zkonzumovano += 1;
             Debug.Log("jídlo: " + zkonzumovano);
             eaten = true;
-            player.Eat();
+            if (player != null)
+                player.Eat();
             Debug.Log("Snedeno: " + name);
             StartCoroutine(FlyIntoMouth(player));
         }

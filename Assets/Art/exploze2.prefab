@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 4857822316608880555}
   - component: {fileID: 8173999200577773626}
   - component: {fileID: 622666325297333153}
+  - component: {fileID: -1476379936797081392}
   m_Layer: 0
   m_Name: exploze2
   m_TagString: Respawn
@@ -123,9 +124,22 @@ CircleCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_Radius: 0.49999997
+--- !u!114 &-1476379936797081392
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2314105785633510187}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ca7552146b83374ab7d8c99f7e6e524, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Smrt
+  mrtvaCmarkaPrefab: {fileID: 0}

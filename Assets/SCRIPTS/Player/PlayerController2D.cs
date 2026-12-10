@@ -1,5 +1,6 @@
 using System;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 [RequireComponent(typeof(Rigidbody2D), typeof(PlayerInputReader))]
 public class PlayerController2D : MonoBehaviour
@@ -190,5 +191,10 @@ public class PlayerController2D : MonoBehaviour
         if (groundCheck == null) return;
         Gizmos.color = Color.green;
         Gizmos.DrawWireSphere(groundCheck.position, groundCheckRadius);
+    }
+
+    public void OnTriggerEnter2D(Collider2D other)
+    {
+        if(other.gameObject.name == "přechod do dalšího levelu") SceneManager.LoadScene("Varvara");
     }
 }

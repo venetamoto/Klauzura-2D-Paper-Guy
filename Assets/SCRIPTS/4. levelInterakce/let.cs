@@ -19,7 +19,6 @@ public class let : MonoBehaviour
     {
         if (vzlet == true)
         {
-            //StartCoroutine(Přistání());
             transform.position = transform.position + new Vector3(doleva, dolu, 0);
         }
     }
