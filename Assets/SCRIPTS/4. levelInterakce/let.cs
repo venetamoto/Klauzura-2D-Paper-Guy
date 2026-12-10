@@ -19,7 +19,7 @@ public class let : MonoBehaviour
     {
         if (vzlet == true)
         {
-            StartCoroutine(Přistání());
+            //StartCoroutine(Přistání());
             transform.position = transform.position + new Vector3(doleva, dolu, 0);
         }
     }
@@ -27,13 +27,10 @@ public class let : MonoBehaviour
     void OnTriggerEnter2D(Collider2D other)
     {
         if (other.gameObject == player && neverMore == false) vzlet = true;
-        if (other.gameObject == sesit3) vzlet = false;
-    }
-
-    public IEnumerator Přistání()
-    {
-        yield return new WaitForSeconds(5.5f);
-        vzlet = false;
-        neverMore = true;
+        if (other.gameObject == sesit3)
+        {
+            neverMore = true;
+            vzlet = false;
+        }
     }
 }

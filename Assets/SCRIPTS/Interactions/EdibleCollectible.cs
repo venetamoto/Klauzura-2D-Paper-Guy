@@ -40,12 +40,13 @@ public class EdibleCollectible : MonoBehaviour
         if (eaten || !enabled) return;
 
         PlayerController2D player = other.GetComponentInParent<PlayerController2D>();
-        if(player == null)
+        ovládáníMraku cloud = other.GetComponentInParent<ovládáníMraku>();
+        if(player == null || cloud == null)
         {
             Destroy(gameObject);
         }
 
-        if (player != null)
+        if (player != null || cloud != null)
         {
             zkonzumovano += 1;
             Debug.Log("jídlo: " + zkonzumovano);

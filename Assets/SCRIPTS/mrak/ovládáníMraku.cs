@@ -34,8 +34,6 @@ public class ovládáníMraku : MonoBehaviour
     public bool canDash = true;
     public SpriteRenderer spriteRenderer;
     public proměnaNaMrak promena;
-    private Rigidbody2D gravitace;
-
 
     void Start()
     {
@@ -53,7 +51,6 @@ public class ovládáníMraku : MonoBehaviour
         dash4 = false;
         POCKEJ = false;
         spriteRenderer = GetComponent<SpriteRenderer>();
-        gravitace = GetComponent<Rigidbody2D>();
     }
 
 
@@ -218,25 +215,22 @@ public class ovládáníMraku : MonoBehaviour
         speedX = 20f;
         speedY = 20f;
     }
-    private void OnCollisionEnter2D(Collision2D collision)
+    void OnTriggerEnter2D(Collider2D other)
     {
-        if(collision.gameObject.tag == "omítka")
+        if(other.gameObject.tag == "Respawn")
         {
-            canDash = false;
-        }
-
-        if(collision.gameObject.tag == "Respawn")
-        {
-            speedX = 5f;
-            speedY = 5f;
+            speedX = 1f;
+            speedY = 1f;
             StartCoroutine(Zranění());
         }
     }
+
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        if(collision.gameObject.tag == "omítka") canDash = false;
+    }
     private void OnCollisionExit2D(Collision2D collision)
     {
-        if(collision.gameObject.tag == "omítka")
-        {
-            canDash = true;
-        }
+        if(collision.gameObject.tag == "omítka") canDash = true;
     }
 }

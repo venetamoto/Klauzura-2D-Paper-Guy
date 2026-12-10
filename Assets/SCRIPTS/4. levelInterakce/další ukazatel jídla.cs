@@ -7,6 +7,6 @@ public class dalšíukazateljídla : MonoBehaviour
 
     void Update()
     {
-        textik.text = květináč.prijateJidlo + "/25 jídla";
+        textik.text = dávkováníjídla.prijateJidlo + "/25 jídla";
     }
 }

@@ -2,9 +2,9 @@ using UnityEngine;
 
 public class dávkováníjídla : MonoBehaviour
 {
-    float vzdalenost = 0f;
-    float okruh = 1.2f;
-    int prijateJidlo = 0;
+    [SerializeField]float vzdalenost = 0f;
+    float okruh = 4f;
+    public static int prijateJidlo = 0;
     public Transform player;
     void Start()
     {
@@ -19,11 +19,14 @@ public class dávkováníjídla : MonoBehaviour
             vzdalenost = Vector2.Distance(transform.position, player.position);
             if (vzdalenost <= okruh && Input.GetKeyDown(KeyCode.F) && EdibleCollectible.zkonzumovano >= 1)
             {
+                Debug.Log("vál se stal");
                 EdibleCollectible.zkonzumovano -= 1;
                 prijateJidlo += 1;
                 Debug.Log("přijato jídla: " + prijateJidlo);
                 Debug.Log("jídlo: " + EdibleCollectible.zkonzumovano);
             }
+
+            if(prijateJidlo == 25) Destroy(SMAZTO);
         }
     }
 }

@@ -25,7 +25,7 @@ public class bombardace : MonoBehaviour
 
     public IEnumerator Odpočet()
     {
-        float random = Random.Range(5f, 100f);
+        float random = Random.Range(5f, 50f);
         yield return new WaitForSeconds(random);
         SMAZTO = Instantiate(explozeAnimace, transform.position, transform.rotation);
         yield return new WaitForSeconds(1f);

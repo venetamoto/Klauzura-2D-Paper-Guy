@@ -69,7 +69,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 9
+  orthographic size: 15
   m_Depth: 0
   m_CullingMask:
     serializedVersion: 2
@@ -455,11 +455,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::pohyb
   speedX: 10
-  speedY: 5
   speedX2: 60
-  speedY2: 0
   speedX3: -60
+  speedX4: 0
+  speedX5: 0
+  speedY: 5
+  speedY2: 0
   speedY3: 0
+  speedY4: 1.2
+  speedY5: -1.2
+  speedDrop: 0
   canDash: 1
   spriteRenderer: {fileID: 0}
   promena: {fileID: 0}
