@@ -65,108 +65,119 @@ public class ovládáníMraku : MonoBehaviour
     if (let.vzlet == true) transform.position = transform.position + new Vector3(let.doleva, let.dolu, 0);
 
     //dash pro pravou stranu
-    if (canDash == false) return;
-        
-
-        if (POCKEJ == false)
-        {
-            if (coolDown == true)
+        if (canDash == false) return;
+            
+            if (POCKEJ == false)
             {
-                if (Input.GetKeyUp(KeyCode.D) || cas == true)
+                if (Input.GetKey(KeyCode.LeftShift))
                 {
-                    if (Input.GetKeyDown(KeyCode.D))
+                    cas = true;
+                    coolDown = true;
+                }
+                if (coolDown == true)
+                {
+                    if (cas == true)
                     {
-                        dash = true;
+                        if (Input.GetKeyDown(KeyCode.W))
+                        {
+                            StartCoroutine(Počkej());
+                            dash = true;
+                        }
                     }
                 }
+                if (dash == true)
+                {
+                    transform.position = new Vector3(transform.position.x+Time.deltaTime*speedX2, transform.position.y+Time.deltaTime*speedY2, 0);
+                    StartCoroutine(CoolDown());
+                }
             }
-            if (Input.GetKeyUp(KeyCode.D))
-            {
-                StartCoroutine(Počkej());
-            }
-            if (dash == true)
-            {
-                transform.position = new Vector3(transform.position.x+Time.deltaTime*speedX2, transform.position.y+Time.deltaTime*speedY2, 0);
-                StartCoroutine(CoolDown());
-            }
-        }
 
     //dash pro levou stranu
-        if (POCKEJ == false)
-        {
-            if (coolDown2 == true)
+        if (canDash == false) return;
+            
+            if (POCKEJ == false)
             {
-                if (Input.GetKeyUp(KeyCode.A) || cas2 == true)
+                if (Input.GetKey(KeyCode.LeftShift))
                 {
-                    if (Input.GetKeyDown(KeyCode.A))
+                    cas = true;
+                    coolDown = true;
+                }
+                if (coolDown == true)
+                {
+                    if (cas == true)
                     {
-                        dash2 = true;
+                        if (Input.GetKeyDown(KeyCode.A))
+                        {
+                            StartCoroutine(Počkej2());
+                            dash = true;
+                        }
                     }
                 }
+                if (dash == true)
+                {
+                    transform.position = new Vector3(transform.position.x+Time.deltaTime*speedX2, transform.position.y+Time.deltaTime*speedY2, 0);
+                    StartCoroutine(CoolDown());
+                }
             }
-            if (Input.GetKeyUp(KeyCode.A))
-            {
-                StartCoroutine(Počkej2());
-            }
-            if (dash2 == true)
-            {
-                transform.position = new Vector3(transform.position.x+Time.deltaTime*speedX3, transform.position.y+Time.deltaTime*speedY3, 0);
-                StartCoroutine(CoolDown());
-            }
-        }
 
     //dash nahoru
-        if (POCKEJ == false)
-        {
-            if (coolDown3 == true)
+        if (canDash == false) return;
+            
+            if (POCKEJ == false)
             {
-                if (Input.GetKeyUp(KeyCode.W) || cas3 == true)
+                if (Input.GetKey(KeyCode.LeftShift))
                 {
-                    if (Input.GetKeyDown(KeyCode.W))
+                    cas = true;
+                    coolDown = true;
+                }
+                if (coolDown == true)
+                {
+                    if (cas == true)
                     {
-                        dash3 = true;
+                        if (Input.GetKeyDown(KeyCode.S))
+                        {
+                            StartCoroutine(Počkej3());
+                            dash = true;
+                        }
                     }
                 }
+                if (dash == true)
+                {
+                    transform.position = new Vector3(transform.position.x+Time.deltaTime*speedX2, transform.position.y+Time.deltaTime*speedY2, 0);
+                    StartCoroutine(CoolDown());
+                }
             }
-            if (Input.GetKeyUp(KeyCode.W))
-            {
-                StartCoroutine(Počkej3());
-            }
-            if (dash3 == true)
-            {
-                transform.position = new Vector3(transform.position.x+Time.deltaTime*speedX4, transform.position.y+Time.deltaTime*speedY4, 0);
-                StartCoroutine(CoolDown());
-            }
-        }
 
     //dash dolů
-        if (POCKEJ == false)
-        {
-            if (coolDown4 == true)
+        if (canDash == false) return;
+            
+            if (POCKEJ == false)
             {
-                if (Input.GetKeyUp(KeyCode.S) || cas4 == true)
+                if (Input.GetKey(KeyCode.LeftShift))
                 {
-                    if (Input.GetKeyDown(KeyCode.S))
+                    cas = true;
+                    coolDown = true;
+                }
+                if (coolDown == true)
+                {
+                    if (cas == true)
                     {
-                        dash4 = true;
+                        if (Input.GetKeyDown(KeyCode.D))
+                        {
+                            StartCoroutine(Počkej4());
+                            dash = true;
+                        }
                     }
                 }
+                if (dash == true)
+                {
+                    transform.position = new Vector3(transform.position.x+Time.deltaTime*speedX2, transform.position.y+Time.deltaTime*speedY2, 0);
+                    StartCoroutine(CoolDown());
+                }
             }
-            if (Input.GetKeyUp(KeyCode.S))
-            {
-                StartCoroutine(Počkej4());
-            }
-            if (dash4 == true)
-            {
-                transform.position = new Vector3(transform.position.x+Time.deltaTime*speedX5, transform.position.y+Time.deltaTime*speedY5, 0);
-                StartCoroutine(CoolDown());
-            }
-        }
     }
     public IEnumerator Počkej()
     {
-        cas = true;
-        coolDown = true;
         yield return new WaitForSeconds(0.2f);
         coolDown = false;
         cas = false;
@@ -174,8 +185,6 @@ public class ovládáníMraku : MonoBehaviour
     }
     public IEnumerator Počkej2()
     {
-        cas2 = true;
-        coolDown2 = true;
         yield return new WaitForSeconds(0.2f);
         coolDown2 = false;
         cas2 = false;
@@ -183,8 +192,6 @@ public class ovládáníMraku : MonoBehaviour
     }
     public IEnumerator Počkej3()
     {
-        cas3 = true;
-        coolDown3 = true;
         yield return new WaitForSeconds(0.2f);
         coolDown3 = false;
         cas3 = false;
@@ -192,8 +199,6 @@ public class ovládáníMraku : MonoBehaviour
     }
     public IEnumerator Počkej4()
     {
-        cas4 = true;
-        coolDown4 = true;
         yield return new WaitForSeconds(0.2f);
         coolDown4 = false;
         cas4 = false;
