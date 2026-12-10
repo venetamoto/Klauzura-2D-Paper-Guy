@@ -51,7 +51,7 @@ public class EdibleCollectible : MonoBehaviour
             eaten = true;
             if (player != null)
                 player.Eat();
-            Debug.Log("Snedeno: " + name);
+            Debug.Log("Snedeno: " + name + " v poctu: " + zkonzumovano + "z celkem: " + celkem);
             StartCoroutine(FlyIntoMouth(player));
         }
     }
@@ -74,26 +74,30 @@ public class EdibleCollectible : MonoBehaviour
         bod += 1;
         bod2 = bod;
 
-        // poradi levelu: Ines -> Filip -> Varvara; kdyz je snedeno vsechno, jde se na dalsi
-        string dalsi = "";
-        string scena = SceneManager.GetActiveScene().name;
-        
-        dalsi = player.nextSceneName;
-        
+        Debug.Log("CHECK: bod = " + bod + ", celkem = " + celkem);
 
-        //string dalsi = scena == "Ines" ? "Filip" : scena == "Filip" ? "Varvara" : null;
-        
-
-        if (dalsi != null && bod >= celkem && dalsi != "")
+        if (zkonzumovano >= celkem)
         {
-            Debug.Log("Snedeno vsech " + celkem + ", jde se na " + dalsi);
-            player.StartCoroutine(Dalsi(dalsi));
+            Debug.Log("Snedeno vsechny");
+
+            string dalsi = player.nextSceneName;
+            if (dalsi != null && bod >= celkem && dalsi != "")
+            {
+                Debug.Log("Snedeno vsech " + celkem + ", jde se na " + dalsi);
+                player.StartCoroutine(Dalsi(dalsi));
+            }
+
+        } else
+        {
+            gameObject.SetActive(false);
         }
-        gameObject.SetActive(false);
+        
     }
 
     static IEnumerator Dalsi(string scena)
     {
+        Debug.Log("funguje dalsi!");
+
         yield return new WaitForSeconds(0.6f);
         SceneManager.LoadScene(scena);
     }
