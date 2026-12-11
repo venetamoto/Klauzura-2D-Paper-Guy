@@ -1,34 +1,34 @@
 fileFormatVersion: 2
-guid: 7c1c18e86ac60ca4aa8b2537106f10d5
+guid: abb994080a7afb446bb371269e520094
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -7199777849936279322
-    second: Stiskni_F_0_0
+      213: -1085883415492523187
+    second: Stiskni_F_1_0
   - first:
-      213: -452471969839686987
-    second: Stiskni_F_0_1
+      213: -8005901697125449841
+    second: Stiskni_F_1_1
   - first:
-      213: 7643755129713423961
-    second: Stiskni_F_0_2
+      213: 759254125714595773
+    second: Stiskni_F_1_2
   - first:
-      213: 1606048882584585792
-    second: Stiskni_F_0_3
+      213: -2099317877393938732
+    second: Stiskni_F_1_3
   - first:
-      213: 1111683039325000421
-    second: Stiskni_F_0_4
+      213: -1358763002308539492
+    second: Stiskni_F_1_4
   - first:
-      213: -6031408048878866190
-    second: Stiskni_F_0_5
+      213: 3392034083527463129
+    second: Stiskni_F_1_5
   - first:
-      213: 1476320408471624254
-    second: Stiskni_F_0_6
+      213: -8051052742823846813
+    second: Stiskni_F_1_6
   - first:
-      213: 7265285860609935693
-    second: Stiskni_F_0_7
+      213: 737039666915100514
+    second: Stiskni_F_1_7
   - first:
-      213: 4891736326416280799
-    second: Stiskni_F_0_8
+      213: -1065184708951438758
+    second: Stiskni_F_1_8
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -70,7 +70,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -137,13 +137,35 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Stiskni_F_0_0
+      name: Stiskni_F_1_0
       rect:
         serializedVersion: 2
-        x: 26
-        y: 52
+        x: 24
+        y: 56
+        width: 38
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b841079ca2ee0f0800000000000000
+      internalID: -1085883415492523187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stiskni_F_1_1
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 57
         width: 39
-        height: 57
+        height: 50
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -152,20 +174,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 6e882d80130451c90800000000000000
-      internalID: -7199777849936279322
+      spriteID: f8ff324d2d255e090800000000000000
+      internalID: -8005901697125449841
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Stiskni_F_0_1
+      name: Stiskni_F_1_2
       rect:
         serializedVersion: 2
-        x: 63
-        y: 53
-        width: 41
-        height: 51
+        x: 99
+        y: 101
+        width: 11
+        height: 10
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -174,40 +196,18 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5ba52e6042f78b9f0800000000000000
-      internalID: -452471969839686987
+      spriteID: dbfd779ca99698a00800000000000000
+      internalID: 759254125714595773
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Stiskni_F_0_2
+      name: Stiskni_F_1_3
       rect:
         serializedVersion: 2
-        x: 101
-        y: 97
-        width: 12
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 95673a8cac2141a60800000000000000
-      internalID: 7643755129713423961
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Stiskni_F_0_3
-      rect:
-        serializedVersion: 2
-        x: 151
-        y: 52
+        x: 148
+        y: 55
         width: 64
         height: 58
       alignment: 0
@@ -218,20 +218,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0460e5213f4d94610800000000000000
-      internalID: 1606048882584585792
+      spriteID: 4d6ae4f5389bdd2e0800000000000000
+      internalID: -2099317877393938732
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Stiskni_F_0_4
+      name: Stiskni_F_1_4
       rect:
         serializedVersion: 2
-        x: 217
-        y: 98
+        x: 214
+        y: 100
         width: 12
-        height: 11
+        height: 10
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -240,20 +240,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5e21bc595dd7d6f00800000000000000
-      internalID: 1111683039325000421
+      spriteID: c9bc4799f34b42de0800000000000000
+      internalID: -1358763002308539492
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Stiskni_F_0_5
+      name: Stiskni_F_1_5
       rect:
         serializedVersion: 2
-        x: 245
-        y: 20
+        x: 243
+        y: 19
         width: 113
-        height: 113
+        height: 114
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -262,20 +262,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 2f0b427d5522c4ca0800000000000000
-      internalID: -6031408048878866190
+      spriteID: 9d01ca6f60de21f20800000000000000
+      internalID: 3392034083527463129
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Stiskni_F_0_6
+      name: Stiskni_F_1_6
       rect:
         serializedVersion: 2
-        x: 104
-        y: 53
-        width: 11
-        height: 42
+        x: 101
+        y: 57
+        width: 10
+        height: 40
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -284,41 +284,19 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e3a5c91f691fc7410800000000000000
-      internalID: 1476320408471624254
+      spriteID: 36cdc0ccf2ae44090800000000000000
+      internalID: -8051052742823846813
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Stiskni_F_0_7
+      name: Stiskni_F_1_7
       rect:
         serializedVersion: 2
-        x: 117
-        y: 52
-        width: 32
-        height: 43
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d49c2514ffa73d460800000000000000
-      internalID: 7265285860609935693
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Stiskni_F_0_8
-      rect:
-        serializedVersion: 2
-        x: 220
-        y: 54
-        width: 11
+        x: 115
+        y: 56
+        width: 31
         height: 41
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -328,8 +306,30 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: fdcaae67540f2e340800000000000000
-      internalID: 4891736326416280799
+      spriteID: 267c8db0cad7a3a00800000000000000
+      internalID: 737039666915100514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stiskni_F_1_8
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 56
+        width: 10
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5a85ca9624b731f0800000000000000
+      internalID: -1065184708951438758
       vertices: []
       indices: 
       edges: []
@@ -338,7 +338,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -348,15 +348,15 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Stiskni_F_0_0: -7199777849936279322
-      Stiskni_F_0_1: -452471969839686987
-      Stiskni_F_0_2: 7643755129713423961
-      Stiskni_F_0_3: 1606048882584585792
-      Stiskni_F_0_4: 1111683039325000421
-      Stiskni_F_0_5: -6031408048878866190
-      Stiskni_F_0_6: 1476320408471624254
-      Stiskni_F_0_7: 7265285860609935693
-      Stiskni_F_0_8: 4891736326416280799
+      Stiskni_F_1_0: -1085883415492523187
+      Stiskni_F_1_1: -8005901697125449841
+      Stiskni_F_1_2: 759254125714595773
+      Stiskni_F_1_3: -2099317877393938732
+      Stiskni_F_1_4: -1358763002308539492
+      Stiskni_F_1_5: 3392034083527463129
+      Stiskni_F_1_6: -8051052742823846813
+      Stiskni_F_1_7: 737039666915100514
+      Stiskni_F_1_8: -1065184708951438758
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
