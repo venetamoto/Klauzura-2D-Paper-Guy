@@ -96,7 +96,7 @@ public class PlayerKresba : MonoBehaviour
             eatClock += dt;
             if (jidloSnimky != null && jidloSnimky.Length > 0)
             {
-                int i = (int)(eatClock / player.eatDuration * jidloSnimky.Length);
+                int i = (int)(eatClock /*/ player.eatDuration*/ * jidloSnimky.Length);
                 kresba.sprite = jidloSnimky[Mathf.Clamp(i, 0, jidloSnimky.Length - 1)];
             }
             else kresba.sprite = jidlo != null ? jidlo : bok;

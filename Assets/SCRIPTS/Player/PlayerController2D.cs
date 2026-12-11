@@ -1,12 +1,12 @@
 using System;
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
 [RequireComponent(typeof(Rigidbody2D), typeof(PlayerInputReader))]
 public class PlayerController2D : MonoBehaviour
 {
 
-    public string nextSceneName ;
+    public string nextSceneName;
+
     [Header("Pohyb")]
     public float walkSpeed = 7f;
     public float acceleration = 60f;
@@ -85,7 +85,7 @@ public class PlayerController2D : MonoBehaviour
         CheckGround();
 
         if (eatTimer > 0f) eatTimer -= dt;
-        float move = IsEating ? 0f : input.MoveX;
+        float move = IsEating ? 0.5f*input.MoveX : input.MoveX;
 
         Vector2 v = rb.linearVelocity;
 
@@ -191,10 +191,5 @@ public class PlayerController2D : MonoBehaviour
         if (groundCheck == null) return;
         Gizmos.color = Color.green;
         Gizmos.DrawWireSphere(groundCheck.position, groundCheckRadius);
-    }
-
-    public void OnTriggerEnter2D(Collider2D other)
-    {
-        if(other.gameObject.name == "přechod do dalšího levelu") SceneManager.LoadScene("Varvara");
     }
 }
