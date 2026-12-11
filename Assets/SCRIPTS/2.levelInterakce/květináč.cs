@@ -47,11 +47,7 @@ public class květináč : MonoBehaviour
             Instantiate(kytka2prefab, transform.position, transform.rotation);
             vyrostlo = true;
         }
-    }
-
-    void OnCollisionEnter2D(Collision2D collision)
-    {
-        if (collision.gameObject.name == "player" && seminko == true && zasazeno == false)
+        if (vzdalenost <= okruh && Input.GetKeyDown(KeyCode.F) && seminko == true && zasazeno == false)
         {
             zasazeno = true;
             Instantiate(kytka1prefab, transform.position, transform.rotation);

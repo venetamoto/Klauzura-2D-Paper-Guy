@@ -7,7 +7,7 @@ public class stisknifscript : MonoBehaviour
     public Transform player;
     public SpriteRenderer spriteRenderer;
     public GameObject cílovýObjektNeexistuje;
-    public GameObject cílovýObjektExistuje;
+    public string cílovýObjektExistuje;
     void Start()
     {
         spriteRenderer.enabled = false;
@@ -17,23 +17,21 @@ public class stisknifscript : MonoBehaviour
     {
         if(cílovýObjektNeexistuje != null)
         {
-            if(cílovýObjektNeexistuje == null)
+            if(cílovýObjektNeexistuje != null)
             {
                 vzdalenost = Vector2.Distance(transform.position, player.position);
                 if (vzdalenost <= okruh) spriteRenderer.enabled = true;
-                else spriteRenderer.enabled = false;
             }
-            else spriteRenderer.enabled = false;
+            if(cílovýObjektNeexistuje == null || vzdalenost >= okruh) spriteRenderer.enabled = false;
         }
-        if(cílovýObjektExistuje != null)
+        if(!string.IsNullOrEmpty(cílovýObjektExistuje))
         {
-            if(cílovýObjektExistuje != null)
+            if(!string.IsNullOrEmpty(cílovýObjektExistuje))
             {
                 vzdalenost = Vector2.Distance(transform.position, player.position);
                 if (vzdalenost <= okruh) spriteRenderer.enabled = true;
-                else spriteRenderer.enabled = false;
             }
-            else spriteRenderer.enabled = false;
+            if(string.IsNullOrEmpty(cílovýObjektExistuje) || vzdalenost >= okruh) spriteRenderer.enabled = false;
         }
     }
 }
