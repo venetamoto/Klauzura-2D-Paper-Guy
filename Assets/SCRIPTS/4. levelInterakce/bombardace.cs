@@ -29,6 +29,8 @@ public class bombardace : MonoBehaviour
         yield return new WaitForSeconds(random);
         SMAZTO = Instantiate(explozeAnimace, transform.position, transform.rotation);
         yield return new WaitForSeconds(1f);
+        SMAZTO.transform.position = new Vector3(0, 0, transform.position.z);
+        yield return new WaitForSeconds(1f);
         Destroy(SMAZTO);
         probiha = false;
     }

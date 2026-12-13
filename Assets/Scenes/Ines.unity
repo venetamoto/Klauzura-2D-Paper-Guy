@@ -3689,6 +3689,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Smrt
   mrtvaCmarkaPrefab: {fileID: 3993428289041607602, guid: b68c73444f4aca6418c8bd33bf8059ff, type: 3}
+  mrak: {fileID: 0}
+  kameraman: {fileID: 0}
 --- !u!1 &516053921 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 7930763528142684990, guid: e46010dd7e232bc419961ae78c6a0542, type: 3}
@@ -7935,6 +7937,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Smrt
   mrtvaCmarkaPrefab: {fileID: 3993428289041607602, guid: b68c73444f4aca6418c8bd33bf8059ff, type: 3}
+  mrak: {fileID: 0}
+  kameraman: {fileID: 0}
 --- !u!1 &1223424479 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3568661107831837073, guid: 75cf061704fb3ba429cdc6ba7640dbdb, type: 3}
@@ -9021,7 +9025,7 @@ GameObject:
   - component: {fileID: 1327162414}
   - component: {fileID: 1327162413}
   - component: {fileID: 1327162415}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: pero
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9104,14 +9108,14 @@ Transform:
   - {fileID: 328495835}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: -0.679, y: 0.739, z: 40.514}
---- !u!61 &1327162415
-BoxCollider2D:
+--- !u!68 &1327162415
+EdgeCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1327162412}
-  m_Enabled: 0
+  m_Enabled: 1
   serializedVersion: 3
   m_Density: 1
   m_Material: {fileID: 0}
@@ -9139,17 +9143,21 @@ BoxCollider2D:
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
-  m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 5, y: 5}
-    newSize: {x: 5, y: 5}
-    adaptiveTilingThreshold: 0.5
-    drawMode: 0
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  m_Size: {x: 5, y: 5}
   m_EdgeRadius: 0
+  m_Points:
+  - {x: 2.3042674, y: 2.0197444}
+  - {x: -0.9833873, y: -1.4134368}
+  - {x: -1.5226732, y: -1.8984869}
+  - {x: -2.11885, y: -2.3405628}
+  - {x: -2.2189162, y: -2.2359607}
+  - {x: -1.7255881, y: -1.5470746}
+  - {x: -1.1525264, y: -0.9051888}
+  - {x: 1.9651878, y: 2.3213062}
+  - {x: 2.2994273, y: 1.998182}
+  m_AdjacentStartPoint: {x: 0, y: 0}
+  m_AdjacentEndPoint: {x: 0, y: 0}
+  m_UseAdjacentStartPoint: 0
+  m_UseAdjacentEndPoint: 0
 --- !u!1 &1340367511 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5553279523908204460, guid: 60af9b7a687d4bd4eaa6a45cf7dc7a77, type: 3}
@@ -14076,6 +14084,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Smrt
   mrtvaCmarkaPrefab: {fileID: 3993428289041607602, guid: b68c73444f4aca6418c8bd33bf8059ff, type: 3}
+  mrak: {fileID: 0}
+  kameraman: {fileID: 0}
 --- !u!1 &1906196835
 GameObject:
   m_ObjectHideFlags: 0
@@ -15857,10 +15867,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Smrt
   mrtvaCmarkaPrefab: {fileID: 3993428289041607602, guid: b68c73444f4aca6418c8bd33bf8059ff, type: 3}
+  mrak: {fileID: 0}
+  kameraman: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
+  - {fileID: 2053304875}
   - {fileID: 1891144477}
   - {fileID: 1364237970}
   - {fileID: 1442748154}
@@ -15895,7 +15908,6 @@ SceneRoots:
   - {fileID: 369103926}
   - {fileID: 910430349}
   - {fileID: 91092946}
-  - {fileID: 2053304875}
   - {fileID: 513133921}
   - {fileID: 2079699047}
   - {fileID: 1381508219}

@@ -45,6 +45,7 @@ public class ovládáníMraku : MonoBehaviour
                 if(Input.GetKeyDown(KeyCode.LeftShift) && POCKEJ == false)
                 {
                     StartCoroutine(Dash());
+                    StartCoroutine(NeDash());
                     speedX = speedX * 3;
                     speedY = speedY * 3;
                 }
@@ -58,6 +59,7 @@ public class ovládáníMraku : MonoBehaviour
                 if(Input.GetKeyDown(KeyCode.LeftShift) && POCKEJ == false)
                 {
                     StartCoroutine(Dash());
+                    StartCoroutine(NeDash());
                     speedX = speedX * 3;
                     speedY = speedY * 3;
                 }
@@ -71,6 +73,7 @@ public class ovládáníMraku : MonoBehaviour
                 if(Input.GetKeyDown(KeyCode.LeftShift) && POCKEJ == false)
                 {
                     StartCoroutine(Dash());
+                    StartCoroutine(NeDash());
                     speedX = speedX * 3;
                     speedY = speedY * 3;
                 }
@@ -84,6 +87,7 @@ public class ovládáníMraku : MonoBehaviour
                 if(Input.GetKeyDown(KeyCode.LeftShift) && POCKEJ == false)
                 {
                     StartCoroutine(Dash());
+                    StartCoroutine(NeDash());
                     speedX = speedX * 3;
                     speedY = speedY * 3;
                 }
@@ -93,20 +97,25 @@ public class ovládáníMraku : MonoBehaviour
 
     public IEnumerator ČEKEJ()
     {
-        yield return new WaitForSeconds(0.1f);
+        yield return new WaitForSeconds(0.5f);
         muzes = true;
+    }
+
+    public IEnumerator NeDash()
+    {
+        dashUI.spustSlider = true;
+        POCKEJ = true;
+        yield return new WaitForSeconds(0.5f);
+        POCKEJ = false;
+        dashUI.zmensise = true;
+        dashUI.spustSlider = false;
     }
 
     public IEnumerator Dash()
     {
-        POCKEJ = true;
-        dashUI.spustSlider = true;
         yield return new WaitForSeconds(0.1f);
         speedX = speedX / 3;
         speedY = speedY / 3;
-        dashUI.zmensise = true;
-        dashUI.spustSlider = false;
-        POCKEJ = false;
     }
 
     public IEnumerator Zranění()
