@@ -5,6 +5,7 @@ using System.Collections;
 public class Smrt : MonoBehaviour
 {
     public GameObject mrtvaCmarkaPrefab;
+    public GameObject kameraman;
     bool cekani = false;
     public static bool padni = false;
     string scena;
@@ -20,23 +21,23 @@ public class Smrt : MonoBehaviour
             scena = SceneManager.GetActiveScene().name;
             SceneManager.LoadScene(scena);
         }
+        if (gameObject == kameraman)
+        {
+            kameraman.transform.localRotation = Quaternion.Euler(0f, 0f, 0f);
+        }
     }
     void OnCollisionEnter2D(Collision2D collision)
     {
-        if (collision.gameObject.tag == "Player")
+        if(mrtvaCmarkaPrefab != null)
         {
-            // v levelech Ines se hrdina rozpadne (kresby Varvary), jinak puvodni smrt
-            MimoSesit ms = collision.gameObject.GetComponent<MimoSesit>();
-            if (ms != null && SceneManager.GetActiveScene().name.ToLower().StartsWith("ines"))
+            if (collision.gameObject.tag == "Player")
             {
-                ms.Rozpadni();
-                return;
+                padni = true;
+                GameObject hráč = GameObject.FindWithTag("Player");
+                Destroy(hráč);
+                Instantiate(mrtvaCmarkaPrefab, kameraman.transform.position, transform.rotation);
+                StartCoroutine(Počkej());
             }
-            padni = true;
-            GameObject SMAZTO = GameObject.Find("čmárkomrakzákladní_0(Clone)");
-            Destroy(SMAZTO);
-            Instantiate(mrtvaCmarkaPrefab, transform.position, transform.rotation);
-            StartCoroutine(Počkej());
         }
     }
     public IEnumerator Počkej()

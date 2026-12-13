@@ -142,4 +142,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ca7552146b83374ab7d8c99f7e6e524, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Smrt
-  mrtvaCmarkaPrefab: {fileID: 0}
+  mrtvaCmarkaPrefab: {fileID: 3993428289041607602, guid: b68c73444f4aca6418c8bd33bf8059ff, type: 3}

@@ -24,7 +24,6 @@ public class destrukčníSkript : MonoBehaviour
     public static bool bombaSebrano = false;
     bool nuzkySebrano = false;
     public static bool ustrihnuto = false;
-    bool ustrich = false;
     bool POCKEJ = false;
     bool bum = false;
     float okruh = 5f;
@@ -43,12 +42,11 @@ public class destrukčníSkript : MonoBehaviour
         ustrihnuto = false;
         POCKEJ = false;
         bum = false;
-        GameObject mrak = GameObject.FindWithTag("Player");
-        GRÁČ = mrak.transform;
     }
 
     void Update()
     {
+        GRÁČjeMrakAMrakJePlayer();
         if (ustrihnuto == true)
         {
             GameObject SMAZTO3 = GameObject.Find("zeď 2");
@@ -84,23 +82,23 @@ public class destrukčníSkript : MonoBehaviour
                 StartCoroutine(Výbuch());
             }
         }
-        if(nuzky != null)
+        if(GRÁČ != null)
         {
-            vzdalenost3 = Vector2.Distance(GRÁČ.position, NUZKY.position);
-            if(Input.GetKeyDown(KeyCode.F) && vzdalenost3 <= okruh && nuzky.name.StartsWith("nůžky"))
+            if(nuzky != null)
             {
-                GameObject SMAZTO = GameObject.Find("nůžky");
-                Destroy(SMAZTO);
-                nuzkySebrano = true;
+                GRÁČjePořádMrakAMrakJePlayer();
+                vzdalenost3 = Vector2.Distance(GRÁČ.position, NUZKY.position);
+                if(Input.GetKeyDown(KeyCode.F) && vzdalenost3 <= okruh && nuzky.name.StartsWith("nůžky"))
+                {
+                    GameObject SMAZTO = GameObject.Find("nůžky");
+                    Destroy(SMAZTO);
+                    nuzkySebrano = true;
+                }
             }
-        }
-        if(snura != null)
-        {
-            vzdalenost4 = Vector2.Distance(GRÁČ.position, SNURA.position);
-            if(Input.GetKeyDown(KeyCode.F) && vzdalenost4 <= okruh && snura.name.StartsWith("šňůra") && nuzkySebrano == true)
+            if(snura != null)
             {
-                StartCoroutine(Ústřich());
-                if (ustrich == true)
+                vzdalenost4 = Vector2.Distance(GRÁČ.position, SNURA.position);
+                if(Input.GetKeyDown(KeyCode.F) && vzdalenost4 <= okruh && snura.name.StartsWith("šňůra") && nuzkySebrano == true)
                 {
                     GameObject SMAZTO2 = GameObject.Find("šňůra");
                     Destroy(SMAZTO2);
@@ -108,7 +106,23 @@ public class destrukčníSkript : MonoBehaviour
                 }
             }
         }
-        Debug.Log("vzdálenost2: " + vzdalenost2);
+    }
+
+    void GRÁČjeMrakAMrakJePlayer()
+    {
+        GameObject mrak = GameObject.FindWithTag("Player");
+        GRÁČ = mrak.transform;
+    }
+    void GRÁČjePořádMrakAMrakJePlayer()
+    {
+        if (GRÁČ == null)
+        {
+            GameObject mrak = GameObject.FindWithTag("Player");
+            if (mrak != null)
+            {
+                GRÁČ = mrak.transform;
+            }
+        }
     }
 
     public IEnumerator ČAS()
@@ -120,10 +134,5 @@ public class destrukčníSkript : MonoBehaviour
     {
         yield return new WaitForSeconds(2f);
         bum = true;
-    }
-    public IEnumerator Ústřich()
-    {
-        yield return new WaitForSeconds(1f);
-        ustrich = true;
     }
 }
