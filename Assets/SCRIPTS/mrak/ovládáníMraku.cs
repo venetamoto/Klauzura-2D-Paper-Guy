@@ -69,12 +69,12 @@ public class ovládáníMraku : MonoBehaviour
             
             if (POCKEJ == false)
             {
-                if (Input.GetKey(KeyCode.W))
+                if (Input.GetKeyDown(KeyCode.W))
                 {
                     cas = true;
                     coolDown = true;
                 }
-                if (!Input.GetKey(KeyCode.W))
+                if (!Input.GetKey(KeyCode.W)||Input.GetKeyUp(KeyCode.W))
                 {
                     cas = false;
                     coolDown = false;
@@ -88,7 +88,7 @@ public class ovládáníMraku : MonoBehaviour
                         {
                             StartCoroutine(Počkej());
                             StartCoroutine(CoolDown());
-                            if (Input.GetKey(KeyCode.W)) transform.position = new Vector3(transform.position.x+Time.deltaTime*speedX4, transform.position.y+Time.deltaTime*speedY4, 0);
+                            transform.position = new Vector3(transform.position.x+Time.deltaTime*speedX4, transform.position.y+Time.deltaTime*speedY4, 0);
                         }
                     }
                 }
@@ -99,12 +99,12 @@ public class ovládáníMraku : MonoBehaviour
             
             if (POCKEJ == false)
             {
-                if (Input.GetKey(KeyCode.A))
+                if (Input.GetKeyDown(KeyCode.A))
                 {
                     cas2 = true;
                     coolDown2 = true;
                 }
-                if (!Input.GetKey(KeyCode.A))
+                if (!Input.GetKey(KeyCode.A)||Input.GetKeyUp(KeyCode.A))
                 {
                     cas = false;
                     coolDown2 = false;
@@ -118,7 +118,7 @@ public class ovládáníMraku : MonoBehaviour
                         {
                             StartCoroutine(Počkej2());
                             StartCoroutine(CoolDown());
-                            if (Input.GetKey(KeyCode.A)) transform.position = new Vector3(transform.position.x+Time.deltaTime*speedX3, transform.position.y+Time.deltaTime*speedY3, 0);
+                            transform.position = new Vector3(transform.position.x+Time.deltaTime*speedX3, transform.position.y+Time.deltaTime*speedY3, 0);
                         }
                     }
                 }
@@ -129,12 +129,12 @@ public class ovládáníMraku : MonoBehaviour
             
             if (POCKEJ == false)
             {
-                if (Input.GetKey(KeyCode.S))
+                if (Input.GetKeyDown(KeyCode.S))
                 {
                     cas3 = true;
                     coolDown3 = true;
                 }
-                if (!Input.GetKey(KeyCode.S))
+                if (!Input.GetKey(KeyCode.S)||Input.GetKeyUp(KeyCode.S))
                 {
                     cas3 = false;
                     coolDown3 = false;
@@ -148,7 +148,7 @@ public class ovládáníMraku : MonoBehaviour
                         {
                             StartCoroutine(Počkej3());
                             StartCoroutine(CoolDown());
-                            if (Input.GetKey(KeyCode.S)) transform.position = new Vector3(transform.position.x+Time.deltaTime*speedX5, transform.position.y+Time.deltaTime*speedY5, 0);
+                            transform.position = new Vector3(transform.position.x+Time.deltaTime*speedX5, transform.position.y+Time.deltaTime*speedY5, 0);
                         }
                     }
                 }
