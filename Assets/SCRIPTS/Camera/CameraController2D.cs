@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 [RequireComponent(typeof(Camera))]
 public class CameraController2D : MonoBehaviour
@@ -29,6 +30,9 @@ public class CameraController2D : MonoBehaviour
         cam = GetComponent<Camera>();
         normalSize = cam.orthographicSize;
         basePosition = target != null ? GetGoal(target.position) : transform.position;
+
+        // cely level na zacatku ukazuje jen uroven Varvara
+        if (SceneManager.GetActiveScene().name != "Varvara") { introWait = 0f; introTime = 0f; }
     }
 
     // kamera se na chvili podiva na jine misto, pak se vrati k postave

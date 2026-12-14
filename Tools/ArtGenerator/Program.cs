@@ -139,6 +139,30 @@ if (what == "inesseznam")
     return;
 }
 
+if (what == "fixseznam")
+{
+    // fixseznam <seznam.txt>  radky "cesta.png|text[|cerna]" - prepise obrazek stejneho rozmeru napisem zelenym fixem (vzor autorky)
+    foreach (string radek in File.ReadAllLines(args[2]))
+    {
+        if (radek.Trim().Length == 0 || radek.StartsWith("#")) continue;
+        string[] casti = radek.Split('|');
+        string cesta = casti[0];
+        bool cerna = casti[casti.Length - 1] == "cerna";
+        string text = string.Join("|", casti, 1, casti.Length - (cerna ? 2 : 1));
+        int w, h;
+        using (var img = System.Drawing.Image.FromFile(cesta)) { w = img.Width; h = img.Height; }
+        FixStyl.Napis(cesta, w, h, text, Path.GetFileName(cesta).GetHashCode(), cerna ? FixStyl.Cerna : FixStyl.Zelena);
+    }
+    return;
+}
+
+if (what == "fix")
+{
+    // fix <cil.png> <sirka> <vyska> "<text>" [cerna]
+    FixStyl.Napis(args[2], int.Parse(args[3]), int.Parse(args[4]), args[5], args[2].GetHashCode(), args.Length > 6 && args[6] == "cerna" ? FixStyl.Cerna : FixStyl.Zelena);
+    return;
+}
+
 if (what == "ines")
 {
     // ines <cil.png> <sirka> <vyska> "<text>" [font]
