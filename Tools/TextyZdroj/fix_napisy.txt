@@ -1,0 +1,82 @@
+# napisy na urovnich Varvary zelenym fixem podle jejiho vzoru (cesta|text[|cerna]); ArtGenerator fixseznam
+Assets/Art/Texty/Text_1.png|QUADRATIC FUNCTIONS
+Assets/Art/Texty/Text_2.png|• x − horizontal distance (m)
+Assets/Art/Texty/Text_3.png|• f(x) − height (m)
+Assets/Art/Texty/Text_4.png|f(x) = −0.5x^2 +
+Assets/Art/Texty/Text_5.png|18_
+Assets/Art/Texty/Text_6.png|−0,5x^2 + 18 = 8
+Assets/Art/Texty/Text_7.png|• function type: Quadratic function
+Assets/Art/Texty/Text_8.png|• Axis of symmetry: x = 0
+Assets/Art/Texty/Text_9.png|• Maximum height: 18 metres
+Assets/Art/Texty/Text_10.png|• Vertex: (0, 18)
+Assets/Art/Texty/Text_11.png|x = √20 ≈ 4.47
+Assets/Art/Texty/Text_12.png|x^2 = 20
+Assets/Art/Texty/Text_18.png|The ball lands after ~6~ metres
+Assets/Art/Texty/Text_19.png|9
+Assets/Art/Texty/Text_Ctyrka.png|4
+Assets/Art/Texty/Text_Spodni.png|−0,5x^2 + 18 = 0 ⇒ x^2 = 3~6~ ⇒ x = ±6
+Assets/Art/Texty/Text_Ball.png|The ball follows a downward parabola|from 18m to the ground at 6m
+Assets/Art/Texty/Text_P1.png|a = −0.5
+Assets/Art/Texty/Text_P2.png|f(1) = −0.5(1)^2 + 18 = 17.5
+Assets/Art/Texty/Text_P3.png|−0.5x^2 + 18 = 0 ⇒ x^2 = 36
+Assets/Art/Texty/Text_P4.png|f(4) = −0.5(4)^2 + 18 = 10
+Assets/Art/Texty/Text_P5.png|f(0) = 18
+Assets/Art/Texty/Text_P6.png|V = (0, 18)
+Assets/Art/Texty/Text_P7.png|x = ±√36 = ±6 ⇒ x = 6
+Assets/Art/Texty/Text_P8.png|The ball reaches its max height at x = 0
+Assets/Art/Texty/Text_P9.png|The parabola opens downwards because a is negative.
+Assets/Art/Citat/Start_Platform_A.png|Every notebook has a last page...
+Assets/Art/Citat/Step_B1.png|but
+Assets/Art/Citat/Step_B2.png|the
+Assets/Art/Citat/Step_B3.png|story
+Assets/Art/Citat/Step_B4.png|is
+Assets/Art/Citat/Step_B5.png|still
+Assets/Art/Citat/Tajna_Plosina.png|a pencil?
+Assets/Art/Citat/Step_B6.png|yours.
+Assets/Art/Citat/Slope_C.png|Don't look back,
+Assets/Art/Citat/Schod_S1.png|one
+Assets/Art/Citat/Schod_S2.png|step
+Assets/Art/Citat/Schod_S3.png|at a
+Assets/Art/Citat/Schod_S4.png|time
+Assets/Art/Citat/Nahore_H1.png|almost there...
+Assets/Art/Citat/Ustrizek_P1.png|keep
+Assets/Art/Citat/Ustrizek_P2.png|your
+Assets/Art/Citat/Ustrizek_P3.png|lines
+Assets/Art/Citat/Ustrizek_P4.png|alive
+Assets/Art/Citat/Slope_C2.png|jump with all you have!
+Assets/Art/Citat/Final_Island_D.png|the last page
+Assets/Art/Animations/Stiskni_F_0.png|Press [F]
+Assets/Art/Animations/Stiskni_F_1.png|Press [F]
+Assets/Art/Animations/Stiskni_F_2.png|Press [F]
+Assets/Art/Generated/Epilog.png|Every notebook ends someday…
+Assets/Art/Generated/Epilog_Dobry.png|Sometimes you have to|finish drawing your own story…
+Assets/Art/Ohyb/S0_Start.png|Every page has two sides.|cerna
+Assets/Art/Ohyb/B1_Most.png|the other side holds you
+Assets/Art/Ohyb/A2.png|flip|cerna
+Assets/Art/Ohyb/B3.png|flop
+Assets/Art/Ohyb/A4.png|flip|cerna
+Assets/Art/Ohyb/B5.png|flop
+Assets/Art/Ohyb/S6_Steny.png|What blocks one side is open on the other.|cerna
+Assets/Art/Ohyb/Stena_A.png|this side is closed|cerna
+Assets/Art/Ohyb/Stena_B.png|so is this one
+Assets/Art/Ohyb/B7.png|hurry,
+Assets/Art/Ohyb/B8.png|before it's erased
+Assets/Art/Ohyb/S9_Konec.png|turn to the next page|cerna
+Assets/Art/Tutorial/Tut_Most.png|the bridge is on the other side...|press [F] to flip the page!
+Assets/Art/Tutorial/Tut_Bledy.png|pale things are on the other side.|flip again! [F]
+Assets/Art/Tutorial/Tut_Stena.png|a wall? flip it away! [F]
+Assets/Art/Tutorial/Tut_Guma.png|the eraser wants the corner!|be on the green side before it's gone!
+Assets/Art/Tutorial/Tut_Konec.png|a wall? flip the page! [F]
+Assets/Art/Ozdoby/Slovo_V_1.png|~PARABOLA~
+Assets/Art/Ozdoby/Slovo_V_2.png|~x^2 = 36~
+Assets/Art/Ozdoby/Slovo_V_3.png|VERTEX
+Assets/Art/Ozdoby/Slovo_V_4.png|~MAXIMUM~
+Assets/Art/Ozdoby/Slovo_O_1.png|~SIDE A~
+Assets/Art/Ozdoby/Slovo_O_2.png|~FOLD~
+Assets/Art/Ozdoby/Slovo_O_3.png|TURN
+Assets/Art/Ozdoby/Slovo_2_1.png|~ERASED~
+Assets/Art/Ozdoby/Slovo_2_2.png|~QUIET~
+Assets/Art/Ozdoby/Slovo_2_3.png|WHO?
+Assets/Art/Ozdoby/Slovo_K_1.png|~THE END~
+Assets/Art/Ozdoby/Slovo_K_2.png|~RUN~
+Assets/Art/Ozdoby/Slovo_K_3.png|LAST PAGE
