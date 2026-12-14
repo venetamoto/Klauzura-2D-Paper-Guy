@@ -8,10 +8,16 @@ public class ovládáníMraku : MonoBehaviour
 {
     [SerializeField]float speedX = 1f;
     [SerializeField]float speedY = 1f;
+    [SerializeField]float zakladniSpeedX;
+    [SerializeField]float zakladniSpeedY;
+    [SerializeField]float nasobitel = 0f;
+    float hopX;
+    float hopY;
+    float hoplyHopX;
+    float hoplyHopY;
 
     [SerializeField] float speedDrop;
 
-    
     bool dash = false;
     bool muzes = false;
     public static bool POCKEJ = false;
@@ -23,6 +29,7 @@ public class ovládáníMraku : MonoBehaviour
     {
         POCKEJ = false;
         muzes = false;
+        canDash = true;
         spriteRenderer = GetComponent<SpriteRenderer>();
     }
 
@@ -42,12 +49,12 @@ public class ovládáníMraku : MonoBehaviour
             StartCoroutine(ČEKEJ());
             if(muzes == true)
             {
-                if(Input.GetKeyDown(KeyCode.LeftShift) && POCKEJ == false)
+                if(Input.GetKeyDown(KeyCode.LeftShift) && POCKEJ == false && canDash == true)
                 {
                     StartCoroutine(Dash());
                     StartCoroutine(NeDash());
-                    speedX = speedX * 3;
-                    speedY = speedY * 3;
+                    speedX = speedX * nasobitel;
+                    speedY = speedY * nasobitel;
                 }
             }
         }
@@ -56,12 +63,12 @@ public class ovládáníMraku : MonoBehaviour
             StartCoroutine(ČEKEJ());
             if(muzes == true)
             {
-                if(Input.GetKeyDown(KeyCode.LeftShift) && POCKEJ == false)
+                if(Input.GetKeyDown(KeyCode.LeftShift) && POCKEJ == false && canDash == true)
                 {
                     StartCoroutine(Dash());
                     StartCoroutine(NeDash());
-                    speedX = speedX * 3;
-                    speedY = speedY * 3;
+                    speedX = speedX * nasobitel;
+                    speedY = speedY * nasobitel;
                 }
             }
         }
@@ -70,12 +77,12 @@ public class ovládáníMraku : MonoBehaviour
             StartCoroutine(ČEKEJ());
             if(muzes == true)
             {
-                if(Input.GetKeyDown(KeyCode.LeftShift) && POCKEJ == false)
+                if(Input.GetKeyDown(KeyCode.LeftShift) && POCKEJ == false && canDash == true)
                 {
                     StartCoroutine(Dash());
                     StartCoroutine(NeDash());
-                    speedX = speedX * 3;
-                    speedY = speedY * 3;
+                    speedX = speedX * nasobitel;
+                    speedY = speedY * nasobitel;
                 }
             }
         }
@@ -84,12 +91,12 @@ public class ovládáníMraku : MonoBehaviour
             StartCoroutine(ČEKEJ());
             if(muzes == true)
             {
-                if(Input.GetKeyDown(KeyCode.LeftShift) && POCKEJ == false)
+                if(Input.GetKeyDown(KeyCode.LeftShift) && POCKEJ == false && canDash == true)
                 {
                     StartCoroutine(Dash());
                     StartCoroutine(NeDash());
-                    speedX = speedX * 3;
-                    speedY = speedY * 3;
+                    speedX = speedX * nasobitel;
+                    speedY = speedY * nasobitel;
                 }
             }
         }
@@ -97,7 +104,7 @@ public class ovládáníMraku : MonoBehaviour
 
     public IEnumerator ČEKEJ()
     {
-        yield return new WaitForSeconds(0.5f);
+        yield return new WaitForSeconds(0.05f);
         muzes = true;
     }
 
@@ -113,9 +120,9 @@ public class ovládáníMraku : MonoBehaviour
 
     public IEnumerator Dash()
     {
-        yield return new WaitForSeconds(0.1f);
-        speedX = speedX / 3;
-        speedY = speedY / 3;
+        yield return new WaitForSeconds(0.05f);
+        speedX = speedX / nasobitel;
+        speedY = speedY / nasobitel;
     }
 
     public IEnumerator Zranění()
@@ -132,14 +139,32 @@ public class ovládáníMraku : MonoBehaviour
             speedY = 1f;
             StartCoroutine(Zranění());
         }
+
+        if(other.gameObject.tag == "proskok" && other.gameObject.tag == "omítka")
+        {
+            canDash = true;
+        }
+    }
+    void OnTriggerExit2D(Collider2D other)
+    {
+        if(other.gameObject.tag == "proskok" && other.gameObject.tag == "omítka")
+        {
+            canDash = true;
+        }
     }
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        if(collision.gameObject.tag == "omítka") canDash = false;
+        if(collision.gameObject.tag == "omítka" && collision.gameObject.tag != "proskok")
+        {
+            canDash = false;
+        }
     }
     private void OnCollisionExit2D(Collision2D collision)
     {
-        if(collision.gameObject.tag == "omítka") canDash = true;
+        if(collision.gameObject.tag == "omítka" && collision.gameObject.tag != "proskok")
+        {
+            canDash = true;
+        }
     }
 }

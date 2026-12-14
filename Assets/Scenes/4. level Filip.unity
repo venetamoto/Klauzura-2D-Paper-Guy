@@ -3256,7 +3256,7 @@ GameObject:
   - component: {fileID: 173948119}
   m_Layer: 3
   m_Name: placka
-  m_TagString: Untagged
+  m_TagString: proskok
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -8283,7 +8283,7 @@ GameObject:
   - component: {fileID: 455790272}
   m_Layer: 3
   m_Name: text_platform_Odpoved (42)
-  m_TagString: Untagged
+  m_TagString: proskok
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -9121,7 +9121,7 @@ GameObject:
   - component: {fileID: 478383593}
   m_Layer: 3
   m_Name: text_platform_Odpoved (40)
-  m_TagString: Untagged
+  m_TagString: proskok
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -9765,8 +9765,20 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: -1890651310198482789, guid: dc08f09713344734c9c2ef0b0a4bee90, type: 3}
-      propertyPath: m_CollisionDetection
+      propertyPath: m_Mass
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: -1890651310198482789, guid: dc08f09713344734c9c2ef0b0a4bee90, type: 3}
+      propertyPath: m_Simulated
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -1890651310198482789, guid: dc08f09713344734c9c2ef0b0a4bee90, type: 3}
+      propertyPath: m_GravityScale
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -1890651310198482789, guid: dc08f09713344734c9c2ef0b0a4bee90, type: 3}
+      propertyPath: m_CollisionDetection
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1178146597976501209, guid: dc08f09713344734c9c2ef0b0a4bee90, type: 3}
       propertyPath: orthographic size
@@ -9813,6 +9825,10 @@ PrefabInstance:
       value: -60
       objectReference: {fileID: 0}
     - target: {fileID: 1524898053097314465, guid: dc08f09713344734c9c2ef0b0a4bee90, type: 3}
+      propertyPath: nasobitel
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1524898053097314465, guid: dc08f09713344734c9c2ef0b0a4bee90, type: 3}
       propertyPath: speedDrop
       value: 0.0001
       objectReference: {fileID: 0}
@@ -9823,6 +9839,14 @@ PrefabInstance:
     - target: {fileID: 1524898053097314465, guid: dc08f09713344734c9c2ef0b0a4bee90, type: 3}
       propertyPath: speedDrop.y
       value: 0.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 1524898053097314465, guid: dc08f09713344734c9c2ef0b0a4bee90, type: 3}
+      propertyPath: zakladniSpeedX
+      value: 20
+      objectReference: {fileID: 0}
+    - target: {fileID: 1524898053097314465, guid: dc08f09713344734c9c2ef0b0a4bee90, type: 3}
+      propertyPath: zakladniSpeedY
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 1526170670559972250, guid: dc08f09713344734c9c2ef0b0a4bee90, type: 3}
       propertyPath: m_LocalPosition.x
@@ -9880,6 +9904,10 @@ PrefabInstance:
       propertyPath: m_WasSpriteAssigned
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3265186239363612286, guid: dc08f09713344734c9c2ef0b0a4bee90, type: 3}
+      propertyPath: m_Material
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 5242908305713508932, guid: dc08f09713344734c9c2ef0b0a4bee90, type: 3}
       propertyPath: m_LocalScale.x
       value: 0
@@ -9892,6 +9920,9 @@ PrefabInstance:
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8154505352052876079, guid: dc08f09713344734c9c2ef0b0a4bee90, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 983152041}
     - targetCorrespondingSourceObject: {fileID: 8154505352052876079, guid: dc08f09713344734c9c2ef0b0a4bee90, type: 3}
       insertIndex: -1
       addedObject: {fileID: 983152033}
@@ -13946,7 +13977,7 @@ GameObject:
   - component: {fileID: 676593899}
   m_Layer: 3
   m_Name: text_platform_Odpoved (40)
-  m_TagString: Untagged
+  m_TagString: proskok
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -15039,7 +15070,7 @@ GameObject:
   - component: {fileID: 734171303}
   m_Layer: 3
   m_Name: text_platform_Odpoved (41)
-  m_TagString: Untagged
+  m_TagString: proskok
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -16434,7 +16465,7 @@ GameObject:
   - component: {fileID: 769659797}
   m_Layer: 3
   m_Name: text_platform_Odpoved (41)
-  m_TagString: Untagged
+  m_TagString: proskok
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -17041,7 +17072,7 @@ GameObject:
   - component: {fileID: 795420162}
   m_Layer: 3
   m_Name: text_platform_Odpoved (40)
-  m_TagString: Untagged
+  m_TagString: proskok
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -20939,6 +20970,42 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1526170670559972250, guid: dc08f09713344734c9c2ef0b0a4bee90, type: 3}
   m_PrefabInstance: {fileID: 514070215}
   m_PrefabAsset: {fileID: 0}
+--- !u!58 &983152041
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 983152025}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: -0.25837234, y: -0.45169443}
+  m_Radius: 5.7351
 --- !u!1 &991881224
 GameObject:
   m_ObjectHideFlags: 0
@@ -21548,7 +21615,7 @@ GameObject:
   - component: {fileID: 1010372785}
   m_Layer: 3
   m_Name: text_platform_Odpoved (38)
-  m_TagString: Untagged
+  m_TagString: proskok
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -22072,7 +22139,7 @@ GameObject:
   - component: {fileID: 1044334123}
   m_Layer: 3
   m_Name: text_platform_Odpoved (39)
-  m_TagString: Untagged
+  m_TagString: proskok
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -22734,7 +22801,7 @@ GameObject:
   - component: {fileID: 1083393988}
   m_Layer: 3
   m_Name: text_platform_Odpoved (40)
-  m_TagString: Untagged
+  m_TagString: proskok
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -27615,7 +27682,7 @@ GameObject:
   - component: {fileID: 1295249121}
   m_Layer: 3
   m_Name: text_platform_Odpoved (41)
-  m_TagString: Untagged
+  m_TagString: proskok
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -30848,7 +30915,7 @@ GameObject:
   - component: {fileID: 1454707810}
   m_Layer: 3
   m_Name: text_platform_Odpoved (41)
-  m_TagString: Untagged
+  m_TagString: proskok
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -31279,7 +31346,7 @@ GameObject:
   - component: {fileID: 1462087708}
   m_Layer: 3
   m_Name: text_platform_Odpoved (41)
-  m_TagString: Untagged
+  m_TagString: proskok
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -33620,7 +33687,7 @@ GameObject:
   - component: {fileID: 1615647308}
   m_Layer: 3
   m_Name: text_platform_Odpoved (42)
-  m_TagString: Untagged
+  m_TagString: proskok
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -37918,7 +37985,7 @@ GameObject:
   - component: {fileID: 1852928359}
   m_Layer: 3
   m_Name: text_platform_Odpoved (40)
-  m_TagString: Untagged
+  m_TagString: proskok
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -38440,7 +38507,7 @@ GameObject:
   - component: {fileID: 1895106700}
   m_Layer: 3
   m_Name: text_platform_Odpoved (43)
-  m_TagString: Untagged
+  m_TagString: proskok
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -41915,7 +41982,7 @@ GameObject:
   - component: {fileID: 2031190558}
   m_Layer: 3
   m_Name: text_platform_Odpoved (43)
-  m_TagString: Untagged
+  m_TagString: proskok
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -43420,7 +43487,7 @@ GameObject:
   - component: {fileID: 2098482733}
   m_Layer: 3
   m_Name: text_platform_Odpoved (39)
-  m_TagString: Untagged
+  m_TagString: proskok
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
