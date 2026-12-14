@@ -452,7 +452,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 4b2b7b22a623d354f9641e146eda845e, type: 3}
---- !u!1 &83394736
 --- !u!1 &100612889
 GameObject:
   m_ObjectHideFlags: 0
@@ -461,12 +460,6 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 83394740}
-  - component: {fileID: 83394739}
-  - component: {fileID: 83394738}
-  - component: {fileID: 83394737}
-  m_Layer: 3
-  m_Name: text_platform_Odpoved (22)
   - component: {fileID: 100612892}
   - component: {fileID: 100612891}
   - component: {fileID: 100612890}
