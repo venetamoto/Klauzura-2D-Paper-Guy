@@ -456,7 +456,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::pohyb
   speedX: 10
   speedY: 10
-  nasobitel: 5
+  zakladniSpeedX: 10
+  zakladniSpeedY: 10
+  nasobitel: 6
   speedDrop: 0
   canDash: 1
   spriteRenderer: {fileID: 0}
