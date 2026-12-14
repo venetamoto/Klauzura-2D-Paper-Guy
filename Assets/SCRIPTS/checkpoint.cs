@@ -6,6 +6,8 @@ public class checkpoint : MonoBehaviour
     public Transform cmarka;
     public Transform mrak;
     public bool aktivniVsude = false;
+    public static float hrobx;
+    public static float hroby;
     [SerializeField]private bool aktivniTady = false;
     void Start()
     {
@@ -15,6 +17,8 @@ public class checkpoint : MonoBehaviour
 
     void Update()
     {
+        hrobx = transform.position.x;
+        hroby = transform.position.y;
         if(Smrt.padl == true && aktivniTady == true)
         {
             Debug.Log("stalo se");

@@ -8,13 +8,13 @@ public class Smrt : MonoBehaviour
     public GameObject mrtvaCmarkaPrefab;
     public GameObject mrak;
     public GameObject kameraman;
-    bool cekani = false;
+    GameObject hráč;
+    bool nesmrtelnost = false;
     public static bool padl = false;
-    string scena;
     void Start()
     {
-        cekani = false;
         padl = false;
+        nesmrtelnost = false;
     }
     void Update()
     {
@@ -27,10 +27,11 @@ public class Smrt : MonoBehaviour
     {
         if(mrtvaCmarkaPrefab != null)
         {
-            if (collision.gameObject.tag == "Player")
+            if (collision.gameObject.tag == "Player" && nesmrtelnost == false)
             {
-                GameObject hráč = GameObject.FindWithTag("Player");
-                Destroy(hráč);
+                hráč = GameObject.FindWithTag("Player");
+                hráč.transform.position = new Vector3(checkpoint.hrobx, checkpoint.hroby, transform.position.z);
+                hráč.SetActive(false);
                 Instantiate(mrtvaCmarkaPrefab, hráč.transform.position, transform.rotation);
                 StartCoroutine(Počkej());
             }
@@ -38,10 +39,13 @@ public class Smrt : MonoBehaviour
     }
     public IEnumerator Počkej()
     {
+        nesmrtelnost = true;
         yield return new WaitForSeconds(1f);
         Debug.Log("vál");
-        scena = SceneManager.GetActiveScene().name;
-        SceneManager.LoadScene(scena);
         padl = true;
+        GameObject mrtvola = GameObject.Find("mrtváČmárka(Clone)");
+        Destroy(mrtvola);
+        nesmrtelnost = false;
+        hráč.SetActive(true);
     }
 }

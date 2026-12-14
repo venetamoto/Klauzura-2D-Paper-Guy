@@ -124,24 +124,11 @@ public class ovládáníMraku : MonoBehaviour
         speedX = speedX / nasobitel;
         speedY = speedY / nasobitel;
     }
-
-    public IEnumerator Zranění()
-    {
-        yield return new WaitForSeconds(2f);
-        speedX = 20f;
-        speedY = 20f;
-    }
     void OnTriggerEnter2D(Collider2D other)
     {
-        if(other.gameObject.tag == "Respawn")
-        {
-            speedX = 1f;
-            speedY = 1f;
-            StartCoroutine(Zranění());
-        }
-
         if(other.gameObject.tag == "proskok" && other.gameObject.tag == "omítka")
         {
+            Debug.Log("ghuaaaa");
             canDash = true;
         }
     }
