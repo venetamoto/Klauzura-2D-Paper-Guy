@@ -455,15 +455,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::pohyb
   speedX: 10
-  speedX2: 60
-  speedX3: -60
-  speedX4: 0
-  speedX5: 0
-  speedY: 5
-  speedY2: 0
-  speedY3: 0
-  speedY4: 1.2
-  speedY5: -1.2
+  speedY: 10
+  nasobitel: 5
   speedDrop: 0
   canDash: 1
   spriteRenderer: {fileID: 0}
