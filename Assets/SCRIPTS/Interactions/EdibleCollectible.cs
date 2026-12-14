@@ -39,7 +39,9 @@ public class EdibleCollectible : MonoBehaviour
 
         PlayerController2D player = other.GetComponentInParent<PlayerController2D>();
         ovládáníMraku cloud = other.GetComponentInParent<ovládáníMraku>();
-        if(player == null || cloud == null)
+        // na urovnich Varvary jidlo zaleti do pusy jako driv (nezmizi hned)
+        bool varvara = SceneManager.GetActiveScene().name.StartsWith("Varvara");
+        if(!varvara && (player == null || cloud == null))
         {
             Destroy(gameObject);
         }
@@ -76,7 +78,12 @@ public class EdibleCollectible : MonoBehaviour
 
         Debug.Log("CHECK: bod = " + bod + ", celkem = " + celkem);
 
-        if (zkonzumovano >= celkem)
+        // na urovnich Varvary jidlo jen zmizi, dal se jde vlastnimi vychody (LevelExit, konce)
+        if (SceneManager.GetActiveScene().name.StartsWith("Varvara"))
+        {
+            gameObject.SetActive(false);
+        }
+        else if (zkonzumovano >= celkem)
         {
             Debug.Log("Snedeno vsechny");
 
