@@ -5,7 +5,8 @@ public class checkpoint : MonoBehaviour
 {
     public Transform cmarka;
     public Transform mrak;
-    public bool aktivniVsude = false;
+    public Transform TenhleCheckpoint;
+    public static bool aktivniVsude = false;
     public static float hrobx;
     public static float hroby;
     [SerializeField]private bool aktivniTady = false;
@@ -15,34 +16,45 @@ public class checkpoint : MonoBehaviour
         aktivniVsude = false;
     }
 
-    void Update()
+    private void Update()
     {
-        hrobx = transform.position.x;
-        hroby = transform.position.y;
+        hrobx = TenhleCheckpoint.transform.position.x;
+        hroby = TenhleCheckpoint.transform.position.y;
+        VyresetovatCheckpointy();
         if(Smrt.padl == true && aktivniTady == true)
         {
             Debug.Log("stalo se");
             Smrt.padl = false;
             mrak.position = transform.position;
         }
-        if(aktivniVsude == false)
-        {
-            aktivniTady = false;
-            aktivniVsude = true;
-        } 
     }
-    void OnTriggerEnter2D(Collider2D other)
+    public void OnTriggerEnter2D(Collider2D other)
     {
         if(other.gameObject.tag == "Player")
         {
             Debug.Log("Checkpoint!");
-            aktivniVsude = false;
-            StartCoroutine(Milisekunda());
+            aktivniVsude = true;
+            VyresetovatCheckpointy();
+            StartCoroutine(Kratochvíle());
+        }
+        else
+        {
+            aktivniTady = false;
         }
     }
-    public IEnumerator Milisekunda()
+    private IEnumerator Kratochvíle()
     {
-        yield return new WaitForSeconds(0.1f);
+        yield return new WaitForSeconds(1f);
         aktivniTady = true;
+        aktivniVsude = false;
+    }
+
+    public void VyresetovatCheckpointy()
+    {
+        if(aktivniVsude == true)
+        {
+            aktivniTady = false;
+            Debug.Log("smažse");
+        } 
     }
 }

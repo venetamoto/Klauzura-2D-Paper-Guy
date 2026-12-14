@@ -11,17 +11,12 @@ public class ovládáníMraku : MonoBehaviour
     [SerializeField]float zakladniSpeedX;
     [SerializeField]float zakladniSpeedY;
     [SerializeField]float nasobitel = 0f;
-    float hopX;
-    float hopY;
-    float hoplyHopX;
-    float hoplyHopY;
-
     [SerializeField] float speedDrop;
 
     bool dash = false;
-    bool muzes = false;
+    public static bool muzes = false;
     public static bool POCKEJ = false;
-    public bool canDash = true;
+    public static bool canDash = true;
     public SpriteRenderer spriteRenderer;
     public proměnaNaMrak promena;
 

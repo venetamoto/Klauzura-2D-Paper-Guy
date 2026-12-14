@@ -47,5 +47,9 @@ public class Smrt : MonoBehaviour
         Destroy(mrtvola);
         nesmrtelnost = false;
         hráč.SetActive(true);
+        dashUI.spustSlider = false;
+        ovládáníMraku.POCKEJ = false;
+        ovládáníMraku.muzes = false;
+        ovládáníMraku.canDash = true;
     }
 }
