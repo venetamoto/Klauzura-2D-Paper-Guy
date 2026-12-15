@@ -2,11 +2,11 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using System.Collections;
 using UnityEngine.Rendering;
+using UnityEngine.UIElements;
 
 public class Smrt : MonoBehaviour
 {
     public GameObject mrtvaCmarkaPrefab;
-    public GameObject mrak;
     public GameObject kameraman;
     GameObject hráč;
     bool nesmrtelnost = false;
@@ -30,9 +30,9 @@ public class Smrt : MonoBehaviour
             if (collision.gameObject.tag == "Player" && nesmrtelnost == false)
             {
                 hráč = GameObject.FindWithTag("Player");
-                hráč.transform.position = new Vector3(checkpoint.hrobx, checkpoint.hroby, transform.position.z);
+                hráč.transform.position = new Vector3(checkpoint.hrobx, checkpoint.hroby, 0);
                 hráč.SetActive(false);
-                Instantiate(mrtvaCmarkaPrefab, hráč.transform.position, transform.rotation);
+                Instantiate(mrtvaCmarkaPrefab, transform.position, transform.rotation);
                 StartCoroutine(Počkej());
             }
         }
@@ -50,6 +50,7 @@ public class Smrt : MonoBehaviour
         dashUI.spustSlider = false;
         ovládáníMraku.POCKEJ = false;
         ovládáníMraku.muzes = false;
-        ovládáníMraku.canDash = true;
+        ovládáníMraku.muzeZkrz = false;
+        ovládáníMraku.Uh = true;
     }
 }

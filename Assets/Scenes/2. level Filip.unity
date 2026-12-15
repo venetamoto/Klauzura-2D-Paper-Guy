@@ -643,7 +643,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Smrt
   mrtvaCmarkaPrefab: {fileID: 3993428289041607602, guid: b68c73444f4aca6418c8bd33bf8059ff, type: 3}
-  mrak: {fileID: 0}
   kameraman: {fileID: 0}
 --- !u!114 &124676994
 MonoBehaviour:
@@ -2565,7 +2564,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Smrt
   mrtvaCmarkaPrefab: {fileID: 3993428289041607602, guid: b68c73444f4aca6418c8bd33bf8059ff, type: 3}
-  mrak: {fileID: 0}
   kameraman: {fileID: 0}
 --- !u!114 &451121709
 MonoBehaviour:
@@ -5798,6 +5796,71 @@ Transform:
   m_Children: []
   m_Father: {fileID: 271741910}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &903215583
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2780493297689338178, guid: 6459c1369cd98b347839e6ee55c527ad, type: 3}
+      propertyPath: m_Name
+      value: checkpoint
+      objectReference: {fileID: 0}
+    - target: {fileID: 3015514588265627116, guid: 6459c1369cd98b347839e6ee55c527ad, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.6664
+      objectReference: {fileID: 0}
+    - target: {fileID: 3015514588265627116, guid: 6459c1369cd98b347839e6ee55c527ad, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 3.1457286
+      objectReference: {fileID: 0}
+    - target: {fileID: 3015514588265627116, guid: 6459c1369cd98b347839e6ee55c527ad, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -40.0966
+      objectReference: {fileID: 0}
+    - target: {fileID: 3015514588265627116, guid: 6459c1369cd98b347839e6ee55c527ad, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -10.4591
+      objectReference: {fileID: 0}
+    - target: {fileID: 3015514588265627116, guid: 6459c1369cd98b347839e6ee55c527ad, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3015514588265627116, guid: 6459c1369cd98b347839e6ee55c527ad, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9999964
+      objectReference: {fileID: 0}
+    - target: {fileID: 3015514588265627116, guid: 6459c1369cd98b347839e6ee55c527ad, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3015514588265627116, guid: 6459c1369cd98b347839e6ee55c527ad, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3015514588265627116, guid: 6459c1369cd98b347839e6ee55c527ad, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.0026854877
+      objectReference: {fileID: 0}
+    - target: {fileID: 3015514588265627116, guid: 6459c1369cd98b347839e6ee55c527ad, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3015514588265627116, guid: 6459c1369cd98b347839e6ee55c527ad, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3015514588265627116, guid: 6459c1369cd98b347839e6ee55c527ad, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -0.308
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 6459c1369cd98b347839e6ee55c527ad, type: 3}
 --- !u!1 &903849981
 GameObject:
   m_ObjectHideFlags: 0
@@ -6616,7 +6679,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5450966328039453157, guid: e8b213ae6c7fed84185bbb68f95a8987, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -10.97
+      value: -11.43
       objectReference: {fileID: 0}
     - target: {fileID: 5450966328039453157, guid: e8b213ae6c7fed84185bbb68f95a8987, type: 3}
       propertyPath: m_LocalPosition.z
@@ -8548,7 +8611,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Smrt
   mrtvaCmarkaPrefab: {fileID: 3993428289041607602, guid: b68c73444f4aca6418c8bd33bf8059ff, type: 3}
-  mrak: {fileID: 0}
   kameraman: {fileID: 0}
 --- !u!1 &1361663246
 GameObject:
@@ -11757,7 +11819,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Smrt
   mrtvaCmarkaPrefab: {fileID: 3993428289041607602, guid: b68c73444f4aca6418c8bd33bf8059ff, type: 3}
-  mrak: {fileID: 0}
   kameraman: {fileID: 0}
 --- !u!1 &1837363333
 GameObject:
@@ -12112,7 +12173,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Smrt
   mrtvaCmarkaPrefab: {fileID: 3993428289041607602, guid: b68c73444f4aca6418c8bd33bf8059ff, type: 3}
-  mrak: {fileID: 0}
   kameraman: {fileID: 0}
 --- !u!1001 &1878499784
 PrefabInstance:
@@ -13546,7 +13606,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Smrt
   mrtvaCmarkaPrefab: {fileID: 3993428289041607602, guid: b68c73444f4aca6418c8bd33bf8059ff, type: 3}
-  mrak: {fileID: 0}
   kameraman: {fileID: 0}
 --- !u!1 &2110036824
 GameObject:
@@ -19030,3 +19089,4 @@ SceneRoots:
   - {fileID: 61565038}
   - {fileID: 1716951680}
   - {fileID: 456929403}
+  - {fileID: 903215583}

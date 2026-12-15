@@ -15,7 +15,7 @@ public class dávkováníjídla : MonoBehaviour
     {
         if (player != null)
         {
-            GameObject SMAZTO = GameObject.Find("dveře");
+            GameObject SMAZTO = GameObject.FindWithTag("dveře");
             vzdalenost = Vector2.Distance(transform.position, player.position);
             if (vzdalenost <= okruh && Input.GetKeyDown(KeyCode.F) && EdibleCollectible.zkonzumovano >= 1)
             {

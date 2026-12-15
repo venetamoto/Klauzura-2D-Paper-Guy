@@ -4,8 +4,7 @@ using System.Collections;
 public class checkpoint : MonoBehaviour
 {
     public Transform cmarka;
-    public Transform mrak;
-    public Transform TenhleCheckpoint;
+    public static Transform mrak;
     public static bool aktivniVsude = false;
     public static float hrobx;
     public static float hroby;
@@ -18,14 +17,11 @@ public class checkpoint : MonoBehaviour
 
     private void Update()
     {
-        hrobx = TenhleCheckpoint.transform.position.x;
-        hroby = TenhleCheckpoint.transform.position.y;
         VyresetovatCheckpointy();
         if(Smrt.padl == true && aktivniTady == true)
         {
             Debug.Log("stalo se");
             Smrt.padl = false;
-            mrak.position = transform.position;
         }
     }
     public void OnTriggerEnter2D(Collider2D other)
@@ -44,9 +40,11 @@ public class checkpoint : MonoBehaviour
     }
     private IEnumerator Kratochvíle()
     {
-        yield return new WaitForSeconds(1f);
+        yield return new WaitForSeconds(0.1f);
         aktivniTady = true;
         aktivniVsude = false;
+        hrobx = transform.position.x;
+        hroby = transform.position.y;
     }
 
     public void VyresetovatCheckpointy()
