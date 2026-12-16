@@ -1,7 +1,6 @@
 using UnityEngine;
 using System.Collections;
 using Unity.VisualScripting;
-using UnityEditor.Build.Reporting;
 using System.Net;
 
 public class destrukčníSkript : MonoBehaviour

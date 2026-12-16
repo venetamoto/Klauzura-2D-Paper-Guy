@@ -93,10 +93,7 @@ Unity обычно открыта, поэтому `.unity` руками не п�
   (путь к Unity: свойство `UnityManaged`).
 - `Tools/ArtGenerator` — консольная программа (.NET 10, Windows, System.Drawing), которая рисует весь арт и
   проверяет уровень: `dotnet run --project Tools/ArtGenerator -- <папка> <режим> [...]`
-  - `hand` — рука с карандашом/ластиком; `hero` — части персонажа; `heroeat` — плащ сбоку, падение, поедание;
-  - `level2` — проверка проходимости уровня + превью; `level2export` — данные для одноразового скрипта;
-  - `pose`, `eatpose`, `sheet` — превью; `frames`/`extra`/`front`/`eat`/`concept` — старые инструменты для кадров из видео/концепта.
-  - Раскладка уровня описана в `Level2.cs` (`Build()`, `Arrows()`), константы графа/старта там же.
+  - режимы — см. `Program.cs` (fix, presne, skupina, dum, citat, vyriznout, rukopis …); старые режимы (hand, hero, level2, kresba, ostre, pruhledne, grafit, svatozar …) удалены 2026-12-16.
 
 ## Что дальше / открытые вопросы
 
@@ -270,3 +267,6 @@ Unity обычно открыта, поэтому `.unity` руками не п�
 - 2026-12-14 — камера героя из префаба Филипа (`player 1/Camera`) выключена и в VarvaraOhyb, Varvara2, VarvaraKonec (оверрайд экземпляра, префаб не трогали; `KameraHrdinyOnce` v2). Теперь во всех четырёх уровнях автора видна только её `Main Camera` с `CameraController2D`.
 - 2026-12-16 — оранжевый полупрозрачный прямоугольник у старта Varvara (0.41, −3.41) — `checkpoint` Филипа (префаб `Assets/Art/checkpoint.prefab`, коммит 5f34fbf 15.12, его скрипт `checkpoint.cs`), не трогали.
 - 2026-12-16 — **StartMenu «прикольнее»** (`MenuZabavaOnce`): в начале рука с карандашом (`Tuzka_Psani`, UI) «пишет» заголовок и подзаголовок (`Menu/MenuPsani.cs`: Image Filled слева направо), потом 5 кнопок выскакивают по очереди с пружинкой; при наведении/выборе кнопку обводит зелёный фикс-кружок (`Assets/Art/Menu/Krouzek.png`, дочерний `Krouzek` у всех 10 кнопок, `TlacitkoKresba.krouzek`, Filled Radial360); тетрадь лежит на парте (`Lavice`, `Lavice_Textura` Tiled 40 × 26, order −110; `Pozadi_Papir` scale 0.57 → 0.46, стены площадки ±12.75, `Cara_Podlahy` 24.5); по краям 7 «дрожащих» рисунков (`Ozdoby_Menu`: кристалл, дирижабль, паук, ракета автора + 3 зверюшки Инес; `ZivaKresba` теперь работает и для обычных объектов — через localPosition); `Ruce_Menu` (`Menu/MenuRuce.cs`): каждые 9 c рука с ластиком стирает случайный рисунок, рука с карандашом рисует его заново. KonecMenu не меняли.
+- 2026-12-16 — автор сама уменьшила и перекрасила `checkpoint` Филипа в Varvara (коммит 4f2bce4) — «ничего не исправляй»: одноразовый `CheckpointSkrytOnce` (попал в этот коммит — опасно, отработал бы у всех) удалён, не применён в файле сцены.
+- 2026-12-16 — уборка кода: игровые скрипты автора все используются, предупреждений компилятора нет. В `Tools/ArtGenerator` удалены устаревшие режимы и файлы (`Hand`, `Doodles`, `Plan`, `Frames`, `Hero`, `HeroEat`, `Rects`, `Level2`, `Idle`, `Overlay`, `Sesit`, `Kresba`, `Grafit`, `Pruhledne`, `Ostre`, класс `Svatozar`; режимы layout/osnova/sheet/pose/eatpose/epilog/…), сборка чистая. Чужие скрипты (Филип: `DestrukceMraku`, `DestrukceČmárky` нигде не стоят) не трогали.
+- 2026-12-16 — сборка для itch.io (WebGL, одноразовый `BuildWebOnce`, Gzip + decompressionFallback только на время сборки) **упала**: в скриптах Филипа лишние `using`, которых нет в сборке игрока — `mrak/ovládáníMraku.cs` (`using UnityPipeline...`), `3. levelInterakce/destrukčníSkript.cs` и `4. levelInterakce/bombardace.cs` (`using UnityEditor.Build.Reporting;`). Автор скажет Филипу убрать; потом собрать заново (`Build/` в .gitignore, zip для itch — index.html в корне).

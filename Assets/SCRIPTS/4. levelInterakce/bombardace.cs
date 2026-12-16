@@ -1,7 +1,6 @@
 using UnityEngine;
 using UnityEngine.SocialPlatforms;
 using System.Collections;
-using UnityEditor.Build.Reporting;
 using UnityEngine.InputSystem.LowLevel;
 
 public class bombardace : MonoBehaviour

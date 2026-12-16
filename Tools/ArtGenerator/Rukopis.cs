@@ -170,57 +170,6 @@ static class Ztlustit
     }
 }
 
-// Vyraznejsi text: tmavsi inkoust + bily svetly okraj kolem tahu (aby byl videt na papire i na linkach)
-static class Svatozar
-{
-    public static void Udelej(string soubor, int r)
-    {
-        int w, h; int[,] a;
-        using (var src = new Bitmap(soubor))
-        {
-            w = src.Width; h = src.Height; a = new int[w, h];
-            for (int y = 0; y < h; y++)
-                for (int x = 0; x < w; x++) a[x, y] = src.GetPixel(x, y).A;
-        }
-        int W = w + 2 * r, H = h + 2 * r;
-        var halo = new int[W, H];
-        for (int y = 0; y < h; y++)
-            for (int x = 0; x < w; x++)
-            {
-                if (a[x, y] < 90) continue;
-                for (int oy = -r; oy <= r; oy++)
-                    for (int ox = -r; ox <= r; ox++)
-                    {
-                        int d2 = ox * ox + oy * oy;
-                        if (d2 > r * r) continue;
-                        // na kraji svatozare slabsi
-                        int v = (int)(230 * (1f - 0.6f * d2 / (float)(r * r)));
-                        int px = x + r + ox, py = y + r + oy;
-                        if (v > halo[px, py]) halo[px, py] = v;
-                    }
-            }
-        Color inkoust = Color.FromArgb(6, 22, 90);
-        using var dst = new Bitmap(W, H, PixelFormat.Format32bppArgb);
-        for (int y = 0; y < H; y++)
-            for (int x = 0; x < W; x++)
-            {
-                int ia = 0;
-                int sx = x - r, sy = y - r;
-                if (sx >= 0 && sy >= 0 && sx < w && sy < h) ia = Math.Min(255, a[sx, sy] * 4 / 3);
-                float fi = ia / 255f, fh = halo[x, y] / 255f;
-                float outA = fi + fh * (1f - fi);
-                if (outA <= 0f) { dst.SetPixel(x, y, Color.Transparent); continue; }
-                // inkoust pres bilou
-                float cr = (inkoust.R * fi + 255 * fh * (1f - fi)) / outA;
-                float cg = (inkoust.G * fi + 255 * fh * (1f - fi)) / outA;
-                float cb = (inkoust.B * fi + 255 * fh * (1f - fi)) / outA;
-                dst.SetPixel(x, y, Color.FromArgb((int)(outA * 255), (int)cr, (int)cg, (int)cb));
-            }
-        dst.Save(soubor, ImageFormat.Png);
-        Console.WriteLine($"{soubor}: {W}x{H}, svatozar {r} px");
-    }
-}
-
 // Vyrez textu, ktery ma i cervene skrtnuti: modra propiska zustane modra, cervena cervena; tahy tlustsi o t px
 static class RukopisBarevny
 {

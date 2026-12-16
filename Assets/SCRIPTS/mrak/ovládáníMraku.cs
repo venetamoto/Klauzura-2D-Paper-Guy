@@ -2,7 +2,6 @@ using System.Collections;
 using JetBrains.Annotations;
 using Unity.VisualScripting;
 using UnityEngine;
-using UnityPipeline.Microsoft.CodeAnalysis.CSharp.Syntax;
 
 public class ovládáníMraku : MonoBehaviour
 {
