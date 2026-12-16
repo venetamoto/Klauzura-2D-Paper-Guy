@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "hra-web",
+      "runtimeExecutable": "powershell",
+      "runtimeArgs": ["-ExecutionPolicy", "Bypass", "-File", "C:/Users/varva/AppData/Local/Temp/claude/f41968db15aab58c/117ddb46-9cfd-43dd-8343-1204868ca6d0/scratchpad/server.ps1", "C:/unity bliat/Klauzura-2D-Paper-Guy/Build/Web", "8765"],
+      "port": 8765
+    }
+  ]
+}
