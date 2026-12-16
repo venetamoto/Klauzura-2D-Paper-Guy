@@ -16488,25 +16488,37 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2074275110986700371, guid: 6459c1369cd98b347839e6ee55c527ad, type: 3}
+      propertyPath: m_Color.b
+      value: 0.26666668
+      objectReference: {fileID: 0}
+    - target: {fileID: 2074275110986700371, guid: 6459c1369cd98b347839e6ee55c527ad, type: 3}
+      propertyPath: m_Color.g
+      value: 0.2784314
+      objectReference: {fileID: 0}
+    - target: {fileID: 2074275110986700371, guid: 6459c1369cd98b347839e6ee55c527ad, type: 3}
+      propertyPath: m_Color.r
+      value: 0.29411766
+      objectReference: {fileID: 0}
     - target: {fileID: 2780493297689338178, guid: 6459c1369cd98b347839e6ee55c527ad, type: 3}
       propertyPath: m_Name
       value: checkpoint
       objectReference: {fileID: 0}
     - target: {fileID: 3015514588265627116, guid: 6459c1369cd98b347839e6ee55c527ad, type: 3}
       propertyPath: m_LocalScale.x
-      value: 1.88469
+      value: 0.31761765
       objectReference: {fileID: 0}
     - target: {fileID: 3015514588265627116, guid: 6459c1369cd98b347839e6ee55c527ad, type: 3}
       propertyPath: m_LocalScale.y
-      value: 3.0008566
+      value: 0.28346038
       objectReference: {fileID: 0}
     - target: {fileID: 3015514588265627116, guid: 6459c1369cd98b347839e6ee55c527ad, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.4124
+      value: 0.4
       objectReference: {fileID: 0}
     - target: {fileID: 3015514588265627116, guid: 6459c1369cd98b347839e6ee55c527ad, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -3.414
+      value: -3.86
       objectReference: {fileID: 0}
     - target: {fileID: 3015514588265627116, guid: 6459c1369cd98b347839e6ee55c527ad, type: 3}
       propertyPath: m_LocalPosition.z

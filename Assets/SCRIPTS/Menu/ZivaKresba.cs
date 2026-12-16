@@ -7,14 +7,14 @@ public class ZivaKresba : MonoBehaviour
     public float posun = 2f;
     public float kazdych = 0.12f;
 
-    RectTransform rt;
-    Vector2 zaklad;
+    Vector3 zaklad;
     float cas;
+    float otoceni;
 
     void Awake()
     {
-        rt = (RectTransform)transform;
-        zaklad = rt.anchoredPosition;
+        zaklad = transform.localPosition;
+        otoceni = transform.localEulerAngles.z;
     }
 
     void Update()
@@ -22,7 +22,7 @@ public class ZivaKresba : MonoBehaviour
         cas += Time.unscaledDeltaTime;
         if (cas < kazdych) return;
         cas = 0f;
-        rt.anchoredPosition = zaklad + new Vector2(Random.Range(-posun, posun), Random.Range(-posun, posun));
-        rt.localRotation = Quaternion.Euler(0f, 0f, Random.Range(-uhel, uhel));
+        transform.localPosition = zaklad + new Vector3(Random.Range(-posun, posun), Random.Range(-posun, posun), 0f);
+        transform.localRotation = Quaternion.Euler(0f, 0f, otoceni + Random.Range(-uhel, uhel));
     }
 }
