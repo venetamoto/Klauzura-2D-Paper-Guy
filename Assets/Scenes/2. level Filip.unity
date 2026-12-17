@@ -5820,6 +5820,10 @@ PrefabInstance:
       propertyPath: m_Color.r
       value: 0.1254902
       objectReference: {fileID: 0}
+    - target: {fileID: 2074275110986700371, guid: 6459c1369cd98b347839e6ee55c527ad, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2780493297689338178, guid: 6459c1369cd98b347839e6ee55c527ad, type: 3}
       propertyPath: m_Name
       value: checkpoint

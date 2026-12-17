@@ -30,9 +30,11 @@ public class Smrt : MonoBehaviour
             if (collision.gameObject.tag == "Player" && nesmrtelnost == false)
             {
                 hráč = GameObject.FindWithTag("Player");
+                // animace smrti tam, kde hrac umrel (ne uprostred smrtici zony)
+                Vector3 kdeUmrel = collision.transform.position;
                 hráč.transform.position = new Vector3(checkpoint.hrobx, checkpoint.hroby, 0);
                 hráč.SetActive(false);
-                Instantiate(mrtvaCmarkaPrefab, transform.position, transform.rotation);
+                Instantiate(mrtvaCmarkaPrefab, kdeUmrel, Quaternion.identity);
                 StartCoroutine(Počkej());
             }
         }
