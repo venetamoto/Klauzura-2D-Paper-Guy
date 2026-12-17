@@ -23,7 +23,7 @@ public class ovládáníMraku : MonoBehaviour
     {
         POCKEJ = false;
         muzes = false;
-        muzeZkrz = true;
+        muzeZkrz = false;
         Uh = false;
         spriteRenderer = GetComponent<SpriteRenderer>();
     }
