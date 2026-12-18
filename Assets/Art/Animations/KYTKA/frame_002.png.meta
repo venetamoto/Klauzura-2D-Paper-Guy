@@ -1,13 +1,10 @@
 fileFormatVersion: 2
-guid: 64deb3dbdcaa1004696106acc68a7349
+guid: 03da9c176f03d3b4cb6acbbffbcac13a
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 1801907759479057135
-    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5)_0"
-  - first:
-      213: -4291054395410496885
-    second: "Ilustracio\u0301n_sin_ti\u0301tulo (5)_1"
+      213: -1974267942269126528
+    second: frame_002_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -49,7 +46,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -103,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5)_0"
+      name: frame_002_0
       rect:
         serializedVersion: 2
-        x: 722
-        y: 912
-        width: 120
-        height: 109
+        x: 690
+        y: 0
+        width: 154
+        height: 244
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -118,30 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: feae4c17f89a10910800000000000000
-      internalID: 1801907759479057135
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: "Ilustracio\u0301n_sin_ti\u0301tulo (5)_1"
-      rect:
-        serializedVersion: 2
-        x: 787
-        y: 1014
-        width: 16
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b82cda923cc1374c0800000000000000
-      internalID: -4291054395410496885
+      spriteID: 0887b9144cdf994e0800000000000000
+      internalID: -1974267942269126528
       vertices: []
       indices: 
       edges: []
@@ -150,7 +125,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -160,8 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      "Ilustracio\u0301n_sin_ti\u0301tulo (5)_0": 1801907759479057135
-      "Ilustracio\u0301n_sin_ti\u0301tulo (5)_1": -4291054395410496885
+      frame_002_0: -1974267942269126528
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
